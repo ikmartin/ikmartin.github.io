@@ -1,0 +1,130 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title></title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-2642" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-311.html">[#311]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\operatorname {dim}  |D| = h^0( \mathcal  O_X(D)) - 1.\) By Riemann-Roch we have that
+        \[h^0( \mathcal  O_X(D)) - h^0( \mathcal  O_X(K_X - D)) =  \operatorname {deg} (D) - g + 1.\]
+        Rearranging gives us
+        \[\operatorname {dim}  |D| -  \operatorname {deg}  (D) = h^0( \mathcal  O_X(K_X - D)) - g,\]
+        hence we need to show \(h^0( \mathcal  O_X(K_X - D)) - g  \leq  0\). Since \(D\) is effective <span class="link local"><a href="ikm-003P.html" title=" [ikm-003P]">there exists an exact sequence</a></span>
+        \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X  \to   \mathcal  O_D  \to  0\]
+        where \(\mathcal  O_D\) is a skyscraper sheaf supported by the points of \(D\). Locally free sheaves are flat, so tensoring by \(K_X\) gives us
+        \[0 \to   \mathcal  O_X(K_X - D)  \to   \mathcal  O_X(K_X)  \to   \mathcal  O_D \to  0,\]
+        noting that \(\mathcal  O_D \otimes _{ \mathcal  O_X}K_X  \cong   \mathcal  O_D\) since we have an isomorphism at stalks (however, I think this isomorphism is not natural as it depends on the choice of local trivialization of \(K_X\)). This gives us an inclusion \(\Gamma (X, \mathcal  O_X(K_X - D))  \subseteq   \Gamma (X, \mathcal  O_X(K_X))\) of global sections implying
+        \[h^0( \mathcal  O_X(K_X - D))  \leq  h^0( \mathcal  O_X(K_X)) = g,\]
+        the last equality following from <a class="link local" href="ikm-003Q.html">Lemma [ikm-003Q]</a>. This proves the first claim.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If \(D = 0\) then \(\operatorname {dim}  |D| = 0 =  \operatorname {deg}  0\). If \(g = 0\) then \(h^0( \mathcal  O_X(K_X - D))= 0\) by what we previously showed, so Riemann Roch gives us
+        \[h^0( \mathcal  O_X(D)) - 1 =  \operatorname {deg} (D),\]
+        as desired.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have equality \(\operatorname {dim}  |D| =  \operatorname {deg}  (D)\). This occurs if and only if \(h^0( \mathcal  O_X(K_X - D)) = h^0( \mathcal  O_X(K_X))\) by our argument above, i.e. if and only if every rational function with zeros and poles on the support of \(K_X\) of the pmultiplicity prescribed by \(K_X\) also has zeros and poles of the same multiplicities prescribed by \(K_X - D\). This is only possible if \(K_X = K_X - D\), i.e. if \(D = 0\).
+    </p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Exercise"><details><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 4.1.5 <a class="slug" href="ikm-003O.html">[ikm-003O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For an effective divisor \(D\) on a curve \(X\) of genus \(g\), show that \(\operatorname {dim}  |D|  \leq   \operatorname {deg}  D\). Furthermore, equality holds if and only if \(D = 0\) or \(g = 0\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1924" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-311.html">[#311]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\operatorname {dim}  |D| = h^0( \mathcal  O_X(D)) - 1.\) By Riemann-Roch we have that
+        \[h^0( \mathcal  O_X(D)) - h^0( \mathcal  O_X(K_X - D)) =  \operatorname {deg} (D) - g + 1.\]
+        Rearranging gives us
+        \[\operatorname {dim}  |D| -  \operatorname {deg}  (D) = h^0( \mathcal  O_X(K_X - D)) - g,\]
+        hence we need to show \(h^0( \mathcal  O_X(K_X - D)) - g  \leq  0\). Since \(D\) is effective <span class="link local"><a href="ikm-003P.html" title=" [ikm-003P]">there exists an exact sequence</a></span>
+        \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X  \to   \mathcal  O_D  \to  0\]
+        where \(\mathcal  O_D\) is a skyscraper sheaf supported by the points of \(D\). Locally free sheaves are flat, so tensoring by \(K_X\) gives us
+        \[0 \to   \mathcal  O_X(K_X - D)  \to   \mathcal  O_X(K_X)  \to   \mathcal  O_D \to  0,\]
+        noting that \(\mathcal  O_D \otimes _{ \mathcal  O_X}K_X  \cong   \mathcal  O_D\) since we have an isomorphism at stalks (however, I think this isomorphism is not natural as it depends on the choice of local trivialization of \(K_X\)). This gives us an inclusion \(\Gamma (X, \mathcal  O_X(K_X - D))  \subseteq   \Gamma (X, \mathcal  O_X(K_X))\) of global sections implying
+        \[h^0( \mathcal  O_X(K_X - D))  \leq  h^0( \mathcal  O_X(K_X)) = g,\]
+        the last equality following from <a class="link local" href="ikm-003Q.html">Lemma [ikm-003Q]</a>. This proves the first claim.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If \(D = 0\) then \(\operatorname {dim}  |D| = 0 =  \operatorname {deg}  0\). If \(g = 0\) then \(h^0( \mathcal  O_X(K_X - D))= 0\) by what we previously showed, so Riemann Roch gives us
+        \[h^0( \mathcal  O_X(D)) - 1 =  \operatorname {deg} (D),\]
+        as desired.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have equality \(\operatorname {dim}  |D| =  \operatorname {deg}  (D)\). This occurs if and only if \(h^0( \mathcal  O_X(K_X - D)) = h^0( \mathcal  O_X(K_X))\) by our argument above, i.e. if and only if every rational function with zeros and poles on the support of \(K_X\) of the pmultiplicity prescribed by \(K_X\) also has zeros and poles of the same multiplicities prescribed by \(K_X - D\). This is only possible if \(K_X = K_X - D\), i.e. if \(D = 0\).
+    </p>
+</div></details></section>
+ 
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Degree and rank of the canonical divisor <a class="slug" href="ikm-003Q.html">[ikm-003Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a curve (a complete, nonsingular, integral scheme proper over an algebraically closed field) with canonical divisor \(K_X\). Then \(h^0( \mathcal  O_X(K_X)) = g\) and \(\operatorname {deg} (K_X) = 2g - 2\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2312" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-309.html">[#309]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    The arithmetic and geometric genus agree for curves (<span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Proposition IV.1.1</a></span>). The geometric genus of \(X\) is defined to be \(h^0( \mathcal  O_X(K_X))\), so the first claim is immediate. The second follows from Riemann-Roch:
+    \[\operatorname {deg} (K_X) = h^0( \mathcal  O_X(K_X)) + g - h^0( \mathcal  O_X(K_X - K_X))  - 1 = 2g - 2.\]
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Short exact sequence of an effective divisor <a class="slug" href="ikm-003P.html">[ikm-003P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(D\) be an effective divisor on a scheme \(X\). Then there is an exact sequence
+    \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X \to   \mathcal  O_D \to  0.\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2630" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-310.html">[#310]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">More justification needed</a></span>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

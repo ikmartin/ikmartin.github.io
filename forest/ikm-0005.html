@@ -1,0 +1,147 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Localization theorem for smooth varieties with a torus action and finite fixed locus</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-4212" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Localization theorem for smooth varieties with a torus action and finite fixed locus <a class="slug" href="ikm-0005.html">[ikm-0005]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider a \(d\)-dimensional nonsingular variety \(X\) with a torus \(T = ( \mathbb  C^*)^n\) action and finitely many fixed points. Let \(\Lambda  =  \textrm {Sym}^* M\) be the symmetric algebra of the torus character group \(M =  \textrm {Hom}(T, \mathbb  C^*) =  \mathbb  Z^n\), let
+        \[c =  \prod _{p \in  X^T} c^T_d(T_pX)  \in   \Lambda\]
+    and let \(S \subseteq   \Lambda\) be a multiplicative set containing \(c\). (Note that \(c\) is nonzero since all fixed points are isolated.) Assume there are \(m  \leq   \# X^T\) classes in \(H_T^*(X)\) which restrict to a basis of \(H^*X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Then actually \(m =  \# X^T\), the homomorphisms
+        \[S^{-1}H^*_TX \xrightarrow {S^{-1} \iota ^*} S^{-1}H^*_TX^T           \hspace {1em} \textrm {and} \hspace {1em}         S^{-1}H^*_T X^T \xrightarrow {S^{-1} \iota _*} S^{-1}H^*_TX\]
+    are isomorphisms, and \(\iota ^*:H_T^*X \to  H^*_TX^T\) is injective.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3752" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-352.html">[#352]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(\iota :X^T \to  X\) denote the closed embedding of \(X^T\) into \(X\), and set \(n =  \#  X^T\). Composing the Gysin map \(\iota _*\) with the pullback \(\iota ^*\) gives us a map
+        \[\bigoplus _{p \in  X^T}H_T^*( \{ p \} ) =  \Lambda ^{ \oplus  n} = H^{*}_TX^T  \xrightarrow { \iota _*} H^*_TX \xrightarrow { \iota ^*} H^*_TX^T =  \Lambda ^{ \oplus  n}.\]
+        Classes in \(H_T^*( \{ p \} )\) get sent to classes in \(H_T^*( \{ p \} )\) under this map, hence \(\iota ^* \circ   \iota _*: \Lambda ^{ \oplus  n} \to \Lambda ^{ \oplus  n}\) is a diagonal map. On the component corresponding to \(p \in  X^T\) it is simply multiplication by \(c_d^T(T_pX)\) <span class="link local"><a href="justification.html" title=" [justification]">[more justificaiton required]</a></span>. This means
+        \[\det ( \iota ^* \iota _*) =  \prod _{p \in  X^T}c_d^T(T_pX) = c\]
+        and \(\operatorname {coker} ( \iota ^*)\) is annihalated by \(c\). In particular,
+        \[S^{-1} \iota ^*:S^{-1}H^*_TX \to  S^{-1}H^*_TX^T\]
+        is surjective.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We assumed that there are \(m  \leq  n\) classes in \(H^*_T(X)\) which restrict to a basis on \(H^* X\). This means (by <span class="link local"><a href="ikm-0007.html" title=" [ikm-0007]">Leray-Hirsch</a></span>) that \(H^*_T(X)\) is a free \(\Lambda _T-module\) of rank \(m\). Since \(\Lambda\) is Noetherian and \(S^{-1} \iota ^*\) surjective, we must have \(m = n\). It follows then that \(S^{-1} \iota ^*\) is an isomorphism.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We get that \(\iota ^*\) is injective since \(H^*_T X\) is free of rank \(m\), \(\Lambda _T\) is a domain and \(m  \leq  n\).
+    </p>
+</div></details></section>
+ 
+
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-3754" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span> <a class="slug" href="unstable-353.html">[#353]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Most of the hypotheses here are not necessary, but they serve to streamline and clarify the proof. The hypothesis \(m  \leq   \# X^T\) in particular is not necessary.
+        </p></div></details></section>
+ </div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>First case of the localization theorem <a class="slug" href="ikm-001H.html">[ikm-001H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><section lang="en" class="block hide-metadata"><details id="tree-3756" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Localization theorem for smooth varieties with a torus action and finite fixed locus <a class="slug" href="ikm-0005.html">[ikm-0005]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider a \(d\)-dimensional nonsingular variety \(X\) with a torus \(T = ( \mathbb  C^*)^n\) action and finitely many fixed points. Let \(\Lambda  =  \textrm {Sym}^* M\) be the symmetric algebra of the torus character group \(M =  \textrm {Hom}(T, \mathbb  C^*) =  \mathbb  Z^n\), let
+        \[c =  \prod _{p \in  X^T} c^T_d(T_pX)  \in   \Lambda\]
+    and let \(S \subseteq   \Lambda\) be a multiplicative set containing \(c\). (Note that \(c\) is nonzero since all fixed points are isolated.) Assume there are \(m  \leq   \# X^T\) classes in \(H_T^*(X)\) which restrict to a basis of \(H^*X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Then actually \(m =  \# X^T\), the homomorphisms
+        \[S^{-1}H^*_TX \xrightarrow {S^{-1} \iota ^*} S^{-1}H^*_TX^T           \hspace {1em} \textrm {and} \hspace {1em}         S^{-1}H^*_T X^T \xrightarrow {S^{-1} \iota _*} S^{-1}H^*_TX\]
+    are isomorphisms, and \(\iota ^*:H_T^*X \to  H^*_TX^T\) is injective.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3752" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-352.html">[#352]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(\iota :X^T \to  X\) denote the closed embedding of \(X^T\) into \(X\), and set \(n =  \#  X^T\). Composing the Gysin map \(\iota _*\) with the pullback \(\iota ^*\) gives us a map
+        \[\bigoplus _{p \in  X^T}H_T^*( \{ p \} ) =  \Lambda ^{ \oplus  n} = H^{*}_TX^T  \xrightarrow { \iota _*} H^*_TX \xrightarrow { \iota ^*} H^*_TX^T =  \Lambda ^{ \oplus  n}.\]
+        Classes in \(H_T^*( \{ p \} )\) get sent to classes in \(H_T^*( \{ p \} )\) under this map, hence \(\iota ^* \circ   \iota _*: \Lambda ^{ \oplus  n} \to \Lambda ^{ \oplus  n}\) is a diagonal map. On the component corresponding to \(p \in  X^T\) it is simply multiplication by \(c_d^T(T_pX)\) <span class="link local"><a href="justification.html" title=" [justification]">[more justificaiton required]</a></span>. This means
+        \[\det ( \iota ^* \iota _*) =  \prod _{p \in  X^T}c_d^T(T_pX) = c\]
+        and \(\operatorname {coker} ( \iota ^*)\) is annihalated by \(c\). In particular,
+        \[S^{-1} \iota ^*:S^{-1}H^*_TX \to  S^{-1}H^*_TX^T\]
+        is surjective.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We assumed that there are \(m  \leq  n\) classes in \(H^*_T(X)\) which restrict to a basis on \(H^* X\). This means (by <span class="link local"><a href="ikm-0007.html" title=" [ikm-0007]">Leray-Hirsch</a></span>) that \(H^*_T(X)\) is a free \(\Lambda _T-module\) of rank \(m\). Since \(\Lambda\) is Noetherian and \(S^{-1} \iota ^*\) surjective, we must have \(m = n\). It follows then that \(S^{-1} \iota ^*\) is an isomorphism.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We get that \(\iota ^*\) is injective since \(H^*_T X\) is free of rank \(m\), \(\Lambda _T\) is a domain and \(m  \leq  n\).
+    </p>
+</div></details></section>
+ 
+
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-3754" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span> <a class="slug" href="unstable-353.html">[#353]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Most of the hypotheses here are not necessary, but they serve to streamline and clarify the proof. The hypothesis \(m  \leq   \# X^T\) in particular is not necessary.
+        </p></div></details></section>
+ </div></details></section></div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>More justification required <a class="slug" href="justification.html">[justification]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See backlinks for list of trees requiring more justification.
+</p></div></details></section><section class="block" data-taxon="Theorem"><details><summary><header><h1>
+<span class="taxon">Theorem. </span>Leray-Hirsch theorem <a class="slug" href="ikm-0007.html">[ikm-0007]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\pi :E \to  B\) be a fiber bundle with fiber \(F\). Assume that the singular cohomology \(H^p(F) = H^p(F; \mathbb  Q)\) of \(F\) is finite dimensional in each degree \(p\) and that for any inclusion \(\iota :F \to  E\) induces a surjection \(\iota ^*:H^*(F) \to  H^*(E)\). Fix a section \(s\) of \(\iota ^*\). Then the linear map
+    \[H^*(F) \otimes  H^*(B) \to  H^*(E)\]
+    defined \(\alpha \otimes _{ \mathbb  Q}  \beta   \mapsto  s( \alpha ) \smile \pi ^*(B)\) is an isomorphism of \(H^*(B)\)-modules.
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

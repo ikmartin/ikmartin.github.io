@@ -1,0 +1,152 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>2024-07-22: Jacob Minicourse 1</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper">
+<article><section lang="en" class="block"><details id="tree-853" open="open"><summary><header><h1>
+<span class="taxon">Entry. </span>2024-07-22: Jacob Minicourse 1 <a class="slug" href="entry-000B.html">[entry-000B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Notes from Jacob's lecture series on characteristic classes. The first lecture, today, is an introduction to vector bundles.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Main idea of vector bundles: think about families of objects parameterized by a base so that locally your family is the trivial family.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-827" open="open"><summary><header><h1>
+<span class="taxon">Definition 1. </span>Vector bundle <a class="slug" href="ikm-0066.html">[ikm-0066]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A vector bundle over a field \(\mathbb  K =  \mathbb  R,  \mathbb  C\) with rank \(k\) is a map \(\pi :E \to  B\) such that there exists a collection of open sets \(\{ U_ \alpha \} _{ \alpha   \in  A}\) on \(B\) such that there exist isomorphisms \(\varphi _ \alpha : \pi ^{-1}(U_ \alpha ) \to   \mathbb  K^k  \times  U_ \alpha\) which are compatible on intersections. By "compatible on intersections" we mean that
+    \[\varphi ^{-1}_ \alpha   \circ   \varphi _ \beta : \mathbb  K^k \times  (U_ \alpha \cap  U_ \beta ) \to   \mathbb  K^k  \times  (U_ \alpha \cap  U_ \beta )\] (FILL IN LATER) <span class="link local"><a href="justification.html" title=" [justification]">justification</a></span></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-829" open="open"><summary><header><h1>
+<span class="taxon"> 2. </span>Stalks of a vector bundle <a class="slug" href="ikm-0067.html">[ikm-0067]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(\pi :E \to  B\) is a <span class="link local"><a href="ikm-0066.html" title=" [ikm-0066]">vector bundle</a></span> then for any \(b \in  B\) \(\pi ^{-1}(b)\) is isomorphic to \(\mathbb  K^k\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-831" open="open"><summary><header><h1>
+<span class="taxon">Example 3. </span>Examples of vector bundles <a class="slug" href="ikm-0068.html">[ikm-0068]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ul>
+<li>If \(B\) is a topological space then \(\mathbb  K^k  \times  B\) is the trivial vector bundle over \(\mathbb  K\) of rank \(k\).</li>
+        <li>If \(M\) is a smooth manifold \(TM \to  M\) is a vector bundle of rank \(\operatorname {dim}  M\).</li>
+        <li>Given \(V\) a \(\mathbb  K\)-vector space define \(\mathbb  P(V)\) as the space of lines in \(V\): \(\mathbb  P(V) = V \setminus   \{ 0 \} / \mathbb  K^ \times\). <span class="link local"><a href="justification.html" title=" [justification]">ask later what this was</a></span>
+</li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-833" open="open"><summary><header><h1>
+<span class="taxon">Definition 4. </span>Sections of vector bundles <a class="slug" href="ikm-0069.html">[ikm-0069]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\pi :E \to  B\) be a <span class="link external"><a data-missing="imk-0066" title="">vector bundle</a></span>. A <em>section</em> \(\sigma :B \to  E\) is a right inverse of \(\pi\); \(\pi \circ   \sigma  =  \operatorname {id} _B\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    It is clear that \(\sigma\) is always a homeomorphism onto its base.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-835" open="open"><summary><header><h1>
+<span class="taxon">Remark 5. </span> <a class="slug" href="ikm-006A.html">[ikm-006A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(E =  \mathbb  K^k  \times  B \to  B\) is the <span class="link local"><a href="ikm-0068.html" title=" [ikm-0068]">trivial vector bundle</a></span> then a section is the same data as a map \(f:B \to   \mathbb  K^k\), where given such a map the corresponding section is \(\sigma :b \mapsto  (f(b), b)\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-837" open="open"><summary><header><h1>
+<span class="taxon">Definition 6. </span>Morphisms of vector bundles <a class="slug" href="ikm-006B.html">[ikm-006B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>morphism of vector bundles</em> \(T:E \to  E'\) over the same base \(B\) is a continuous map such that for all \(b \in  B\), the fiber \(T_b:E_b \to  E'_B\) is linear.
+</p>
+ 
+  
+  <center xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><img src="resources/4d820b06243654fd6f4e9038a25d007b.svg"></center>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-839" open="open"><summary><header><h1>
+<span class="taxon">Remark 7. </span>Morphisms between vector bundles and global sections <a class="slug" href="ikm-006D.html">[ikm-006D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given two vector bundles \(E \to  B\) and \(E' \to  B\), the set of morphisms between \(E\) and \(E'\) is isomorphic to the global sections of the Hom sheaf \(\operatorname {Hom} (E,E')\):
+    \[\operatorname {Hom} _{ \mathbb  K- \text {vec}}(E,E') \cong   \Gamma ( \operatorname {Hom} (E,E')).\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-841" open="open"><summary><header><h1>
+<span class="taxon">Example 8. </span>Direct sum of vector bundles <a class="slug" href="ikm-006C.html">[ikm-006C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Take two vector bundles \(\pi :E \to  B\), \(\pi ':E' \to  B\). The fibers of \(E \oplus  E'\) are defined as \((E \oplus  E')_b = E_b \oplus  E'_b\), and we define the bundle
+    \(E \oplus  E' =  \bigsqcup _{b \in  B} (E \oplus  E')_b.\)</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-843" open="open"><summary><header><h1>
+<span class="taxon">Remark 9. </span> <a class="slug" href="ikm-006E.html">[ikm-006E]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given \(f:B \to  B'\) and a bundle \(\pi :E \to  B'\), we can define the pullback bundle fiberwise by \(f^*E_b := E_{f(b)}\):
+</p>
+ 
+  
+  <center xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><img src="resources/b37f24016f3da523b192ec150306d1c6.svg"></center>
+ 
+</div></details></section>
+</div></details></section><footer></footer></article><nav id="toc"><div class="block">
+<h1>Table of Contents</h1>
+<ul class="block">
+<li>
+<a class="bullet" href="ikm-0066.html" title="Vector bundle[ikm-0066]">■</a><span class="link local" data-target="#tree-827"><span class="taxon">Definition 1. </span>Vector bundle</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0067.html" title="Stalks of a vector bundle[ikm-0067]">■</a><span class="link local" data-target="#tree-829"><span class="taxon"> 2. </span>Stalks of a vector bundle</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0068.html" title="Examples of vector bundles[ikm-0068]">■</a><span class="link local" data-target="#tree-831"><span class="taxon">Example 3. </span>Examples of vector bundles</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0069.html" title="Sections of vector bundles[ikm-0069]">■</a><span class="link local" data-target="#tree-833"><span class="taxon">Definition 4. </span>Sections of vector bundles</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-006A.html" title="[ikm-006A]">■</a><span class="link local" data-target="#tree-835"><span class="taxon">Remark 5. </span></span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-006B.html" title="Morphisms of vector bundles[ikm-006B]">■</a><span class="link local" data-target="#tree-837"><span class="taxon">Definition 6. </span>Morphisms of vector bundles</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-006D.html" title="Morphisms between vector bundles and global sections[ikm-006D]">■</a><span class="link local" data-target="#tree-839"><span class="taxon">Remark 7. </span>Morphisms between vector bundles and global sections</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-006C.html" title="Direct sum of vector bundles[ikm-006C]">■</a><span class="link local" data-target="#tree-841"><span class="taxon">Example 8. </span>Direct sum of vector bundles</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-006E.html" title="[ikm-006E]">■</a><span class="link local" data-target="#tree-843"><span class="taxon">Remark 9. </span></span><ul class="block"></ul>
+</li>
+</ul>
+</div></nav>
+</div>
+</body>
+</html>

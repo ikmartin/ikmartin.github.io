@@ -1,0 +1,190 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Valuation</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1688" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Valuation <a class="slug" href="ikm-0053.html">[ikm-0053]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be a field and \(K^ \times\) its multiplicative group, and let \(( \Gamma , +,  \geq )\) be an abelian totally ordered group. The ordering and group law on \(\Gamma\) are extended to the set \(\Gamma   \cup   \{ \infty \}\) via the rules
+    <ol>
+<li>\(\infty   \geq  a\) for all \(a  \in   \Gamma\)</li>
+        <li>\(\infty  + a = a +  \infty  =  \infty  +  \infty  =  \infty\) for all \(a  \in   \Gamma\).</li>
+</ol>
+    Then a <em>valuation of \(K\)</em> is an map \(\operatorname {val} : K \to   \Gamma \cup   \{ \infty \}\) such that
+    <ol>
+<li>\(\operatorname {val} (a) =  \infty\) if and only if \(a = 0\)</li>
+        <li>\(\operatorname {val} (ab) =  \operatorname {val} (a) +  \operatorname {val} (b)\)</li>
+        <li>\(\operatorname {val} (a + b)  \geq   \min \{ \operatorname {val} (a),  \operatorname {val} (b) \}\)</li>
+</ol>
+    Note that we have equality \(\operatorname {val} (a + b)  \geq   \min \{ \operatorname {val} (a),  \operatorname {val} (b) \}\) when \(\operatorname {val} (a)  \neq   \operatorname {val}  (b)\) -- thise follows from the above axioms by writing \(a = a + b - b\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Remark:</strong> Many authors take \(\Gamma  =  \mathbb  R\) or require \(\Gamma   \subseteq   \mathbb  R\); nothing is lost with this assumption as far as I know. Additionally it is usually convenient to assume that \(1 \in   \Gamma\), which can always be done if you allow rescaling.
+</p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Notes"><details><summary><header><h1>
+<span class="taxon">Notes. </span>Some notes on tropical geometry <a class="slug" href="ikm-0052.html">[ikm-0052]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1410" open="open"><summary><header><h1>
+<span class="taxon">Notation. </span>Tropical geometry notation <a class="slug" href="ikm-0056.html">[ikm-0056]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be a valued field with valuation ring \(R\) with maximal ideal \(\mathfrak  m\) and valuation ring \(\mathbb  k\).
+    <ul><li>\(\overline {a}\): for an element \(a \in  R\), this is the coset of \(a\) in the residue field.</li></ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1412" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Valuation <a class="slug" href="ikm-0053.html">[ikm-0053]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be a field and \(K^ \times\) its multiplicative group, and let \(( \Gamma , +,  \geq )\) be an abelian totally ordered group. The ordering and group law on \(\Gamma\) are extended to the set \(\Gamma   \cup   \{ \infty \}\) via the rules
+    <ol>
+<li>\(\infty   \geq  a\) for all \(a  \in   \Gamma\)</li>
+        <li>\(\infty  + a = a +  \infty  =  \infty  +  \infty  =  \infty\) for all \(a  \in   \Gamma\).</li>
+</ol>
+    Then a <em>valuation of \(K\)</em> is an map \(\operatorname {val} : K \to   \Gamma \cup   \{ \infty \}\) such that
+    <ol>
+<li>\(\operatorname {val} (a) =  \infty\) if and only if \(a = 0\)</li>
+        <li>\(\operatorname {val} (ab) =  \operatorname {val} (a) +  \operatorname {val} (b)\)</li>
+        <li>\(\operatorname {val} (a + b)  \geq   \min \{ \operatorname {val} (a),  \operatorname {val} (b) \}\)</li>
+</ol>
+    Note that we have equality \(\operatorname {val} (a + b)  \geq   \min \{ \operatorname {val} (a),  \operatorname {val} (b) \}\) when \(\operatorname {val} (a)  \neq   \operatorname {val}  (b)\) -- thise follows from the above axioms by writing \(a = a + b - b\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Remark:</strong> Many authors take \(\Gamma  =  \mathbb  R\) or require \(\Gamma   \subseteq   \mathbb  R\); nothing is lost with this assumption as far as I know. Additionally it is usually convenient to assume that \(1 \in   \Gamma\), which can always be done if you allow rescaling.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1416" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Split valuation for an algebraically closed field <a class="slug" href="ikm-0054.html">[ikm-0054]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be an algebraically closed with nontrivial valuation \(\operatorname {val}\), and set \(\Gamma _{ \operatorname {val} } =  \operatorname {val} (K^ \times )\). Then the valuation splits; that is, there is a homomorphism \(\psi :( \Gamma _{ \operatorname {val} }, +) \to  (K^ \times ,  \cdot )\) such that \(\operatorname {val} ( \psi (w))\) for all \(w \in   \Gamma _{ \operatorname {val} }\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1414" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-266.html">[#266]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    We assume that \(1 \in   \Gamma _{ \operatorname {val} }  \subset   \mathbb  R\), see the remark in <a class="link local" href="ikm-0053.html">Definition [ikm-0053]</a>. Since \(K\) is algebraically closed it contains all \(n\)th roots of its elements, hence for any \(a \in  K^ \times\) there is some group homomorphism \(\psi :( \mathbb  Q,+) \to  (K^ \times ,  \cdot )\) with \(\psi (1) = a\). Both \((K^ \times ,  \cdot )\) and \(( \Gamma _{ \operatorname {val} }, +)\) are divisible abelian groups. Since \(\Gamma _{val}\) is an additive subgroup of \(\mathbb  R\) it is torsion free, and hence isomorphic to a (possibly uncountable) direct sum of copies of \(\mathbb  Q\). Given \(w \in   \Gamma _{ \operatorname {val} }\) representing \(1\) in one of the direct summands isomorphic to \(\mathbb  Q\), and any \(a \in  K^ \times\) with \(w =  \operatorname {val} (a)\), there is a homomorphism \(\psi _w: \mathbb  Q \to  K^ \times\) taking \(w\) to \(a\). This satisfies 
+    \[\operatorname {val} ( \psi (mw/n)) =  \frac  mn  \operatorname {val} (a) =  \frac {mw}{n}\]
+    by construction, and by the universal property of direct sums we get the desired \(\psi : \Gamma _{ \operatorname {val} } \to  K^ \times\).
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1418" open="open"><summary><header><h1>
+<span class="taxon">Note. </span>Gröbner bases for fields with split valuations <a class="slug" href="ikm-0057.html">[ikm-0057]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1404" open="open"><summary><header><h1>
+<span class="taxon">Convention. </span>Gröbner basis conventions <a class="slug" href="ikm-0058.html">[ikm-0058]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We assume \(K\) to be a valued field whose valuation has a splitting \(\phi : \Gamma _{ \operatorname {val} } \to  K^ \times\), \(w \mapsto  t^w\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    When \(a \in  K^ \times\) and \(\operatorname {val} (a)  \geq  0\), \(a \in  R\) and hence \(\overline  a  \in   \mathbb  k\), the residue field of \(K\). Splitting ensures that for each \(a \in  K^ \times\) we get a unique element \(\overline {t^{- \operatorname {val} (a)}a}  \in   \mathbb  k\), giving us a group homomorphism \(K^ \times   \to   \mathbb  k^*\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1406" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Initial ideal <a class="slug" href="ikm-0059.html">[ikm-0059]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be as in <a class="link local" href="ikm-0058.html">Convention [ikm-0058]</a> and fix a polynomial \(f \in  K[x_0,...,x_n]\). The tropicalization of \(f\) is the piecewise linear function \(\operatorname {trop} (f): \mathbb  R^{n+1} \to   \mathbb  R\) given by
+    \[\operatorname {trop} (f)(w) =  \min \{ \operatorname {val} (c_u) +  \mathbf  w \cdot   \mathbf  u ~ \mid ~  \mathbf  u  \in   \mathbb  N^{n+1} \} .\]
+    Now fix a weight vector \(\mathbf  w \in   \mathbb  R^{n+1}\) and let 
+    \[W =  \operatorname {trop} (f)( \mathbf  w) =  \min \{ \operatorname {val} (c_{ \mathbf  u}) +  \mathbf  w \cdot   \mathbf  u ~ \mid ~ c_{ \mathbf  u}  \neq  0 \} .\]
+    The <em>initial form</em> with respect to \(w\) is
+    \[\operatorname {in} _{ \mathbf  w} (f) =  \sum _{ \substack { \mathbf  u \in   \mathbb  N^{n+1}  \\   \operatorname {val} (c_{ \mathbf  u}) +  \mathbf  w \cdot   \mathbf  u = W}}\]</p></div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1420" open="open"><summary><header><h1>
+<span class="taxon">Note. </span>Forgetting the phase leads to tropical numbers <a class="slug" href="ikm-005A.html">[ikm-005A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 19, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Here we relate complex numbers to the <span class="link local"><a href="ikm-005B.html" title=" [ikm-005B]">tropical semi-ring</a></span> \(\mathbb  T\). Take a complex number
+    \[z = ae^{i \theta }, ~ a, \theta \in   \mathbb  R, ~ a  \geq  0.\]
+    When passing to the tropical numbers we throw away the phase, \(\theta\). Fix a parameter \(t\) to be a large real number and set
+    \(x =  \log _ta =  \log _t |z|.\)
+    The map \(\operatorname {Log} _t: z \mapsto   \log _t|z|\) is then surjective onto \(\mathbb  T\) after setting \(0 \mapsto  - \infty\), so we may use it to induce arithmetic operations on \(\mathbb  T\). However, since the map is not injective, these operations might be multivalued.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In the case of addition we get an operation
+    \[x ~ \diamondsuit _t~ y :=  \operatorname {Log} _t( \operatorname {Log} _t^{-1}x +  \operatorname {Log} _t^{-1}y),\]
+    where \(\operatorname {Log} _t^{-1}x +  \operatorname {Log} _t^{-1}y =  \{ z + w ~ \mid ~  \operatorname {Log} _t(z) = x,  \operatorname {Log} _t(w) = y \}\), so that \(x~ \diamondsuit _t~ y\) is the image of this set under \(\operatorname {Log} _t\). Since \(\operatorname {Log} _t^{-1}(x)\) is a circle in \(\mathbb  C\), \(x~ \diamondsuit _t~y\) is an interval in \(\mathbb  T\):
+    \[x ~ \diamondsuit _t~ y = [ \log _t(t^x - t^y),  \log _t(t^x + t^y)]  \subset   \mathbb  T.\]
+    To get a single number we may define
+    \[``x +_t y" =  \max \{ x~ \diamondsuit _t ~ y  \}  =  \log _t(t^x + t^y).\]
+    This has a well defined limit when \(t \to  + \infty\):
+    \[``x+y" :=  \lim _{t \to   \infty }(x +_t y)= \lim _{t \to   \infty }  \log _t(t^x + t^y) =  \max \{ x,y \} .\]
+
+    Note also that when \(x  \neq  y\), the minimum value of \(x \diamondsuit _t y\) is also equal to this limit:
+    \[x + y =  \lim _{t \to   \infty } \min \{ x \diamondsuit _t y \}  =  \lim _{t \to   \infty } \log _t|t^x - t^y| =  \max \{ x, y \} ,\]
+    so \(x+y\) is really the single limit of the muti-valued operation \(x \diamondsuit _t y\) and therefore independent of the chosen phases for the preimages of \(x\) and \(y\). If \(x = y\) then \(\min  x \diamondsuit _t y = - \infty\) and is independent of \(t\), so the limit of \(\diamondsuit _t\) for \(t \to  + \infty\) is the <em>multivalued tropical addition</em>
+    \[x  \oplus  y =  \begin {cases} \max \{ a,b \}  &amp; a \neq  b  \\  [ \infty , a] &amp;a=b \end {cases}.\]
+    Multiplication in \(\mathbb  C\) induces a well-defined single-valued operation:
+    \[``xy" =  \operatorname {Log} _t( \operatorname {Log} _t^{-1}x  \cdot   \operatorname {Log} _t^{-1}y) =  \log _t(t^xt^y) = x + y\]
+    where here "\(+\)" denotes the usual addition.
+</p>
+</div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Split valuation for an algebraically closed field <a class="slug" href="ikm-0054.html">[ikm-0054]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be an algebraically closed with nontrivial valuation \(\operatorname {val}\), and set \(\Gamma _{ \operatorname {val} } =  \operatorname {val} (K^ \times )\). Then the valuation splits; that is, there is a homomorphism \(\psi :( \Gamma _{ \operatorname {val} }, +) \to  (K^ \times ,  \cdot )\) such that \(\operatorname {val} ( \psi (w))\) for all \(w \in   \Gamma _{ \operatorname {val} }\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1414" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-266.html">[#266]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    We assume that \(1 \in   \Gamma _{ \operatorname {val} }  \subset   \mathbb  R\), see the remark in <a class="link local" href="ikm-0053.html">Definition [ikm-0053]</a>. Since \(K\) is algebraically closed it contains all \(n\)th roots of its elements, hence for any \(a \in  K^ \times\) there is some group homomorphism \(\psi :( \mathbb  Q,+) \to  (K^ \times ,  \cdot )\) with \(\psi (1) = a\). Both \((K^ \times ,  \cdot )\) and \(( \Gamma _{ \operatorname {val} }, +)\) are divisible abelian groups. Since \(\Gamma _{val}\) is an additive subgroup of \(\mathbb  R\) it is torsion free, and hence isomorphic to a (possibly uncountable) direct sum of copies of \(\mathbb  Q\). Given \(w \in   \Gamma _{ \operatorname {val} }\) representing \(1\) in one of the direct summands isomorphic to \(\mathbb  Q\), and any \(a \in  K^ \times\) with \(w =  \operatorname {val} (a)\), there is a homomorphism \(\psi _w: \mathbb  Q \to  K^ \times\) taking \(w\) to \(a\). This satisfies 
+    \[\operatorname {val} ( \psi (mw/n)) =  \frac  mn  \operatorname {val} (a) =  \frac {mw}{n}\]
+    by construction, and by the universal property of direct sums we get the desired \(\psi : \Gamma _{ \operatorname {val} } \to  K^ \times\).
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

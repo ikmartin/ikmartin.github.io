@@ -1,0 +1,192 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>The character lattice</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1269" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The character lattice <a class="slug" href="ikm-005P.html">[ikm-005P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T = ( \mathbb  C^ \times )^n\) be an algebraic torus over \(\mathbb  C\). The <em>character lattice</em> is the group \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T,  \mathbb  C^ \times )\); <span class="link local"><a href="ikm-000D.html" title=" [ikm-000D]">as is stated here</a></span>. 
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We additionally note that \(M\) is precisely the set of monomials in \(\mathbb  C[T] =  \mathbb  C[x_1^{pm},...,x_n^{ \pm }]\), the coordinate ring of \(T\). Indeed, every element \(\chi   \in  M\) must be a homomorphism of groups and a regular map of varieties. The latter requires that \(\chi\) be given coordinatewise by polynomial maps and the latter that \(\chi\) be a monomial. We often write elements of \(M\) as \(\chi ^ \alpha\) for this reason.
+</p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Note"><details><summary><header><h1>
+<span class="taxon">Note. </span>The character and cocharacter lattice of an algebraic torus <a class="slug" href="ikm-005N.html">[ikm-005N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    These notes are intended as a sort of "cheat sheet" to the character and cocharacter lattice of an algebraic torus. In particular I want to highlight that these objects really are intrinsic to the torus and aren't "copies of \(\mathbb  Z^n\) that appear from thin air. We start by defining algebraic tori:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-928" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Algebraic torus <a class="slug" href="ikm-005O.html">[ikm-005O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be a field. The multiplicative group scheme \(\mathbb  G_m\) is the affine scheme defined by \(xy - 1\) in \(\mathbb  A^2\) with the natural group structure. It's \(k\)-points can be identified with \(k^ \times  = k \setminus   \{ 0 \}\) via projection to an axis; similarly, its \(\ell\)-rational points over any extension \(\ell  / k\) are \(\ell ^ \times\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An <em>algebraic torus</em> over \(k\) is any algebraic group \(T\) which becomes isomorphic to finitely many products of copies of \(\mathbb  G_m\) over some finite extension of \(k\). Over \(\mathbb  C\), all algebraic tori are isomorphic to \(( \mathbb  C^ \times )^n\) for some \(n\).
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We now work exclusively over an algebraically closed field \(k\) of characteristic \(0\); i.e. \(\mathbb  C\) by the Lefschetz principle.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-930" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The character lattice <a class="slug" href="ikm-005P.html">[ikm-005P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T = ( \mathbb  C^ \times )^n\) be an algebraic torus over \(\mathbb  C\). The <em>character lattice</em> is the group \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T,  \mathbb  C^ \times )\); <span class="link local"><a href="ikm-000D.html" title=" [ikm-000D]">as is stated here</a></span>. 
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We additionally note that \(M\) is precisely the set of monomials in \(\mathbb  C[T] =  \mathbb  C[x_1^{pm},...,x_n^{ \pm }]\), the coordinate ring of \(T\). Indeed, every element \(\chi   \in  M\) must be a homomorphism of groups and a regular map of varieties. The latter requires that \(\chi\) be given coordinatewise by polynomial maps and the latter that \(\chi\) be a monomial. We often write elements of \(M\) as \(\chi ^ \alpha\) for this reason.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-932" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The cocharacter lattice of an algebraic torus <a class="slug" href="ikm-005Q.html">[ikm-005Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>cocharacter lattice</em> of the algebraic torus \(T = ( \mathbb  C^ \times )^n\) is the set of one-paramter subgroups \(N =  \operatorname {Hom} _{ \mathsf {alg-grp} }( \mathbb  C^ \times , T)\). It has a <span class="link local"><a href="ikm-005S.html" title=" [ikm-005S]">perfect pairing</a></span> with the character lattice \(M\) and is therefore naturally isomorphic to its dual \(\operatorname {Hom} _{ \mathbb  Z}(M, \mathbb  Z)\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-934" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Character and cocharacter lattice of a torus are both \(\mathbb  Z^n\) <a class="slug" href="ikm-005R.html">[ikm-005R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <span class="link local"><a href="ikm-005P.html" title=" [ikm-005P]">character lattice</a></span> and <span class="link local"><a href="ikm-005Q.html" title=" [ikm-005Q]">cocharacter lattice</a></span> of the algebraic torus \(T = ( \mathbb  C^ \times )^n\) can both be identified with \(\mathbb  Z^n\). Elements of \(M\) are precisely the monomials of \(\mathbb  C[T] =  \mathbb  C[x_1^{ \pm },...,x_n^{ \pm }]\) and hence we have an identification \(M \cong   \mathbb  Z^n\) via
+    \[x_1^{ \alpha _1} \cdot  ... \cdot  x_n^{ \alpha _n}  \mapsto  ( \alpha _1,..., \alpha _n) \in   \mathbb  Z\]
+    or in multinomial notation
+    \[x^ \alpha   \mapsto   \alpha .\]
+    Similarly, every one paramter subgroup \(\lambda   \in  N\) is a regular map \(\mathbb  C^ \times   \to  T\) and is hence given coordinatewise by \(t \mapsto  (f_1(t),...,f_n(t))\) for some polynomials \(f_i \in   \mathbb  C[t^ \pm ]\). Requiring this map to be a group homomorphism necessitates that each \(f_i\) be a monomial, hence this map takes the form
+    \[\varphi _ \beta :t \mapsto  (t^{ \beta _1},...,t^{ \beta _n})\]
+    for some \(\beta \in   \mathbb  Z\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-936" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Perfect pairing between the character and cocharacter lattice <a class="slug" href="ikm-005S.html">[ikm-005S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an <span class="link local"><a href="ikm-005O.html" title=" [ikm-005O]">algebraic torus over </a>\(T\)</span> and \(M\) and \(N\) its <span class="link local"><a href="ikm-005P.html" title=" [ikm-005P]">character</a></span> and <span class="link local"><a href="ikm-005Q.html" title=" [ikm-005Q]">cocharacter</a></span> lattices respectively.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    There exists a perfect pairing \[\langle \cdot , \cdot \rangle :N \times  M \to   \mathbb  Z\] of \(N\) and \(M\). Recall that every element of \(M\) is a morphism of algebraic groups \(T \to   \mathbb  C^ \times\) which can be written as a monomial \(\chi ^ \alpha\) and that every element of \(N\) is a map \(\varphi _ \beta : \mathbb  C^ \times   \to  T\) given coordinate-wise by \(t \mapsto  (t^{ \beta _1},...,t^{ \beta _n})\). Composition then gives us a map \(\mathbb  C^* \to   \mathbb  C^*\), which is an integer under the identification \(\operatorname {Hom} _{ \mathsf {alg-grp} }( \mathbb  C^ \times ,  \mathbb  C^ \times ) \cong   \mathbb  Z\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In coordinates, it is clear that this is simply the dot product:
+    \[\langle   \varphi _ \beta ,  \chi ^ \alpha \rangle  =  \chi ^ \alpha \circ \varphi _ \beta  =  \chi ^ \alpha (t^{ \alpha _1},...,t^{ \alpha _n}) = t^{alpha_1 \beta _1 + ... +  \alpha _n \beta _n}.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We can also interpret this geometrically: the map \(\chi _ \alpha \circ   \varphi _ \alpha\) is a rational map on \(\mathbb  C\), and the integer \(\langle   \chi ^ \alpha ,  \varphi _ \beta \rangle\) is its order of vanishing at \(0\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Finally, the map \(\varphi _ \alpha   \mapsto   \langle   \varphi _ \alpha , - \rangle\) gives us an isomorphism \(N \to   \operatorname {Hom} _{ \grp }(M, \mathbb  Z)  \cong \mathbb  Z^n\), and thus this is a perfect pairing and we are vindicated in calling \(N\) the "dual of \(M\)".
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-938" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Roles of \(M\) and \(N\) in the construction of toric varieties <a class="slug" href="unstable-262.html">[#262]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        I'd now like to highlight the roles of \(M\) and \(N\) in the construction of affine toric varieties. It is affine semigroups/monoids contained in the character lattice \(M\), not \(N\), that give us toric varieties. Indeed, given any monoid  \(P\) in \(M\), we can build \(U_P =  \operatorname {Spec}   \mathbb  C[P]\) in which sits the torus \(T\). The <span class="link local"><a href="ikm-002F.html" title=" [ikm-002F]">closed points</a></span> are easy to describe; they are <span class="link local"><a href="ikm-005T.html" title=" [ikm-005T]">morphisms of monoids</a></span> from \(P\) to \(\mathbb  C\) where \[\mathbb  C =  \mathbb  C^{ \times }  \cup   \{ 0 \}\] is regarded as a monoid under multiplication. However, \(U_P\), constructed in this way, is not necessarily normal since \(P\) is not necessarily saturated.
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Associated to the monoid \(P \subset  M\) is a <em>cone</em> \(\sigma _P \in  N\) defined
+        \[\sigma _P =  \{ n \in  N ~ \mid ~  \langle  n, m \rangle   \geq  0  \text { for all } m \in  P \} .\]
+        We can then dualize this to get back something in \(M\); setting \(\sigma  =  \sigma _P\) we get
+        \[\sigma ^ \vee  =  \{ m  \in  M ~ \mid ~  \langle  n, m \rangle   \geq  0  \text { for all } n  \in   \sigma \} .\]
+        However, \(\sigma ^ \vee\) is saturated: if \(k  \in   \mathbb  N  \setminus   \{ 0 \}\) and \(m \in  M\), then
+        \[\langle  n, km \rangle   \geq   \implies  k \langle  n, m \rangle   \geq  0  \implies   \langle  n, m \rangle   \geq  0.\]
+        So by starting with cones in \(N\) rather than arbitrary monoids in \(M\), we ensure that the varieties we construct are normal. The words "rational polyhedral" attached to the front of "cone" then ensure that our cone is finitely generated (polyhedral) by elements of the lattice \(N\) (rational).
+    </p>
+</div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Remark"><details><summary><header><h1>
+<span class="taxon">Remark. </span>Character and cocharacter lattice of a torus are both \(\mathbb  Z^n\) <a class="slug" href="ikm-005R.html">[ikm-005R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <span class="link local"><a href="ikm-005P.html" title=" [ikm-005P]">character lattice</a></span> and <span class="link local"><a href="ikm-005Q.html" title=" [ikm-005Q]">cocharacter lattice</a></span> of the algebraic torus \(T = ( \mathbb  C^ \times )^n\) can both be identified with \(\mathbb  Z^n\). Elements of \(M\) are precisely the monomials of \(\mathbb  C[T] =  \mathbb  C[x_1^{ \pm },...,x_n^{ \pm }]\) and hence we have an identification \(M \cong   \mathbb  Z^n\) via
+    \[x_1^{ \alpha _1} \cdot  ... \cdot  x_n^{ \alpha _n}  \mapsto  ( \alpha _1,..., \alpha _n) \in   \mathbb  Z\]
+    or in multinomial notation
+    \[x^ \alpha   \mapsto   \alpha .\]
+    Similarly, every one paramter subgroup \(\lambda   \in  N\) is a regular map \(\mathbb  C^ \times   \to  T\) and is hence given coordinatewise by \(t \mapsto  (f_1(t),...,f_n(t))\) for some polynomials \(f_i \in   \mathbb  C[t^ \pm ]\). Requiring this map to be a group homomorphism necessitates that each \(f_i\) be a monomial, hence this map takes the form
+    \[\varphi _ \beta :t \mapsto  (t^{ \beta _1},...,t^{ \beta _n})\]
+    for some \(\beta \in   \mathbb  Z\).
+</p></div></details></section><section class="block" data-taxon="Remark"><details><summary><header><h1>
+<span class="taxon">Remark. </span>Perfect pairing between the character and cocharacter lattice <a class="slug" href="ikm-005S.html">[ikm-005S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an <span class="link local"><a href="ikm-005O.html" title=" [ikm-005O]">algebraic torus over </a>\(T\)</span> and \(M\) and \(N\) its <span class="link local"><a href="ikm-005P.html" title=" [ikm-005P]">character</a></span> and <span class="link local"><a href="ikm-005Q.html" title=" [ikm-005Q]">cocharacter</a></span> lattices respectively.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    There exists a perfect pairing \[\langle \cdot , \cdot \rangle :N \times  M \to   \mathbb  Z\] of \(N\) and \(M\). Recall that every element of \(M\) is a morphism of algebraic groups \(T \to   \mathbb  C^ \times\) which can be written as a monomial \(\chi ^ \alpha\) and that every element of \(N\) is a map \(\varphi _ \beta : \mathbb  C^ \times   \to  T\) given coordinate-wise by \(t \mapsto  (t^{ \beta _1},...,t^{ \beta _n})\). Composition then gives us a map \(\mathbb  C^* \to   \mathbb  C^*\), which is an integer under the identification \(\operatorname {Hom} _{ \mathsf {alg-grp} }( \mathbb  C^ \times ,  \mathbb  C^ \times ) \cong   \mathbb  Z\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In coordinates, it is clear that this is simply the dot product:
+    \[\langle   \varphi _ \beta ,  \chi ^ \alpha \rangle  =  \chi ^ \alpha \circ \varphi _ \beta  =  \chi ^ \alpha (t^{ \alpha _1},...,t^{ \alpha _n}) = t^{alpha_1 \beta _1 + ... +  \alpha _n \beta _n}.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We can also interpret this geometrically: the map \(\chi _ \alpha \circ   \varphi _ \alpha\) is a rational map on \(\mathbb  C\), and the integer \(\langle   \chi ^ \alpha ,  \varphi _ \beta \rangle\) is its order of vanishing at \(0\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Finally, the map \(\varphi _ \alpha   \mapsto   \langle   \varphi _ \alpha , - \rangle\) gives us an isomorphism \(N \to   \operatorname {Hom} _{ \grp }(M, \mathbb  Z)  \cong \mathbb  Z^n\), and thus this is a perfect pairing and we are vindicated in calling \(N\) the "dual of \(M\)".
+</p>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Torus action on a vector space is diagonalizable <a class="slug" href="ikm-000D.html">[ikm-000D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose a torus \(T  \cong  ( \mathbb  C^ \times )^n\) with <span class="link local"><a href="ikm-000E.html" title=" [ikm-000E]">character lattice</a></span> \(M\) acts linearly on a finite dimensional vector space \(W\). Let \(\chi ^m: T \to   \mathbb  C^ \times\) be the character corresponding to \(m \in  M\) and define
+    \[W_m =  \{ w \in  W ~ \mid ~ t \cdot  w =  \chi ^m(t)w, ~ \textrm { for all } t \in  T \}\]
+    be the <em>eigenspace</em> of \(\chi ^m\). Then the following is a direct sum decomposition of \(W\):
+    \[W =  \bigoplus _{m \in  M} W_m.\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1263" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-351.html">[#351]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    See <span class="link local"><a href="springer-0001.html" title=" [springer-0001]">[springer-0001, Thm 3.2.3]</a></span>.
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

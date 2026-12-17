@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Finite morphisms are affine and proper</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-2894" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Finite morphisms are affine and proper <a class="slug" href="ikm-003E.html">[ikm-003E]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A morphism of schemes \(f:X \to  S\) is finite if and only if it is affine and proper.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2872" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-327.html">[#327]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Justification needed.</a></span>
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Exercise"><details><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 4.1.3 <a class="slug" href="ikm-003C.html">[ikm-003C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be an integral, separated, regular, one-dimensional scheme of finite type over \(k\), which is <em>not</em> proper over \(k\). Then \(X\) is affine. [Hint: Embed \(X\) in a proper curve \(\overline {X}\) over \(k\), and use <span class="link local"><a href="ikm-003B.html" title=" [ikm-003B]">Exercise 4.1.2</a></span> to construct a morphism \(f: \overline {X}  \to   \mathbb  P^1\) such that \(f^{-1}( \mathbb  A^1) = X\).]
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1918" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-328.html">[#328]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose first that we have the \(\overline  X\) from the hint, so that there is an open immersion \(\iota :X \to   \overline {X}\) mapping \(X\) isomorphically onto an open set \(\overline {X}  \setminus   \{ P_1,...,P_r \}\). According to <span class="link local"><a href="ikm-003B.html" title=" [ikm-003B]">Exercise 4.1.2</a></span>, we can find a rational function \(f \in  K( \overline {X})\) which has poles at \(P_1,...,P_r\) and is regular everywhere else. This rational function \(g(x)/h(x)\) gives us a map \(\varphi : \overline {X}  \to   \mathbb  P^1\) defined \(x \mapsto   \left [1: \frac {g(x)}{h(x)} \right ][h(x):g(x)]\). Since \(g(x)/h(x)\) is regular at precisely \(\iota (X) =  \overline {X}  \setminus   \{ P_1,...,P_r \}\), we have that
+        \[\iota (X) =  \varphi ^{-1}( \mathbb  P^1  \setminus   \{ [0:1] \} )  = \varphi ^{-1}( \mathbb  A^1).\]
+        By <span class="link local"><a href="ikm-003D.html" title=" [ikm-003D]">Hartshorne Theorem II.6.8</a></span>, since \(\varphi\) is not constant, it is a finite morphism, and thus <span class="link local"><a href="ikm-003E.html" title=" [ikm-003E]">necessarily affine</a></span>.
+</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        It thus suffices to find a proper curve \(\overline {X}\) and an open immersion \(X \xrightarrow { \iota }  \overline {X}\). This can be done either by Nagata compactification, which says that every variety can be embedded as an open dense subset of a complete variety (<span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Remark II.4.10.1</a></span>), or by the taking \(\overline {X}\) to be the scheme \(t(C_K)\), where \(C_K\) is the abstract variety constructed as the set of all discrete valuation rings of \(K = K(X)\) in <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne I.6</a></span>.
+    </p>
+</div></details></section>
+ 
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>More justification required <a class="slug" href="justification.html">[justification]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See backlinks for list of trees requiring more justification.
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

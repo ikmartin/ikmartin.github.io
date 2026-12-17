@@ -1,0 +1,84 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>The canonical divisor of \mathbb  P^n</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-2468" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>The canonical divisor of \(\mathbb  P^n\) <a class="slug" href="ikm-0044.html">[ikm-0044]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The canonical divisor of \(\mathbb  P^n\) is \(\mathcal  O_{ \mathbb  P^n}(-n-1)\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2286" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-288.html">[#288]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Proof ommitted</a></span>.
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Corollary"><details><summary><header><h1>
+<span class="taxon">Corollary. </span>Degree/genus formula for a complete intersection in \(\mathbb  P^3\) <a class="slug" href="ikm-0040.html">[ikm-0040]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(C\) be the complete intersection of hypersurfaces \(S_1\) and \(S_2\) of degrees \(d_1\) and \(d_2\) respectively in \(\mathbb  P^3\). Then
+    \[g(C) =  \frac12 (d_1d_2(d_1 + d_2 - 4) + 2).\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1444" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-291.html">[#291]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We first show that the normal bundle of \(C\) in \(\mathbb  P^3\) is \(\mathcal  O(d_1)  \oplus   \mathcal  O(d_2)\) restricted to \(C\). 
+
+        Due to <a class="link local" href="ikm-0043.html">Lemma [ikm-0043]</a>, \(N_{S_i/ \mathbb  P^3} =  \mathcal  O_{ \mathbb  P^3}(d_i)  \otimes   \mathcal  O_Y\). By definition, \(\mathcal  N_{C/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{C}\) and \(\mathcal  N_{S_i/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{S_i}\), so there is a canonical quotient map
+        \[\mathcal  N_{C/ \mathbb  P^3} \to   \mathcal  N_{S_i/ \mathbb  P^3}|_C\]
+        since \(\mathcal  T_C\) is a subsheaf of \(\mathcal  T_{S_i}\). This gives us a morphism
+        \[\varphi : \mathcal  N_{C/ \mathbb  P}  \to   \mathcal  N_{S_1/ \mathbb  P^3}|_C \oplus   \mathcal  N_{S_1/ \mathbb  P^3}|_C =  \mathcal  T_X/( \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}).\]
+        Both of these bundles have the same rank at each point. Furthermore, since \(C\) is smooth, \(S_1\) and \(S_2\) intersect transversally at each point of \(C\) and thus \(\mathcal  T_C =  \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}\). Together, these two observations imply that \(\varphi\) is an isomorphism. Thus,
+        \[\mathcal  N_{C/ \mathbb  P^3}  \cong   \mathcal  O_{ \mathbb  P^3}(d_1)|_C  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1)|_C\]</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We now wish to apply adjunction (<a class="link local" href="ikm-0041.html">Theorem [ikm-0041]</a>). Before doing so, we note that
+        \[\bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) =  \mathcal  O_{ \mathbb  P^3}(d_1 + d_2)\]
+        by general properties of exterior powers. <span class="link local"><a href="ikm-0044.html" title=" [ikm-0044]">Remembering that the canonical sheaf of </a>\(\mathbb  P^3\)<a href="ikm-0044.html" title=" [ikm-0044]"> is</a></span> \(\mathcal  O_{ \mathbb  P^3} (-4)\), applying adjunction gives us
+        \[\begin {aligned}K_C              &amp; \cong   \left (K_{ \mathbb  P^3} \otimes   \left ( \bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) \right ) \right )|_C  \\              &amp; \cong   \left ( \mathcal  O_{ \mathbb  P^3}(-4) \otimes   \mathcal  O_{ \mathbb  P^3}(d_1 + d_2) \right )|_C  \\              &amp; \cong   \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_2)|_C.          \end {aligned}\]
+        <span class="link local"><a href="ikm-003Q.html" title=" [ikm-003Q]">Using the fact that </a>\(\operatorname {deg} (K_C) = 2g(C) - 2\)</span> and <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne exercise II.6.2</a></span>, we obtain
+        \[2g(C) - 2 =  \operatorname {deg} (C) \cdot   \operatorname {deg} ( \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_1)),\]
+        and rearranging gives us the desired genus/degree formula.
+    </p>
+</div></details></section>
+ 
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>More justification required <a class="slug" href="justification.html">[justification]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See backlinks for list of trees requiring more justification.
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

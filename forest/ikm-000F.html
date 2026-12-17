@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>The character lattice of a torus is a free abelian group</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-4112" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>The character lattice of a torus is a free abelian group <a class="slug" href="ikm-000F.html">[ikm-000F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The character group of a torus \(T  \cong  ( \mathbb  C^*)^n\) is a free abelian group of rank \(n\), i.e. there is a (non-canonical) isomorphism \(\operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)  \cong   \mathbb  Z^{ \oplus  n}\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3640" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-350.html">[#350]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose \(f:T \to   \mathbb  C^*\) is a morphism of algebraic groups. Then \(f\) is regular and in particular
+        \[f \in   \Gamma (T,  \mathcal  O_T) =  \mathbb  C[z_1^{ \pm },...,z_n^{ \pm }],\]
+        the coordinate ring of \(T\). However \(f\) is also a group homomorphism so \(f(t^{-1}) = f(t)^{-1}\) for each \(t \in   \mathbb  C\). Thus \(f\) has a multiplicative inverse \(t \mapsto  f(t)^{-1}\) in \(\Gamma (T, \mathcal  O_T)\) and is therefore a monomial by <span class="link local"><a href="ikm-000J.html" title=" [ikm-000J]">[ikm-000J]</a></span>. In coordinates, there must then exist \(m = (a_1,...,a_n) \in   \mathbb  Z^{ \oplus  n}\) such that \(f(z_1,...,z_n) = z_1^{a_1} \cdot ... \cdot  z_n^{a_n}\), giving us an inclusion \(\operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)  \subseteq   \mathbb  Z^{ \oplus  n}\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The reverse inclusion is clear; take 
+        \(m = (a_1,...,a_n) \in   \mathbb  Z^{ \oplus  n}\) and define 
+        \[\chi _m(z_1,...,z_n) = z_1^{a_1} \cdot ... \cdot  z_n^{a_n}.\]</p>
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Representation theory of tori <a class="slug" href="ikm-000L.html">[ikm-000L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-4048" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Characters and weights of a torus <a class="slug" href="ikm-000K.html">[ikm-000K]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An algebraic group homomomrphism \(\chi :T \to   \mathbb  C^ \times\) is called a <em>character</em> or <em>weight</em> of \(T\). The set \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^ \times )  \cong   \mathbb  Z^{ \oplus  n}\) is called the <em>character</em> or <em>weight lattice</em>; c.f. <span class="link local"><a href="ikm-000F.html" title=" [ikm-000F]">[ikm-000F]</a></span>.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-4052" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>The group of units of the Laurant polynomial ring of a domain is the monomials <a class="slug" href="ikm-000I.html">[ikm-000I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(R\) be an integral domain. Then the units of \(R[x,x^{-1}]\) are precisely the monomials.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-4050" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-349.html">[#349]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Suppose the Laurent polynomial
+    \[f(x) = a_{m}x^{m} + a_{m+1}x^{m+1} + ... + a_{m+k}x^{m+k}\]
+    is a unit with inverse
+    \[g(x) = b_{n}x^{n} + b_{n+1}x^{n+1}... + b_{n+ \ell }x^{n+ \ell }\]
+    so that
+    \[f(x) \cdot  g(x) =  \sum _{c \in  M} \sum _{i+j=c}a_ib_jx^c ~ = ~1.\]
+    Examining the above decomposition of the product \(f(x)g(x)\) by degree, we see that because \(n_1 + m_1 &lt; n_i + m_j\) whenever \((i,j)  \neq  (1,1)\) either \(a_{m}b_{n} = 0\) (if \(m + n  \neq  0\)) or \(a_{m}b_{n} = 1\) (if \(m + n = 0\)). If \(m + n  \neq  0\) then \(b_{n} = 0\) since \(R\) is an integral domain. If \(m+n = 0\) then \((m+k) + (n+ \ell ) &gt; 0\), hence \(a_{m+k} \cdot  b_{n+ \ell } = 0\) so either \(a_{m+k} = 0\) or \(b_{n+ \ell } = 0\). This implies one of \(a_m, b_n, a_{m+k}\) or \(b_{n+ \ell }\) must be zero, so we may reduce either \(k\) or \(\ell\) by one. This process terminates when \(k =  \ell  = 1\), implying \(f\) and \(g\) are both monomials.
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-4056" open="open"><summary><header><h1>
+<span class="taxon">Corollary. </span>Units of the coordinate ring of a torus <a class="slug" href="ikm-000J.html">[ikm-000J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(M \cong   \mathbb  Z^{ \oplus  n}\) be a free abelian group of rank \(n &lt;  \infty\). The units of \(\mathbb  C[M] =  \mathbb  C[z_1^{ \pm },...,z_n^{ \pm }]\) are precisely the monomials \(z^m = z_1^{a_1} \cdot  ...  \cdot  z_n^{a_n}\), \(m = (a_1,...,a_n)\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-4054" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-348.html">[#348]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Recursively apply <span class="link local"><a href="ikm-000I.html" title=" [ikm-000I]">[ikm-000I]</a></span> to \(\mathbb  C[z_1^{ \pm },...,z_{i-1}^{ \pm }][z_i^{ \pm }]\).
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-4058" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>The character lattice of a torus is a free abelian group <a class="slug" href="ikm-000F.html">[ikm-000F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The character group of a torus \(T  \cong  ( \mathbb  C^*)^n\) is a free abelian group of rank \(n\), i.e. there is a (non-canonical) isomorphism \(\operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)  \cong   \mathbb  Z^{ \oplus  n}\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3640" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-350.html">[#350]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose \(f:T \to   \mathbb  C^*\) is a morphism of algebraic groups. Then \(f\) is regular and in particular
+        \[f \in   \Gamma (T,  \mathcal  O_T) =  \mathbb  C[z_1^{ \pm },...,z_n^{ \pm }],\]
+        the coordinate ring of \(T\). However \(f\) is also a group homomorphism so \(f(t^{-1}) = f(t)^{-1}\) for each \(t \in   \mathbb  C\). Thus \(f\) has a multiplicative inverse \(t \mapsto  f(t)^{-1}\) in \(\Gamma (T, \mathcal  O_T)\) and is therefore a monomial by <span class="link local"><a href="ikm-000J.html" title=" [ikm-000J]">[ikm-000J]</a></span>. In coordinates, there must then exist \(m = (a_1,...,a_n) \in   \mathbb  Z^{ \oplus  n}\) such that \(f(z_1,...,z_n) = z_1^{a_1} \cdot ... \cdot  z_n^{a_n}\), giving us an inclusion \(\operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)  \subseteq   \mathbb  Z^{ \oplus  n}\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The reverse inclusion is clear; take 
+        \(m = (a_1,...,a_n) \in   \mathbb  Z^{ \oplus  n}\) and define 
+        \[\chi _m(z_1,...,z_n) = z_1^{a_1} \cdot ... \cdot  z_n^{a_n}.\]</p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-4060" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Torus action on a vector space is diagonalizable <a class="slug" href="ikm-000D.html">[ikm-000D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose a torus \(T  \cong  ( \mathbb  C^ \times )^n\) with <span class="link local"><a href="ikm-000E.html" title=" [ikm-000E]">character lattice</a></span> \(M\) acts linearly on a finite dimensional vector space \(W\). Let \(\chi ^m: T \to   \mathbb  C^ \times\) be the character corresponding to \(m \in  M\) and define
+    \[W_m =  \{ w \in  W ~ \mid ~ t \cdot  w =  \chi ^m(t)w, ~ \textrm { for all } t \in  T \}\]
+    be the <em>eigenspace</em> of \(\chi ^m\). Then the following is a direct sum decomposition of \(W\):
+    \[W =  \bigoplus _{m \in  M} W_m.\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1263" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-351.html">[#351]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    See <span class="link local"><a href="springer-0001.html" title=" [springer-0001]">[springer-0001, Thm 3.2.3]</a></span>.
+</div></details></section>
+ 
+</div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Characters and weights of a torus <a class="slug" href="ikm-000K.html">[ikm-000K]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An algebraic group homomomrphism \(\chi :T \to   \mathbb  C^ \times\) is called a <em>character</em> or <em>weight</em> of \(T\). The set \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^ \times )  \cong   \mathbb  Z^{ \oplus  n}\) is called the <em>character</em> or <em>weight lattice</em>; c.f. <span class="link local"><a href="ikm-000F.html" title=" [ikm-000F]">[ikm-000F]</a></span>.
+</p></div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Corollary"><details><summary><header><h1>
+<span class="taxon">Corollary. </span>Units of the coordinate ring of a torus <a class="slug" href="ikm-000J.html">[ikm-000J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(M \cong   \mathbb  Z^{ \oplus  n}\) be a free abelian group of rank \(n &lt;  \infty\). The units of \(\mathbb  C[M] =  \mathbb  C[z_1^{ \pm },...,z_n^{ \pm }]\) are precisely the monomials \(z^m = z_1^{a_1} \cdot  ...  \cdot  z_n^{a_n}\), \(m = (a_1,...,a_n)\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-4054" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-348.html">[#348]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Recursively apply <span class="link local"><a href="ikm-000I.html" title=" [ikm-000I]">[ikm-000I]</a></span> to \(\mathbb  C[z_1^{ \pm },...,z_{i-1}^{ \pm }][z_i^{ \pm }]\).
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

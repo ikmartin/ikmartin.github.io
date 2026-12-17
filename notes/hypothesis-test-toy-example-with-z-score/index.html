@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hypothesis Test Toy Example With Z-Score — Isaac Martin</title>
+  <!-- Tab icon. Every href is base_url-relative like the stylesheets below, because
+       pages sit at varying depths and the site has to work at any serving root. The
+       16px render is not a plain downscale of the 32 -- see docs/icons.md. -->
+  <link rel="icon" href="../../assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <!-- Stylesheets, in cascade order. The order is load-bearing, not cosmetic:
+       content.css must precede components.css, since their heading rules tie on
+       specificity. See the note at the top of tokens.css. -->
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/rail.css">
+  <link rel="stylesheet" href="../../assets/css/content.css">
+  <link rel="stylesheet" href="../../assets/css/table.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/environments.css">
+  <script src="../../assets/js/mathjax-config.js"></script>
+  <script id="MathJax-script" async
+          src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body class="is-note"
+      data-base="../../"
+      data-note-url="notes/hypothesis-test-toy-example-with-z-score/"
+      data-note-title="Hypothesis Test Toy Example With Z-Score">
+  <!-- Left rail: permanent nav, then the two page-scoped blocks. Contents sits above Visited on purpose -- the visited path grows as you read, so putting the growing block last keeps the reading aid at a stable position. Visited stays hidden until there is something in it. -->
+  <aside class="rail">
+    <a class="rail-title" href="../../index.html">Isaac Martin</a>
+    <nav class="rail-nav" aria-label="Main">
+      <a href="../../research/">Research</a>
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/" class="active">Notes</a>
+        <a href="../../forest/">Forest</a>
+    </nav>
+
+    
+
+    <nav class="rail-block rail-visited" id="visited" aria-label="Notes visited this session" hidden>
+      <p class="rail-label">Visited Notes</p>
+      <ul class="visited-list" id="visited-list"></ul>
+    </nav>
+  </aside>
+
+  <div class="column">
+    <main class="content" id="main">
+      <a class="back-link" id="back-link" hidden>← last note</a>
+      <h1 class="page-title">Hypothesis Test Toy Example With Z-Score</h1>
+      <p class="note-meta"><span class="taxon">example</span></p>
+
+      <article class="note">
+<p>
+A machine fills cereal boxes with 500g of cereal. The long-term standard deviation of the box weight is 10g. You measure 25 samples and get a mean of 496g. Is the machine broken or is this merely noise?
+</p>
+
+<p>
+\(H_0:\) The machine is not broken, i.e. \(\mu = 500\)
+\(H_1\): The machine is broken, i.e. \(\mu \neq 500\)
+Significance level: \(\alpha = 0.05\).
+</p>
+
+<p>
+<b>1. Check conditions</b>
+</p>
+<ul class="org-ul">
+<li>the standard deviation \(\sigma\) is known, so this can use a <a class="idlink" data-note="z-score-or-standard-score" href="../../notes/z-score-or-standard-score/">z-test</a> rather than a <a class="idlink" data-note="t-test-in-statistics" href="../../notes/t-test-in-statistics/">t-test</a>.</li>
+<li>the boxes are filled independently</li>
+<li>the sample mean is approximately a normal random variable, this holds either because the fill weights are normal (an assumption) or because of the <a class="idlink" data-note="central-limit-theorem" href="../../notes/central-limit-theorem/">central limit theorem</a>.</li>
+</ul>
+
+<p>
+<b>2. Compute Z-statistic</b>
+The estimator we&rsquo;re using is the <a class="idlink" data-note="sample-mean" href="../../notes/sample-mean/">sample mean</a>, and for iid random samples with variance \(\sigma^2\) its variance is given by
+</p>
+\begin{align*}
+  \Var(\overline X) &= \Cov(\overline X, \overline X) \\
+&= \frac{1}{n^2}\Cov(X_1 + ... + X_n, X_1 + ... + X_n) \\
+&= \frac{1}{n^2} \sum_{i=1}^n\Cov(X_i, X_i) \\
+&= \frac{1}{n^2} (n\sigma^2) = \frac{\sigma^2}{n}.
+\end{align*}
+<p>
+Hence the standard error, defined as the standard deviation of the sample mean, is \(SE = \sigma/\sqrt{n} = 10/\sqrt{25} = 2\). The z-score of the sample mean is then
+</p>
+\begin{align*}
+z = \frac{\overline X - \mu}{SE} = \frac{496 - 500}{2} = -2.
+\end{align*}
+<p>
+Note that, as a consequence, the random variable \(Z\) defined as above (thought of as a random variable depending on the samples) is a standard normal random variable. This is because \(\overline X \sim N(500, 2^2)\) and so subtracting \(500 \) and dividing by \(2\) gives \(Z \sim N(0,1)\).
+</p>
+
+<p>
+<b>3. Check the p-value to reject or accept</b>
+The \(p\)-value here is the probability that, if \(H_0\) is true, we would observe a value of \(z\) at least as extreme as the one we observed. As phrased, \(H_1\) is two-tailed, so the probability we want is
+</p>
+\begin{align*}
+p = P(Z < -|z|) + P(Z > |z|) = 2\cdot P(Z < -|z|) = 2\cdot (\Phi(-2))
+\end{align*}
+<p>
+where \(\Phi\) is the CDF of the standard normal distribution. \(\Phi(-2) \approx 0.02275\), so
+</p>
+\begin{align*}
+  p \approx 0.0455 < 0.05.
+\end{align*}
+<p>
+Hence the data is inconsistent with a well-calibrated machine at 5% significance.
+</p>
+
+<section class="backlinks">
+  <h2>Backlinks <span class="count">3</span></h2>
+  <ul>
+    <li><a data-note="sample-mean" href="../../notes/sample-mean/">Sample Mean</a></li>
+    <li><a data-note="t-test-in-statistics" href="../../notes/t-test-in-statistics/">T-Test In Statistics</a></li>
+    <li><a data-note="z-score-or-standard-score" href="../../notes/z-score-or-standard-score/">Z-Score Or Standard Score</a></li>
+  </ul>
+</section>
+</article>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© Isaac Martin</span>
+      <span>Built from Org</span>
+    </footer>
+  </div>
+
+  <script src="../../assets/js/trail.js"></script>
+  <script src="../../assets/js/notes-table.js"></script>
+  <script src="../../assets/js/preview.js"></script>
+
+  <!-- ⌘K command palette (ninja-keys): jumps to any PUBLISHED note. No visible
+       nav trigger — ninja-keys binds Cmd/Ctrl+K itself. The item list
+       (notes-index.json) is published-only in every build, so private note
+       titles never ship. -->
+  <ninja-keys placeholder="Search published notes…" hideBreadcrumbs></ninja-keys>
+  <!-- +esm bundle: bare imports (lit, hotkeys-js) resolved so the module loads in
+       the browser and registers <ninja-keys>. The plain dist/ build does NOT. -->
+  <script type="module"
+          src="https://cdn.jsdelivr.net/npm/ninja-keys@1.2.2/+esm"></script>
+  <script>
+    (function () {
+      var BASE = "../../";
+      Promise.all([
+        fetch(BASE + "notes-index.json").then(function (r) { return r.ok ? r.json() : []; }),
+        customElements.whenDefined("ninja-keys")
+      ]).then(function (res) {
+        var ninja = document.querySelector("ninja-keys");
+        ninja.data = res[0].map(function (it, i) {
+          return {
+            id: "n" + i,
+            title: it.title,
+            section: it.taxon || "Notes",
+            keywords: it.taxon || "",
+            handler: function () { window.location.href = BASE + it.url; }
+          };
+        });
+      }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>

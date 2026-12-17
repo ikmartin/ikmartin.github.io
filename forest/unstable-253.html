@@ -1,0 +1,68 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title></title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-915" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-253.html">[#253]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose first that we have a morphism \(\varphi : \operatorname {Spec}  A \to  X\). The scheme \(\operatorname {Spec}  \) consists of a single point, the maximal ideal \(p = ( \varepsilon )\), so this morphism is entirely determined by the image \(x =  \varphi (p)\) and the map on stalks \(\varphi ^ \sharp :  \mathcal  O_{X,x}  \to  A\). This is compatible with the structure map \(X \to   \operatorname {Spec}  k\), so passing to residue fields we get a composition
+        \[k \to  k(x) \to  k\]
+        which is an isomorphism on \(k\). Thus \(k(x) = k\), so \(x\) is \(k\)-rational. Notice also that since \(\varphi\) is a map of schemes, \(\varphi ^ \sharp ( \mathfrak  m_x)  \subset  ( \varepsilon )\), and consequently we \(\varphi ^ \sharp ( \mathfrak  m_x^2)  \subset  ( \varepsilon ^2) = 0\) in \(A\). This gives us a well defined morphism \(\overline { \varphi ^sharp}: \mathfrak  m_x/ \mathfrak  m_x^2  \to  ( \varepsilon )/( \varepsilon ^2) = k\). This is \(k\)-linear since \(\varphi ^ \sharp\) commutes with the structure morphisms \(k \to   \mathcal  O_{X,x}\) and \(k \to  A\). Thus a morphism \(\varphi : \operatorname {Spec}  A \to  X\) gives us a \(k\)-rational point \(x\) and an element \(\mathfrak  m_x/ \mathfrak  m_x^2  \to  k\) of \(T_x\).
+    </p>
+
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose now that we are given a \(k\)-rational point \(x\) and an element \(t \in  T_x\). Note that \(t\) can be thought of as a \(k\)-linear map \(\mathfrak  m_x \to  k\) whose kernel includes \(\mathfrak  m_x^2\), and we use this description. By \(k\)-rationality we have an isomorphism \(\mathcal  O_{X,x}/ \mathfrak  m_x = k(x)  \to  k\) and therefore a map \(\alpha : \mathcal  O_{X,x} \to  k\). The following short exact sequence
+        \[0 \to   \mathfrak  m_x \to   \mathcal  O_{X,x} \to  k  \to  0\]
+        is one of \(k\)-linear maps, and hence splits as a \(k\)-vector space isomorphism \(\mathfrak  m_x  \oplus  k \cong   \mathcal  O_{X,x}\). In particular, it means every element of \(\mathcal  O_{X,x}\) can be written \(a + b\) for some \(a \in  k\) and some \(b  \in   \mathfrak  m_x\). Define a morphism \(\varphi : \mathcal  O_{X,x} \to  A\) by
+        \[\varphi (a + b) =  \alpha (a) + t(b) \varepsilon .\]
+        Taking \(\operatorname {Spec}\) gives us a map \(\operatorname {Spec}  A \to   \operatorname {Spec}   \mathcal  O_{X,x}\), and composition with the natural map \(\operatorname {Spec}  O_{X,x}  \to  X\) gives us a morphism \(\operatorname {Spec}  A \to  X\).
+    </p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Exercise"><details><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 2.2.8 <a class="slug" href="ikm-0061.html">[ikm-0061]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme. For a point \(x \in  X\), define the <em>Zariski cotangent space</em> \(T_x\) to \(X\) at \(x\) to be the dual of the \(k(x)\)-vector space \(\mathfrak  m_x \mathfrak  m_x^2\). Now assume that \(X\) is a scheme over a field \(k\) and let \(A = k[ \varepsilon ]/( \varepsilon ^2)\) be the ring of dual numbers over \(\varepsilon\). Show that to give a morphism from \(\operatorname {Spec}  A\) to \(X\) is equivalent to specifying a \(k\)-rational point \(x\) (so that \(k(x) = k\)) in \(X\) and an element of \(T_x\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-911" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-253.html">[#253]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose first that we have a morphism \(\varphi : \operatorname {Spec}  A \to  X\). The scheme \(\operatorname {Spec}  \) consists of a single point, the maximal ideal \(p = ( \varepsilon )\), so this morphism is entirely determined by the image \(x =  \varphi (p)\) and the map on stalks \(\varphi ^ \sharp :  \mathcal  O_{X,x}  \to  A\). This is compatible with the structure map \(X \to   \operatorname {Spec}  k\), so passing to residue fields we get a composition
+        \[k \to  k(x) \to  k\]
+        which is an isomorphism on \(k\). Thus \(k(x) = k\), so \(x\) is \(k\)-rational. Notice also that since \(\varphi\) is a map of schemes, \(\varphi ^ \sharp ( \mathfrak  m_x)  \subset  ( \varepsilon )\), and consequently we \(\varphi ^ \sharp ( \mathfrak  m_x^2)  \subset  ( \varepsilon ^2) = 0\) in \(A\). This gives us a well defined morphism \(\overline { \varphi ^sharp}: \mathfrak  m_x/ \mathfrak  m_x^2  \to  ( \varepsilon )/( \varepsilon ^2) = k\). This is \(k\)-linear since \(\varphi ^ \sharp\) commutes with the structure morphisms \(k \to   \mathcal  O_{X,x}\) and \(k \to  A\). Thus a morphism \(\varphi : \operatorname {Spec}  A \to  X\) gives us a \(k\)-rational point \(x\) and an element \(\mathfrak  m_x/ \mathfrak  m_x^2  \to  k\) of \(T_x\).
+    </p>
+
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose now that we are given a \(k\)-rational point \(x\) and an element \(t \in  T_x\). Note that \(t\) can be thought of as a \(k\)-linear map \(\mathfrak  m_x \to  k\) whose kernel includes \(\mathfrak  m_x^2\), and we use this description. By \(k\)-rationality we have an isomorphism \(\mathcal  O_{X,x}/ \mathfrak  m_x = k(x)  \to  k\) and therefore a map \(\alpha : \mathcal  O_{X,x} \to  k\). The following short exact sequence
+        \[0 \to   \mathfrak  m_x \to   \mathcal  O_{X,x} \to  k  \to  0\]
+        is one of \(k\)-linear maps, and hence splits as a \(k\)-vector space isomorphism \(\mathfrak  m_x  \oplus  k \cong   \mathcal  O_{X,x}\). In particular, it means every element of \(\mathcal  O_{X,x}\) can be written \(a + b\) for some \(a \in  k\) and some \(b  \in   \mathfrak  m_x\). Define a morphism \(\varphi : \mathcal  O_{X,x} \to  A\) by
+        \[\varphi (a + b) =  \alpha (a) + t(b) \varepsilon .\]
+        Taking \(\operatorname {Spec}\) gives us a map \(\operatorname {Spec}  A \to   \operatorname {Spec}   \mathcal  O_{X,x}\), and composition with the natural map \(\operatorname {Spec}  O_{X,x}  \to  X\) gives us a morphism \(\operatorname {Spec}  A \to  X\).
+    </p>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

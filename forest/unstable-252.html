@@ -1,0 +1,62 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title></title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-909" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-252.html">[#252]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        First suppose we have a morphism \(f: \operatorname {Spec}  K \to  X\). The topological space \(\operatorname {Spec}  K\) consists of a single point \(\mathsf {pt}\), so let \(x = f( \mathsf {pt} )\). The sheaf \(f_* \mathcal  O_{ \operatorname {Spec}  K}(U)\) is \(0\) whenever \(x \not \in  U\) and is \(K\) whenever \(x \in  U\). This together with restriction compatibility implies that the map of sheaves
+        \[f^ \sharp : \mathcal  O_X \to  f_* \mathcal  O_{ \operatorname {Spec}  K}\]
+        is entirely determined by the map on stalks
+        \[f^ \sharp _x: \mathcal  O_{X,x} \to   \mathcal  O_{ \operatorname {Spec}  K,  \mathsf {pt} } = K.\]
+        By virtue of being a map of locally ringed spaces, we know the image of \(\mathfrak  m_x\) under \(f^ \sharp _x\) must land in the zero ideal of \(K\), hence this passes to a map of residue fields \(k(x) \to  K/(0) = K\). This is a map of fields, hence injective.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have a point \(x \in  X\) whose residue field admits an inclusion \(\iota :k(x) \to  K\). I claim this extends uniquely to a local ring map \(\varphi : \mathcal  O_{X,x}  \to  K\), i.e. to a map of rings such that the maximal ideal \(\mathfrak  m_x\) is sent to zero. Indeed, every element of \(\mathcal  O_{X,x}\) can be written \(a + m\) for some \(a \in   \mathcal  O_{X,x} \setminus   \mathfrak  m_x\) and \(m \in   \mathfrak  m_x\). Define \(\varphi (a + m) =  \iota (a)\). This doesn't depend on the choice of \(a\) or \(m\); indeed, if we choose another representation \(a' + m' = a + m\), then \(a' - a = m - m'\) and hence \(\varphi (a' - a) = 0\). Taking \(\operatorname {Spec}\) gives us a map of schemes \(\operatorname {Spec}  K  \to   \operatorname {Spec}   \mathcal  O_{X,x}\) sending \(\mathsf {pt} \to   \mathfrak  m_x\). Composing with the natural map \(\operatorname {Spec}   \mathcal  O_{X,x}  \to  X\) sending \(\mathfrak  m_x\) to \(x\) then gives us a morphism \(\operatorname {Spec}  K  \to  X\).
+    </p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Exercise"><details><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 2.2.7 <a class="slug" href="ikm-0063.html">[ikm-0063]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme. For any \(x \in  X\) let \(\mathcal  O_x\) be the local ring at \(x\) and \(\mathfrak  m_x\) its maximal ideal. We define the <em>residue field</em> at \(x\) to be \(k(x) =  \mathcal  O_x/ \mathfrak  m_x\). Now let \(K\) be any field. Show that to give a morphism \(\operatorname {Spec}  K \to  X\) it is equivalent to give a point \(x \in  X\) and an inclusion \(k(x) \to  K\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-905" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-252.html">[#252]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        First suppose we have a morphism \(f: \operatorname {Spec}  K \to  X\). The topological space \(\operatorname {Spec}  K\) consists of a single point \(\mathsf {pt}\), so let \(x = f( \mathsf {pt} )\). The sheaf \(f_* \mathcal  O_{ \operatorname {Spec}  K}(U)\) is \(0\) whenever \(x \not \in  U\) and is \(K\) whenever \(x \in  U\). This together with restriction compatibility implies that the map of sheaves
+        \[f^ \sharp : \mathcal  O_X \to  f_* \mathcal  O_{ \operatorname {Spec}  K}\]
+        is entirely determined by the map on stalks
+        \[f^ \sharp _x: \mathcal  O_{X,x} \to   \mathcal  O_{ \operatorname {Spec}  K,  \mathsf {pt} } = K.\]
+        By virtue of being a map of locally ringed spaces, we know the image of \(\mathfrak  m_x\) under \(f^ \sharp _x\) must land in the zero ideal of \(K\), hence this passes to a map of residue fields \(k(x) \to  K/(0) = K\). This is a map of fields, hence injective.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have a point \(x \in  X\) whose residue field admits an inclusion \(\iota :k(x) \to  K\). I claim this extends uniquely to a local ring map \(\varphi : \mathcal  O_{X,x}  \to  K\), i.e. to a map of rings such that the maximal ideal \(\mathfrak  m_x\) is sent to zero. Indeed, every element of \(\mathcal  O_{X,x}\) can be written \(a + m\) for some \(a \in   \mathcal  O_{X,x} \setminus   \mathfrak  m_x\) and \(m \in   \mathfrak  m_x\). Define \(\varphi (a + m) =  \iota (a)\). This doesn't depend on the choice of \(a\) or \(m\); indeed, if we choose another representation \(a' + m' = a + m\), then \(a' - a = m - m'\) and hence \(\varphi (a' - a) = 0\). Taking \(\operatorname {Spec}\) gives us a map of schemes \(\operatorname {Spec}  K  \to   \operatorname {Spec}   \mathcal  O_{X,x}\) sending \(\mathsf {pt} \to   \mathfrak  m_x\). Composing with the natural map \(\operatorname {Spec}   \mathcal  O_{X,x}  \to  X\) sending \(\mathfrak  m_x\) to \(x\) then gives us a morphism \(\operatorname {Spec}  K  \to  X\).
+    </p>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

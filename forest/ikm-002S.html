@@ -1,0 +1,78 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Smooth curve of genus g over a scheme S</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3149" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Smooth curve of genus \(g\) over a scheme \(S\) <a class="slug" href="ikm-002S.html">[ikm-002S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(S\) be a scheme. By a smooth curve of genus \(g\) over \(S\) we mean a <span class="link local"><a href="ikm-002U.html" title=" [ikm-002U]">proper</a></span>, <span class="link local"><a href="ikm-002T.html" title=" [ikm-002T]">flat family</a></span> \(C \to  S\) whose <span class="link local"><a href="ikm-002X.html" title=" [ikm-002X]">geometric fibers</a></span> are smooth, connected 1-dimensional schemes of genus \(g\). See <a class="link local" href="edidin-0001.html">Reference [edidin-0001]</a></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Note</strong>: by "genus" we mean "arithmetic genus":
+    \[g =  \operatorname {dim}  H^0(C,  \omega _C) =  \operatorname {dim}  H^1(C, \mathcal  O_C)\]
+    where \(\omega _C\) is the sheaf of regular \(1\)-forms on \(C\). If the ground field is \(\mathbb  C\), then \(C\) is a smooth compact Riemann surface and the arithmetic genus agrees with the topological definition of genus.
+</p>
+</div></details></section><footer><section class="block link-list"><h2>References</h2>
+<section class="block" data-taxon="Reference"><details><summary><header><h1>
+<span class="taxon">Reference. </span>Notes on the construction of the moduli space of curves <a class="slug" href="edidin-0001.html">[edidin-0001]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 1, 2024</li>
+<li class="meta-item"><address class="author">Dan Edidin</address></li>
+</ul></div></header></summary><div class="tree-content"></div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Flat morphism <a class="slug" href="ikm-002T.html">[ikm-002T]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+   Let \(f:X \to  S\) be a morphism of schemes. Let \(\mathcal  F\) be a quasi-coherent sheaf of \(\mathcal  O_X\)-modules.
+   <ol>
+<li>
+            We say \(f\) is <em>flat at a point \(x \in  X\)</em> if the local ring \(\mathcal  O_{X,x}\) is flat over the local ring \(\mathcal  O_{S, f(x)}\).
+        </li>
+        <li>
+            We say that \(\mathcal  F\) is <em>flat over \(S\) at a point \(x \in  X\)</em> if the stalk \(\mathcal  F_x\) is a flat \(\mathcal  O_{S, f(x)}\)-module.
+        </li>
+        <li>
+            We say that \(f\) is <em>flat</em> if \(f\) is flat at every point of \(X\).
+        </li>
+        <li>
+            We say that \(\mathcal  F\) is <em>flat over \(S\)</em> if \(\mathcal  F\) is flat over \(S\) at every point \(x\) of \(X\).
+        </li>
+</ol></p></div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Proper <a class="slug" href="ikm-002U.html">[ikm-002U]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A morphism \(f:X \to  Y\) of schemes is <em>proper</em> if it is <span class="link local"><a href="ikm-002J.html" title=" [ikm-002J]">separated</a></span>, of <span class="link local"><a href="ikm-002V.html" title=" [ikm-002V]">finite-type</a></span> and universally closed.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A morphism \(f:X \to  Y\) is <em>closed</em> if the image of any closed subset is closed. It is <em>universally closed</em> if it is closed, and for any other morphism \(Y' \to  Y\) the corresponding morphism \[f':X'=X  \times _Y Y'  \to  Y'\] obtained by base extension is also closed (in the variety case, think of "universally closed" as meaning "closed under every field extension").
+</p>
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Scheme theoretic fibers <a class="slug" href="ikm-002X.html">[ikm-002X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a morphism of schemes, \(y  \in  Y\) a point in \(Y\), \(k(y)\) the residue field of \(y\) and \(\overline {k(y)}\) its algebraic closure. We have natural maps \(\operatorname {Spec}  k(y) \to  Y\) and \(\operatorname {Spec}   \overline {k(y)}  \to  Y\) whose image is \(y\). We define the <em>fiber of \(f\) at \(y\)</em> to be the scheme
+    \[X_y = X \times _{Y} \operatorname {Spec}  k(y).\]
+    The fiber \(X_y\) is a scheme over \(k(y)\) and its underlying topological space is homeomorphic to the subset \(f^{-1}\) of \(X\). We define the <em>geometric fiber of \(f\) at \(y\)</em> to be the scheme
+    \[X \times _Y  \operatorname {Spec}   \overline {k(y)}.\]</p></div></details></section></section></footer></article></div>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Intersection Theory</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-2160" open="open"><summary><header><h1>
+<span class="taxon">Reference. </span>Intersection Theory <a class="slug" href="fulton-0002.html">[fulton-0002]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author">William Fulton</address></li>
+<li class="meta-item">Springer-Verglag, Berlin</li>
+<li class="meta-item"><a class="doi link" href="https://www.doi.org/10.1007/978-1-4612-1700-8">10.1007/978-1-4612-1700-8</a></li>
+</ul></div></header></summary><div class="tree-content"></div>
+<pre>%
+    @book {MR1644323,
+        AUTHOR = {Fulton, William},
+         TITLE = {Intersection theory},
+        SERIES = {Ergebnisse der Mathematik und ihrer Grenzgebiete. 3. Folge. A
+                  Series of Modern Surveys in Mathematics [Results in
+                  Mathematics and Related Areas. 3rd Series. A Series of Modern
+                  Surveys in Mathematics]},
+        VOLUME = {2},
+       EDITION = {Second},
+     PUBLISHER = {Springer-Verlag, Berlin},
+          YEAR = {1998},
+         PAGES = {xiv+470},
+          ISBN = {3-540-62046-X; 0-387-98549-2},
+       MRCLASS = {14C17 (14-02)},
+      MRNUMBER = {1644323},
+           DOI = {10.1007/978-1-4612-1700-8},
+           URL = {https://doi.org/10.1007/978-1-4612-1700-8},
+    }</pre></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Todd classes <a class="slug" href="ikm-005D.html">[ikm-005D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 21, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be an algebraic scheme, locally finite type and separated over a field. According to <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Theorem 18.3 of Fulton's </a><em><a href="fulton-0002.html" title=" [fulton-0002]">Intersection Theory</a></em></span> there is a homomorphism \(\tau _X:K_ \circ  X \to  A_*X_{ \mathbb  Q}\) assigning isomorphism classes of vector bundles over \(X\) to Chow cycles modulo rational equivalence satisfying certain desirable properties. The <em>Todd class</em> of \(X\) is the image of \(\mathcal  O_X\) under this map:
+    \[\operatorname {Td} (X) =  \tau _X( \mathcal  O_X) \in  A_*X_{ \mathbb  Q}.\]</p></div></details></section><section class="block" data-taxon="Question"><details><summary><header><h1>
+<span class="taxon">Question. </span>What are Riemann-Roch type theorems? <a class="slug" href="ikm-005C.html">[ikm-005C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 21, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Grothendieck recast the classical Riemann-Roch formula as a functorial property of the Chern character, viewing the Chern character as a natural transformation between contravariant ring-valued functors, from \(K\)-theory of vector bundles to Chow theory of cycles modulo rational equivalence. The Chern character, viewed in this way, does not commute with Gysin pushforwards of proper maps but there is a correction phrased in terms of <span class="link local"><a href="ikm-005D.html" title=" [ikm-005D]">Todd classes</a></span> which gives the <span class="link local"><a href="ikm-005E.html" title=" [ikm-005E]">Grothendieck-Riemann-Roch formula:</a></span>
+    \[f_*( \ch ( \zeta ) \cdot   \operatorname {Td} (T_X)) =  \ch (f_* \zeta ) \cdot   \operatorname {Td} (T_Y).\]
+    This holds for any proper map \(f:X \to  Y\) and any class \(\zeta\) in the Grothendieck group of algebraic vector bundles \(K^ \circ  X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This sort of construction breaks for singular varieties, where Grothendieck groups of vector bundles no longer admit Gysin pushforwards for proper maps and the Chow groups of cycles modulo rational equivalence no longer admit a ring structure. However, Fulton, Macpherson and Baum came up with a similar transformation \(\tau _X:K_ \circ  X \to  A_*X_{ \mathbb  Q}\) from the Grothendieck group of coherent sheaves on \(X\) to the Chow group of \(X\) with rational coefficients which satisfies an analagous formula for local complete intersections; see <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton's </a><em><a href="fulton-0002.html" title=" [fulton-0002]">Intersection Theory</a></em><a href="fulton-0002.html" title=" [fulton-0002]">, Theorem 18.1</a></span>. Fulton and MacPherson's <em>bivariant theory</em> provides a more general framework for this type of result.
+</p>
+</div></details></section><section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Chow groups of affine space <a class="slug" href="ikm-004K.html">[ikm-004K]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\mathbb  A^n =  \operatorname {Spec}  K[x_1,...,x_n]\) be the affine space of some field \(K\). Then \(A_n \mathbb  A^n =  \mathbb  Z\) and \(A_k  \mathbb  A^n = 0\) for all \(k &lt; n\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1852" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-274.html">[#274]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Omitted</a></span>, fill in at some point using results from <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton chapter 1.9</a></span>.
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with pseudo-divisors <a class="slug" href="ikm-004M.html">[ikm-004M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">This definition requires a series of constructions.</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1532" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with a single subvariety <a class="slug" href="unstable-270.html">[#270]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a <span class="link local"><a href="ikm-004L.html" title=" [ikm-004L]">pseudo-divisor</a></span> on a scheme \(X\), and let \(V\) be a \(k\)-dimensional subvariety of \(X\). Define a class, denoted \(D \cdot  [V]\) or \(D \cdot  V\) in \(A_{k-1}(|D| \cap  V)\) as follows. Let \(j:V \to  X\) be the closed embedding of \(V\) into \(X\). The restriction \(j^*D\) is then a pseudo-divisor on \(V\) whose support is \(|D| \cap  V\). Define \(D \cdot  [V]\) to be the Weil divisor class of \(j^*D\):
+        \[D \cdot  [V] = [j^*D].\]
+        We can regard \(D \cdot  [V]\) as an element of \(A_{k-1}Y\) for any \(|D| \cap  V  \subset  Y \subset  X\).
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1534" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with a cycle <a class="slug" href="unstable-271.html">[#271]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a pseudo-divisor on a scheme \(X\) and \(\alpha  =  \sum  n_V[V]\) a \(k\)-cycle. The <em>support</em> of \(\alpha\) is the union of all \(V\) appearing with nonzero coefficient in the sum defining \(\alpha\):
+        \[| \alpha | =  \bigcup _{n_V  \neq  0} V.\]
+        We define the <em>intersection class</em> \(D \cdot   \alpha\) in \(A_{k-1}(|D| \cap  | \alpha |)\) by setting
+        \[D \cdot   \alpha  =  \sum _{V} n_V D \cdot  [V].\]
+        As before, we can view \(D \cdot   \alpha\) as a class in \(A_{k-1}Y\) for any subvariety \(Y \subset  X\) containing \(|D| \cap  | \alpha |\).
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1536" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection as a map on Chow groups <a class="slug" href="unstable-272.html">[#272]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a pseudo-divisor on a scheme \(X\) and \(Y\) a closed subscheme of \(X\). Then the mapping \(\alpha   \mapsto  D \cdot   \alpha\) determines a homomorphism
+        \[A_kY  \to  A_{k-1}(|D| \cap  Y)\]
+        by <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.1</a></span>.
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1538" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with several pseudo-divisors <a class="slug" href="unstable-273.html">[#273]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D_1,...,D_n\) all be pseudo-divisors on a scheme \(X\) with a closed subvariety of \(Y\). We obtain a map \(A_kY  \to  A_{k-n}(|D_1| \cap  ... \cap  |D_n| \cap  Y)\) by recursively defining
+        \[\alpha   \to  D_1  \cdot  ...  \cdot  D_n  \cdot   \alpha  = D_1  \cdot  (D_2  \cdot  ...  \cdot  D_n  \cdot   \alpha ).\]
+        By <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.2</a></span>, this is independent of the ordering on the \(D_i\). 
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        More generally, if \(P\) is a homogeneous polynomial in \(T_1,...,T_n\) of degree \(d\) with integer coefficients and \(Z\) is any closed subscheme of \(X\) containing the support of each \(D_i\) and \(\alpha\), then we can define
+        \[P(D_1,...,D_n) \cdot   \alpha   \in  A_{k-d}(Z).\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Finally, in the special case that \(k = n\) and \(Y = |D_1| \cap  ...  \cap  |D_n| \cap  | \alpha |\) is complete, we define an <em>intersection number</em> 
+        \[(D_1 \cdot  ...  \cdot  D_n \cdot   \alpha )_X =  \int _Y D_1 \cdot  ...  \cdot  D_n  \cdot   \alpha .\]</p>
+</div></details></section>
+</div></details></section><section class="block" data-taxon="Example"><details><summary><header><h1>
+<span class="taxon">Example. </span>Pullback and pushforward of a finite flat morphism <a class="slug" href="ikm-004J.html">[ikm-004J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X  \to  Y\) be a <span class="link local"><a href="ikm-004F.html" title=" [ikm-004F]">finite flat</a></span> morphism of schemes proper over a field \(K\), with \(Y\) locally Noetherian, of degree \(d\). Then for all subvarieties \(V\) of \(Y\), \(f_*f^*[V] = d[V]\). The composite map
+    \[A_*Y  \xrightarrow {f^*} A_* X  \xrightarrow {f_*} A_*Y\]
+    is simply multiplication by \(d\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1468" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-275.html">[#275]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If we show that \(f_*f^*[V] = d[V]\), then the result will follow. By definition,
+        \[f_*f^* [V] =  \sum _{W \subset  f^{-1}(V)}n_W \operatorname {deg} (W/V)[V],\]
+        so we need only show that \(\sum _{W \subset  f^{-1}(V)}n_W \operatorname {deg} (W/V) = d\). It is a general fact from commutative algebra (see <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">the Appendix of Fulton</a></span>) that if \(A\) is a local ring and \(B \cong  A^d\) is an \(A\)-algebra then
+        \(d= \sum _{ \mathfrak  n \in \textrm {Spm} \, B}[B_ \mathfrak  n/ \mathfrak  nB_ \mathfrak  n:A/ \mathfrak  m_A] \ell _{B_ \mathfrak  n}(B_ \mathfrak  n/ \mathfrak  m_AB_ \mathfrak  n)\).
+        Choosing \(A =  \mathcal  O_{Y, V}\) and \(B = A  \otimes _{ \mathcal  O_Y(U)}  \mathcal  O_X(f^{-1}(U))\) yields the result.
+    </p>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Theorem"><details><summary><header><h1>
+<span class="taxon">Theorem. </span>Flat pullback is identically zero on rational cycles <a class="slug" href="ikm-004C.html">[ikm-004C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a flat morphism of schemes of relative dimension \(n\) and \(\alpha\) a \(k\)-cycle on \(Y\) which is rationally equivalent to zero. Then \(f^* \alpha\) is rationally equivalent to zero in \(Z_{n+k}X\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1524" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-284.html">[#284]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Ommitted</a></span>, see <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton, Theorem 1.7</a></span>.
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Key fact for well-definedness of proper pushforward <a class="slug" href="ikm-004D.html">[ikm-004D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose \(f:X \to  Y\) is a proper, surjective morphism of varieties in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">Fulton's intersection theory</a></span>, and let \(r \in  R(X)^*\). Then
+    <ol>
+<li>\(f_*[ \operatorname {div}  (r)] = 0\) if \(\operatorname {dim}  Y &lt;  \operatorname {dim}  X\)</li>
+        <li>\(f_*[ \operatorname {div}  (r)] = [ \operatorname {div} (N(r))]\) if \(\operatorname {dim}  Y =  \operatorname {dim}  X\).</li>
+</ol>
+    In (2), \(K(X)\) is a finite extension of \(K(Y)\) and \(N(r)\) is the <em>norm</em> of \(r\), i.e. the determinant of the \(K(Y)\)-linear endomorphism of \(K(X)\) given by multiplication by \(r\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1516" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-283.html">[#283]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-1508"><summary><header><h1>
+<span class="taxon"></span>Case 1 <a class="slug" href="unstable-279.html">[#279]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>(Case 1).</strong> Take \(Y =  \operatorname {Spec}  (K)\), \(K\) a field, and \(X =  \mathbb  P^1\). Then \(K(X) = K(t)\) where we choose \(t =  \frac {x_1}{x_0}\). Since the order functions \(\operatorname {ord} _V:K(X)^* \to   \mathbb  Z\) are homomorphisms and \(K(X)^*\) is generated by irreducible polynomials and their inverses, we can assume \(r\) is a irreducible polynomial of degree \(d\). The ideal it generates in \(\Gamma (U,  \mathcal  O_X) = K[t]\) is thus maximal and corresponds to a closed point \(P \in  X\). Then \(r\) generates the maximal ideal of \(\mathcal  O_{X,P}\) and is invertible in \(\mathcal  O_{X,Q}\) for every \(P  \neq  Q  \in  U\), so \(v_P(r) = 1\) and \(v_Q(r) = 0\). The only point not in \(U\) is \(P_ \infty  = (0:1)\), which has coordinate \(1/t\). The valuation is \(v_{P_ \infty }(r) = -d\) since \((1/t)^d r  \in   \mathcal  O_{X,P_ \infty }\) is invertible. Thus
+            \[[ \operatorname {div} _X(r)] = [P] - d[P_ \infty ].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            The residue field \(K(P) =  \mathcal  O_{X,P}/(r)\) is a degree \(d\) extension of \(K\). The point at infinity is simply the vanishing of \(x_0\), so \(K(P_ \infty ) =  \mathcal  O_{X,P_ \infty }/(x_0) = K\). Thus
+            \[f_*[ \operatorname {div} _X(r)] = d \cdot  [f(P)] - d \cdot  [f(P_ \infty )] = 0.\]</p>
+</div></details></section>
+
+    <section lang="en" class="block hide-metadata"><details id="tree-1510"><summary><header><h1>
+<span class="taxon"></span>Case 2 <a class="slug" href="unstable-280.html">[#280]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            We now prove part (2) in the special case that \(f:X \to  Y\) is a finite map, so let \(\operatorname {dim}  X =  \operatorname {dim}  Y\), fix a codimension \(1\) subvariety \(W \subseteq  Y\) and let \(V_1,...,V_n\) be the subvarieties of \(X\) mapped by \(f\) onto \(f^{-1}(W)\). Set \(F F = K(Y)\), \(L = K(X)\) and \(A =  \mathcal  O_{Y,W} \subset  F\). Then there exists some ring \(B \subset  L\) satisfying
+            <ol>
+<li>\(B\) is a domain, finite over \(A\) thought of as a subring of \(L \supset  F\)</li>
+                <li>\(\operatorname {Frac}  (B) = L\)</li>
+                <li>\( (A \setminus   \{ 0 \} )^{-1}B = B \otimes _A F = L\)</li>
+                <li>The geneneric point \(\eta _i\) of \(V_i\) is a maximal ideal \(\mathfrak  m_i\) of \(B\) such that \(B_{ \mathfrak  m_i}  \cong   \mathcal  O_{V_i, X}\).</li>
+</ol>
+            To see this, take an affine \(U'\) in \(Y\) (noting that this necessarily contains the generic point). Finite maps are affine, so \(U = f^{-1}(U)\) is affine in \(X\). Then choose 
+            \[B = A \otimes _{ \Gamma (U',  \mathcal  O_Y)}  \Gamma (U,  \mathcal  O_X).\]
+            The ring \(B\) is a tensor product of domains over a domain and hence is a domain itself. Given a basis for \(L\) over \(F\), we may clear denominators to assume all the basis elements lie in \(\mathcal  O_X(U)\). Then if \(S = A \setminus   \{ 0 \}\) we obtain
+            \[S^{-1}B = S^{-1}A \otimes _{ \mathcal  O_Y(U')} \mathcal  O_X(U) = F \otimes _{ \mathcal  O_Y(U')} \mathcal  O_X(U)  \cong  L.\]
+            Finally, notice that \(\operatorname {Spec}  B\) is defined via the fiber diagram
+            <center><img src="resources/f06a1d08ca2fdac58af70ab123e2482a.svg"></center>
+            The maximal ideal corresponding to the generic point \(\eta _W\) of \(W\) is the unique maximal ideal of \(A\), so the inclusion of the scheme-theoretic fiber \(f^{-1}( \eta _W)\) into \(U\) factors through the map \(\operatorname {Spec}  (B)  \to  U\):
+            <center><img src="resources/1a78bfa05f38b74548b587280d711924.svg"></center>
+            However, topologically \(f^{-1}( \eta _W)\) consists precisely of the generic points of the \(V_i\). Hence we get a maximal ideal \(\mathfrak  m_i\) in \(B\) for each of the components \(V_i\).
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            To prove part (2) of the theorem in this case, we must show
+            \[f_*([ \operatorname {div} (r)]) =  \sum _i  \operatorname {ord} _{V_i}(r)  \cdot  [K(V_i):K(W)] =  \operatorname {ord} _W(N(r)).\]
+            Since the order functions and \(N\) are homomorphisms, we can assume \(r \in  B\). Here we reference <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Lemmas A.2.2, A.2.3 and A.3 in Fulton's </a><em><a href="fulton-0002.html" title=" [fulton-0002]">Intersection Theory</a></em></span>. From these lemmas, we get that the left-hand side above is \(l_A( \operatorname {coker} ( \varphi ))\) where \(\varphi\) is the endomorphism of \(B\) induced by multiplication by \(r\). The norm \(N(r)\) is \(\det ( \varphi )\) where \(\varphi\) here is the induced endomorphism on \(L\). The equality \(l_A( \operatorname {coker} ( \varphi )) =  \operatorname {ord} _W( \det ( \varphi ))\) then follows from Lemma A.3.
+        </p>
+</div></details></section>
+
+    <section lang="en" class="block hide-metadata"><details id="tree-1512"><summary><header><h1>
+<span class="taxon"></span>Case 3 <a class="slug" href="unstable-281.html">[#281]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            The general case of (2) in the proposition is the same as Case 2, since we can always find the required \(B\). The key fact is that \(X \to  Y\) can be assumed to be normal by functoriality, since normalization induces a map \(\tilde  f: \widetilde  X \to   \widetilde  Y\). Then, as before, we take \(A\) to be the local ring of \(W\) in \(Y\) noting that since \(W\) is assumed codimension \(1\), \(A\) is a discrete valuation ring. Define \(B\) to be the integral closure of \(A\) in \(L = K(X)\). The discrete valuation criterion for properness then implies \(B_{ \mathfrak  p_i}\) dominates a local ring \(\mathcal  O_{V_i,X}\) for each prime ideal \(\mathfrak  p_i \subset  B\). The \(V_i\) thus obtained are distinct since proper maps are separated. Since \(\mathcal  O_{V_i, X}\) is one-dimensional and normal, \(\mathcal  O_{V_i,X} = B_{ \mathfrak  p_i}\) and then we conclude as in case 2.
+        </p></div></details></section>
+    <section lang="en" class="block hide-metadata"><details id="tree-1514"><summary><header><h1>
+<span class="taxon"></span>Case 4 <a class="slug" href="unstable-282.html">[#282]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Finally, we come to the general case of (1). If \(\operatorname {dim} (Y)  \leq   \operatorname {dim} (X) - 2\), then for any codimension \(1\) variety \(V\) of \(X\) the image \(f(V)\) is of dimension strictly smaller than \(V\), and hence \(f_*\) is identically zero. Assume then that \(\operatorname {dim}  Y =  \operatorname {dim}  X - 1\) and let \(F = K(Y)\) as before. The coefficient of \(Y\) in \(f_*[ \operatorname {div} (r)]\) is
+            \[\sum   \operatorname {ord} _V(r)[K(V):F]\]
+            where the sum is taken over all codimension \(1\) varieties in \(X\) whose image is \(Y\). Let \(\eta\) be the generic point of \(Y\). Then we have a fiber diagram 
+            <center><img src="resources/54803e017ef0b05e4d0bff200722a449.svg"></center>
+            and can thus replace \(Y\) with \(\operatorname {Spec}  F\) and \(X\) with \(X \times _Y  \{ \eta \}\). This makes \(X\) a curve over \(Y =  \operatorname {Spec}  F\)</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Let \(h: \widetilde {X} \to  X\) be the normalization of \(X\), which is in particular smooth, and thus we obtain a finite map \(g: \widetilde  X \to   \mathbb  P^1_F\). Let \(p\) be the projection from \(\mathbb  P^1_F\) to \(Y\), thus giving us a commutative diagram:
+            <center><img src="resources/20c270345fbb0bfba1465f24d7ba3f85.svg"></center>
+            Choose \(\tilde {r}  \in  K( \widetilde  X)\) to be the image of \(r\) under the isomorphism \(K(X)  \cong  K( \widetilde  X)\). By functoriality and Case 2 applied to \(h\), a finite map, we obtain
+            \[f_*[ \operatorname {div} (r)] = f_*h_*[ \operatorname {div} ( \tilde  r)] = p_*g_*[ \operatorname {div} ( \tilde  r)].\]
+            The far right-hand side of the above equation is zero since \(g_*[ \operatorname {div} ( \tilde  r)] = [ \operatorname {div} (N( \tilde  r))]\) by Case 2 and \(h_* [ \operatorname {div} (N( \tilde  r))] = 0\) by Case 1.
+        </p>
+</div></details></section>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

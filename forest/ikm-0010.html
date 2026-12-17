@@ -1,0 +1,809 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Defining equivariant cohomology</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper">
+<article><section lang="en" class="block"><details id="tree-3916" open="open"><summary><header><h1>
+<span class="taxon"></span>Defining equivariant cohomology <a class="slug" href="ikm-0010.html">[ikm-0010]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3734" open="open"><summary><header><h1>
+<span class="taxon">1. </span>Definitions of equivariant cohomology <a class="slug" href="ikm-0013.html">[ikm-0013]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3718" open="open"><summary><header><h1>
+<span class="taxon">Definition 1.1. </span>Balanced product <a class="slug" href="ikm-001C.html">[ikm-001C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose \(G\) acts on the right on a space \(X\) and on the left on a space \(Y\). Then the <em>balanced product</em> of \(X\) and \(Y\) is
+    \[X \times ^G Y = X \times  Y/(xg, y)  \sim  (x, gy).\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3720" open="open"><summary><header><h1>
+<span class="taxon">Definition 1.2. </span>Borel construction of equivariant cohomology <a class="slug" href="ikm-0014.html">[ikm-0014]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a space together equipped with a left action by a topological group \(G\). The <em>equivariant cohomology ring of \(X\)</em> is
+    \(H^*_G(X) := H^*( \mathbb  EG \times ^G X),\)
+    where \(H^*(-)\) denotes the typical singular homology with integer coefficients.
+
+    Note: This construction may only work in the cateogry of paracompact Hausdorff spaces. See <span class="link external"><a href="dandersonwfulton-0001.html" title="">[dandersonwfulton-0001]</a></span>.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3722" open="open"><summary><header><h1>
+<span class="taxon">Example 1.3. </span>Equivariant cohomology of a point <a class="slug" href="ikm-0018.html">[ikm-0018]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The equivariant cohomology of a point is already highly nontrivial:
+    \[H^i_G( \mathsf {pt} ) = H^i( \mathbb  E \times ^G \mathsf {pt} ) = H^i( \mathbb  E/G) = H^i( \mathbb  B).\]
+    For the group \(G =  \mathbb  C^ \times\), we have
+    \[H^i_{ \mathbb  C^ \times }( \mathsf {pt} ) = H^i \mathbb  B \mathbb  C^ \times  = H^i \mathbb  P^ \infty  =  \mathbb  Z[x]\]
+    where \(x\) is degree \(2\). The equivariant cohomology of a point is quite important and we denote it
+    \[\Lambda _G := H^*_G( \mathsf {pt} ).\]</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This definition fails in the category of schemes for the simple reason that \(\mathbb  EG\) is constructed as a colimit and \(\mathsf {Sch}\) does not contain colimits. We are saved by the following lemma:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-3726" open="open"><summary><header><h1>
+<span class="taxon">Lemma 1.4. </span>Approximation spaces <a class="slug" href="ikm-0012.html">[ikm-0012]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(G\) be any complex linear algebraic group and \(N &gt; 0\) an integer. Then there are nonsingular finite-dimensional algebraic varieties \(\mathbb  E\) and \(\mathbb  B\) with \(\tilde {H}^i \mathbb  E = 0\) for \(i &lt; N\) and \(G\) acting freely on \(\mathbb  E\) so that \(\mathbb  E \to   \mathbb  B =  \mathbb  E/G\) is a principal \(G\)-bundle which is locally trivial in the complex topology. We call \(\mathbb  E\) and \(\mathbb  B\) <em>approximation spaces</em>.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3724" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-346.html">[#346]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link external"><a href="dandersonwfulton-0001.html" title="">[dandersonwfulton-0001, Lemma 2.1]</a></span>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3728" open="open"><summary><header><h1>
+<span class="taxon">Example 1.5. </span>Approximation spaces of tori <a class="slug" href="ikm-001B.html">[ikm-001B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ul>
+<li>
+            Consider the case \(G =  \mathbb  C^ \times\). Then \(\mathbb  E =  \mathbb  C^{m+1}  \setminus   \{ 0 \}\) and \(\mathbb  B =  \mathbb  P^{m}\) is an approximation space for \(\mathbb  C^ \times\) up to \(i &lt; m\).
+        </li>
+        <li>
+            More generally, \(\mathbb  E= ( \mathbb  C^{m+1} \setminus   \{ 0 \} )^n\) and \(\mathbb  B = ( \mathbb  P^m)^n\) is an approximation space for the algebraic torus \(T = ( \mathbb  C^ \times )^m\) up to \(i &lt; m\).
+        </li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3730" open="open"><summary><header><h1>
+<span class="taxon">Definition 1.6. </span>Equivariant cohomlogy using approximation spaces <a class="slug" href="ikm-0016.html">[ikm-0016]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    To define \(H^i_G(X)\) in any range \(i &lt; N\) with \(N \in   \mathbb  N  \cup   \{ \infty \}\) it suffices to find a principal \(G\)-bundle \(\mathbb  E \to   \mathbb  B\) with \(\tilde {H}^i \mathbb  E = 0\) for \(i &lt; N\). We then set
+    \[H^i_G(X) := H^i( \mathbb  E \times ^G X)  \hspace {1cm} \textrm {for} \hspace {0.2cm} i &lt; N.\]
+    
+    We require the <span class="link local"><a href="ikm-0012.html" title=" [ikm-0012]">existence of approximation spaces</a></span> for arbitrarily large \(N\) and a proof that the <span class="link local"><a href="ikm-0017.html" title=" [ikm-0017]">above definition doesn't depend on the choice of </a>\(\mathbb  E\)</span>.
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    It's clear what's happening in the case of \(G =  \mathbb  C^ \times\): 
+
+    <ul>
+<li>\(\mathbb  C^{m+1} \setminus   \{ 0 \}   \simeq  S^{2m+1}\) "approximates" \(~ \mathbb  EG =  \mathbb  C^{ \infty }  \setminus   \{ 0 \}\) as it has trivial cohomology until degree \(2m + 1\)</li>
+        <li>\(\mathbb  P^m\) "approximates" \(\mathbb  BG =  \mathbb  P^ \infty\) since \[H^*( \mathbb  P^m) =  \mathbb  Z[ \alpha ]/( \alpha ^{m+1}),\] the truncated polynomial ring.
+        </li>
+</ul></p>
+<section lang="en" class="block hide-metadata"><details id="tree-3732" open="open"><summary><header><h1>
+<span class="taxon">Example 1.7. </span>First functorial properties of equivariant cohomology <a class="slug" href="ikm-0019.html">[ikm-0019]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Equivariant cohomology is functorial in the category of \(G\)-spaces. Given a \(G\)-equivariant map \(f:X \to  Y\) we obtain a continuous map \(\mathbb  E \times ^G X  \to   \mathbb  E \times  ^G Y\) by \([e,x] \mapsto  [e,f(x)]\). Pulling back this map on singular cohomology gives us a homomorphisms
+    \[f^*:H^i_G(Y) \to  H^i_G(X).\]
+    In particular, the map \(X \to   \mathsf {pt}\) is automatically \(G\)-equivariant, so we have a ring homomorphism
+    \[\Lambda _G  \to  H^*(X)\]
+    where \(\Lambda _G\) is the <span class="link local"><a href="ikm-0018.html" title=" [ikm-0018]">equivariant cohomology of a point</a></span>. This means \(H^*_G\) is a contravariant functor
+    \[H^*_G:(G- \text {spaces})  \to  ( \Lambda _G- \text {algebras}).\]</p></div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3736" open="open"><summary><header><h1>
+<span class="taxon">2. </span>Chern classes and fundamental classes <a class="slug" href="ikm-001A.html">[ikm-001A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3682" open="open"><summary><header><h1>
+<span class="taxon">Definition 2.1. </span>Equivariant vector bundle <a class="slug" href="ikm-0006.html">[ikm-0006]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A \(G\)-<em>equivariant vector bundle</em> \(\pi :E \to  X\) is a geometric vector bundle together with a \(G\)-action which is compatible with the action of \(G\) on \(X\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3684" open="open"><summary><header><h1>
+<span class="taxon">Definition 2.2. </span>Equivariant chern classes <a class="slug" href="ikm-0004.html">[ikm-0004]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>equivariant Chern classes</em> of a \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> \(E \to  X\) are the characteritic classes
+    \[c_i^G(E) = c_i( \mathbb  E \times ^G E) \in  H^{2i}_G(X) = H^{2i}( \mathbb  E \times ^G X)\]
+    where \(\mathbb  E\) is an appropriately chosen approximation space.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3686" open="open"><summary><header><h1>
+<span class="taxon">Proposition 2.3. </span>Basic properties of equivariant chern classes <a class="slug" href="ikm-001F.html">[ikm-001F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The basic properties of Chern classes hold for equivariant Chern classes. In particular we have:
+    <ul>
+<li>
+            Equivariant Chern classes are additive for equivariant line bundles \(L\) and \(M\): \(c_1^G(L \otimes  M) = c_1^G(L) + c_1^G(M)\)</li>
+        <li>
+            When \(0 \to  E' \to  E  \to  E''  \to  0\) is an equivariant short exact sequence, there is a Whitney formula \(c^G(E) = c^G(E') \cdot  C^G(E'')\)</li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3688" open="open"><summary><header><h1>
+<span class="taxon">Example 2.4. </span>Equivariant chern class of a point <a class="slug" href="ikm-0008.html">[ikm-0008]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider \(X =  \textrm {pt}\) together with the trivial group action of a complex algebraic group \(G\). A \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> over \(\textrm {pt}\) is simply a map \(\pi :V  \to   \textrm {pt}\) where \(V\) is a complex vector space together with an action \(G\) on \(V\); it is a representation of \(G\). This means each representation \(V\) of \(G\) has <span class="link local"><a href="ikm-0004.html" title=" [ikm-0004]">equivariant Chern classes</a></span> \(c^G_i(V)  \in  H^{2i}_G( \textrm {pt}) =  \Lambda ^{2i}_G\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3690" open="open"><summary><header><h1>
+<span class="taxon">Example 2.5. </span>First Chern classes for \(\mathbb  C^*\) <a class="slug" href="ikm-001D.html">[ikm-001D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For each integer \(a\), \(\mathbb  C^*\) has the 1-dimensional representation \(\mathbb  C_a\) where \(\mathbb  C^*\) acts on \(\mathbb  C\) by \(z \cdot  v = z^av\). Let's calculate its equivariant Chern class. 
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We first fix the following data: let \(\pi : \mathbb  C^{m+1} \setminus   \{ 0 \}   \to   \mathbb  P^m\) be the usual projection, denote by \(l_x =  \pi ^{-1}(x)  \cup   \{ 0 \}\) for \(x \in   \mathbb  P^m\) and recall that the tautological line bundle \(\mathcal  O(-1)\) is the set of pairs \((x,v)\) where \(x \in   \mathbb  P^m\) and \(v  \in  l_x\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now consider the standard representation \(\mathbb  C_1\). To calculate its Chern class we form a \(\mathbb  C^*\)-equivariant vector bundle by taking the balanced product with an approximation space: \(E_1 = ( \mathbb  C^{m+1} \times ^{ \mathbb  C^*}  \mathbb  C_1)\), which fits into the following diagram:
+    <center><img src="resources/310adccfb2accc413e34edf55569341d.svg"></center>
+    Here, \(f\) is induced by the map \(\mathbb  C_1  \to   \mathsf {pt}\), \(p\) is the typical projection map and the bottom map is simply the identification
+    \[( \mathbb  C^{m+1} \setminus   \{ 0 \} )  \times ^{ \mathbb  C^*}  \mathsf {pt}  = ( \mathbb  C^{m+1} \setminus   \{ 0 \} )/ \mathbb  C^* =  \mathbb  P^m.\]
+    The map \(\varphi\) is the only initially non-obvious map. It's defined
+    \[         [v,z]  \mapsto  [z \cdot  v,  \pi (v)].     \]
+    In particular, this diagram shows that
+    \[c_1^{ \mathbb  C^*}( \mathbb  C_1) = c_1(( \mathbb  C^{m+1} \setminus   \{ 0 \} )  \times ^{ \mathbb  C^*}  \mathbb  C_1) = c_1( \mathcal  O(-1)),\]
+    so \(\hbar  = c_1^{ \mathbb  C^*}( \mathbb  C_1)\) generates the cohomology ring \(\Lambda _{ \mathbb  C^*} =  \mathbb  Z[ \hbar ]\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    More generally, since \(\mathbb  C_a  \otimes   \mathbb  C_b\), we get
+    \[c_1^{ \mathbb  C^*}( \mathbb  C_a) = c_1^{ \mathbb  C^*} \left ( \bigotimes _{i=1}^a  \mathbb  C_1 \right ) =  \sum _{i=1}^a c_1^{ \mathbb  C^*}( \mathbb  C_1) = a \hbar .\]</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3692" open="open"><summary><header><h1>
+<span class="taxon">Example 2.6. </span>Equivariant chern classes for the torus action <a class="slug" href="ikm-001E.html">[ikm-001E]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now consider \(T = ( \mathbb  C^*)^n\) acting on \(\mathbb  C^n = V\) by the standard coordinate scaling action. This decomposes as a sum of one-dimensional representations \(\mathbb  C_{t_i}\) where \(z  \cdot  v = z_i v\) for \(1 \leq  i \leq  n\). Thus, by the <span class="link local"><a href="ikm-001C.html" title=" [ikm-001C]">calculation of Chern classes for </a>\(n = 1\)</span>, we get that
+    \[c_i^T(V) = e_i( \hbar _1,..., \hbar _n) ~ \in ~ \Lambda _T =  \mathbb  Z[ \hbar _1,..., \hbar _n]\]
+    from the Whitney sum formula, where \(e_i\) is the \(i\)th symmetric polynomial in \(\hbar _1,..., \hbar _n\).
+</p></div></details></section>
+</div></details></section>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Equivariant Cohomology <a class="slug" href="ikm-000P.html">[ikm-000P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3698" open="open"><summary><header><h1>
+<span class="taxon"></span>Sketch of equivariant cohomology <a class="slug" href="ikm-0011.html">[ikm-0011]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose you want to study the geometry of a space together with a group action. Given such a space \(X\) and a group \(G\), a natural first choice might be to study \(H^*(X/G;  \mathbb  Z)\); after all, \(X/G\) is precisely the space of points "distinguishable by \(G\)". However, you run into some immediate flaws:
+    <ul>
+<li>
+            It is not necessarily true that \(H^*(X/G) = H^*(Y/G)\) when \(X\) and \(Y\) are homotopy invariant, <em>even if</em> that homotopy is \(G\)-equivariant. For example, take \(\mathbb  R\) with a \(\mathbb  Z\) action by translation. Then \(\mathbb  R\) is \(\mathbb  Z\)-equivariantly homotopic to \(\textrm {pt}\), but \(H^*( \mathbb  R/ \mathbb  Z) \neq   \mathbb  Z\).
+        </li>
+        <li>
+            The quotient \(X/G\) "throws away" information when the group action on \(X\) isn't free. Consider \(S^2  \subset   \mathbb  R^3\) equipped with a \(S^1\)-action by rotation through the north/south axis. The north pole \(N\) and the south pole \(S\) are fixed points, so this isn't a free action. 
+
+            In a sense, there are three "types" of points in \(X/G\): the point \(N\), the point \(S\) and an open-interval's worth of \(S^1\)-copies. However, all this information is lost in \(H^*(S^2/S^1)\): \(S^2/S^1  \simeq  [0,1]\) and so the cohomology of \(S^2/S^1\) is trivial.
+        </li>
+        <li>
+            The quotient \(X/G\) is badly behaved in categories more rigid than \(\mathsf {Top}\), so there \(X \mapsto  H^*(X/G)\) simply won't be a functor in the smooth category or in the category of schemes.
+        </li>
+</ul></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A slightly subtler definition known as <em>Equivariant Cohomology</em> fixes all of these issues. Instead of taking the quotient \(X/G\) directly, we will instead consider the space
+    \[\mathbb  EG  \times ^G X :=  \mathbb  EG  \times  X/(e,gx)  \sim  (eg, x),\]
+    sometimes called the <em>homotopy quotient of</em> \(X\) since it is homotopy equivalent to \(X/G\) when \(G\) acts freely on \(X\). We then call the singular cohomology \(H^*( \mathbb  EG \times ^G X)\) the <em>equivariant cohomology of \(X\)</em>.
+
+    Despite the failure of \(\mathbb  EG\) to be a scheme in most situations, this construction will still work in the category of schemes with only minor tweaks.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3700" open="open"><summary><header><h1>
+<span class="taxon"></span>Principal bundles <a class="slug" href="ikm-000Q.html">[ikm-000Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1341" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The category of G-spaces <a class="slug" href="ikm-000N.html">[ikm-000N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(G\) be a topological group. The category of <em>\(G\)-spaces</em> is the category where objects are topological spaces with \(G\)-actions and morphisms are continuous \(G\)-equivariant maps.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    More explicitly,
+    <ul>
+<li>objects are pairs \((X,  \sigma )\) where \(\sigma : G \to   \operatorname {Aut} (X)\)</li>
+    <li>
+        morphisms are maps \(f:X \to  Y\) such that
+        
+ 
+  
+  <center><img src="resources/ec660b4f2de86f41966950ef51eced2c.svg"></center>
+ 
+
+        commutes (here \(\varphi _X\) is simply the map \((g,x) \mapsto   \sigma _X(g)x\)).
+    </li>
+</ul></p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1343" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Principal bundles <a class="slug" href="ikm-000M.html">[ikm-000M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a topological space and let \(E\) be a <span class="link local">\(G\)<a href="ikm-000N.html" title=" [ikm-000N]">-space</a></span>. A <em>principal \(G\)-bundle</em> \((E,p)\) is a fiber bundle \(p:E \to  X\) in the category of \(G\)-spaces (where \(G\) acts trivially on \(X\)) whose fibers are all isomorphic to \(G\). By convention we take the action of \(G\) on \(E\) to be a right action.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>morphism of principal \(G\)-bundles</em> \(\alpha :E \to  F\) is a \(G\)-equivariant map of the total spaces which commutes with the projections down to \(X\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1347" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Immediate properties of principal G-bundles <a class="slug" href="ikm-000O.html">[ikm-000O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \((E,p)\) be a <span class="link local"><a href="ikm-000M.html" title=" [ikm-000M]">principal </a>\(G\)<a href="ikm-000M.html" title=" [ikm-000M]">-bundle</a></span> over \(X\). Then \(G\) acts freely on \(E\) and there is a canonical isomorphism \(E/G  \cong  X\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1345" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-347.html">[#347]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        By definition there exists a local trivialization \(\{ X_i \}\) of \(X\) such that \(p^{-1}(X_i)  \cong  G \times  X_i\). The \(G\)-action on \(G \times  X_i\) is free, hence is free on \(p^{-1}(X_i)\). It follows that \(G\) acts freely on \(E\) since \(\{ p^{-1}(X_i) \} _i\) covers \(E\) since \(\{ p^{-1}(X_i) \} _i\) covers \(E\).
+    </p>
+
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Over the above local trivialization,
+        \[(p^{-1}(X_i))/G = (X_i \times  G)/G = X_i,\]
+        and gluing gives us the homeomorphism \(E/G \cong  X\). This is natural since it doesn't depend on the local trivialization chosen.
+    </p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1349" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Pullbacks of principal G-bundles <a class="slug" href="ikm-000R.html">[ikm-000R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given a continuous map \(\alpha :S' \to  S\) and a <span class="link local"><a href="ikm-000M.html" title=" [ikm-000M]">principal </a>\(G\)<a href="ikm-000M.html" title=" [ikm-000M]">-bundle</a></span> \(p:E \to  S\), the <em>pullback of \(\alpha\)</em> is the bundle \(\alpha ^*E =  \{ (e,s')  \in  E \times  S~ \mid ~ p(e) =  \alpha (s') \}\) over \(S'\) making the following square Cartesian, where \(p_1\) and \(p_2\) are the obvious projection maps:
+    
+ 
+  
+  <center><img src="resources/7e2ae16432ad5b8204f6fa6f4fa12304.svg"></center></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1351" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Principal G-bundles are invariant under homotopy <a class="slug" href="ikm-000S.html">[ikm-000S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(E\) be a principal \(G\)-bundle over \(S\). If \(\alpha , \beta :S'  \to  S\) are homotopic maps, then \(\alpha ^*E\) and \(\beta ^*E\) are naturally isomorphic.
+</p></div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3716" open="open"><summary><header><h1>
+<span class="taxon"></span>Universal principal bundles; EG and BG <a class="slug" href="ikm-000U.html">[ikm-000U]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3702" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The functor \(k_G\) <a class="slug" href="ikm-000T.html">[ikm-000T]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(G\) be a topological group, and define a functor \(k_G: \mathsf {Top}   \to   \mathsf {Set}\) which maps a space \(X\) to the set of isomorphism classes of principal \(G\)-bundles over \(X\). Homotopic topological space have identical principal \(G\)-bundles By <span class="link local"><a href="ikm-000S.html" title=" [ikm-000S]">[ikm-000S]</a></span>, so this is actually a functor \(k_G: \mathsf {HoTop} \to   \mathsf {Set}\). 
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3704" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Universal bundle <a class="slug" href="ikm-000V.html">[ikm-000V]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A principal \(G\)-bundle \(p:E \to  S\) is called <em>universal</em> if \(E\) is contractible.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3706" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Weak homotopy <a class="slug" href="ikm-000W.html">[ikm-000W]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ul>
+<li>
+            A continuous map \(\alpha :X \to  Y\) is said to be a <em>weak homotopy equivalence</em> if it induces isomorphisms on all homotopy groups.
+        </li>
+        <li>
+            A space \(E\) is said to be <em>weakly contractible</em> if it is homotopy equivalent to a point.
+        </li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3708" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Weak homotopy equiv. implies homotopy equiv. for CW complexes <a class="slug" href="ikm-000X.html">[ikm-000X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(\alpha :X \to  Y\) is a weak homotopy equivalence of CW-complexes then it is a homotopy equivalence. In particular, weakly contractible CW-complexes are contractible. See <span class="link local"><a href="jhcw-0001.html" title=" [jhcw-0001]">[jhcw-0001]</a></span>.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3710" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Classifying space <a class="slug" href="ikm-000Y.html">[ikm-000Y]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>classifying space</em> for \(G\) is a topological space \(S\) for which there exists a universal \(G\)-bundle \(p:E \to  S\) such that \(E\) is a weakly contractible <em>CW</em>-complex. The space \(S\) can be taken to be a CW-complex since by <span class="link local"><a href="aeh-0001.html" title=" [aeh-0001]">[aeh-0001, Proposition 4.13]</a></span> every topological space is weakly homotopic to a CW-complex. The space \(S\) and the total space \(E\) are unique up to homotopy equivalence and \(G\)-homotopy equivalence respectively.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3712" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>EG and BG <a class="slug" href="ikm-000Z.html">[ikm-000Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(S\) is a <span class="link local"><a href="ikm-000Y.html" title=" [ikm-000Y]">classifying space</a></span> of \(G\) represents <span class="link local"><a href="ikm-000T.html" title=" [ikm-000T]">the functor </a>\(k_G\)</span>; that is,
+    \[k_G(X)  \xrightarrow { \sim }  \operatorname {Hom} _{ \mathsf {HoTop} }(X,S)\]
+    so specifying a principal \(G\)-bundle over a space \(X\) (up to weak homotopy equivalence) is the same as specifying a map \(X \to  S\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In this case, we denote \(S\) by \(BG\) and we denote the universal \(G\)-bundle over \(BG\) by \(EG\). As noted in the definition of the <span class="link local"><a href="ikm-000Y.html" title=" [ikm-000Y]">classifying space</a></span>, we can take both \(EG\) and \(BG\) to be CW complexes, and we emphasize that \(EG\) is contractible.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3714" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Examples of EG and BG <a class="slug" href="ikm-0015.html">[ikm-0015]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For a specified group \(G\), here are examples of universal bundles \(\mathbb  EG \to   \mathbb  BG\):
+    <ol>
+<li>\(G = 1\); \(\mathsf {pt}   \to   \mathsf {pt}\) works
+        </li>
+        <li>\(G =  \mathbb  Z^n\); \(\mathbb  R^n \to  (S^1)^n\)</li>
+        <li>\(G =  \mathbb  Z/2\); \(S^ \infty   \to   \mathbb {RP}^ \infty\)</li>
+        <li>\(G =  \mathbb  C^ \times\); \(\mathbb  C^ \infty   \setminus   \{ 0 \}   \to   \mathbb  P^ \infty\)</li>
+        <li>\(G = ( \mathbb  C^ \times )^n\); \(( \mathbb  C^ \infty   \setminus   \{ 0 \} )^n  \to  ( \mathbb  P^ \infty )^n\)</li>
+</ol></p></div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3738" open="open"><summary><header><h1>
+<span class="taxon"></span>Defining equivariant cohomology <a class="slug" href="ikm-0010.html">[ikm-0010]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3734" open="open"><summary><header><h1>
+<span class="taxon"></span>Definitions of equivariant cohomology <a class="slug" href="ikm-0013.html">[ikm-0013]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3718" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Balanced product <a class="slug" href="ikm-001C.html">[ikm-001C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose \(G\) acts on the right on a space \(X\) and on the left on a space \(Y\). Then the <em>balanced product</em> of \(X\) and \(Y\) is
+    \[X \times ^G Y = X \times  Y/(xg, y)  \sim  (x, gy).\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3720" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Borel construction of equivariant cohomology <a class="slug" href="ikm-0014.html">[ikm-0014]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a space together equipped with a left action by a topological group \(G\). The <em>equivariant cohomology ring of \(X\)</em> is
+    \(H^*_G(X) := H^*( \mathbb  EG \times ^G X),\)
+    where \(H^*(-)\) denotes the typical singular homology with integer coefficients.
+
+    Note: This construction may only work in the cateogry of paracompact Hausdorff spaces. See <span class="link external"><a href="dandersonwfulton-0001.html" title="">[dandersonwfulton-0001]</a></span>.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3722" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant cohomology of a point <a class="slug" href="ikm-0018.html">[ikm-0018]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The equivariant cohomology of a point is already highly nontrivial:
+    \[H^i_G( \mathsf {pt} ) = H^i( \mathbb  E \times ^G \mathsf {pt} ) = H^i( \mathbb  E/G) = H^i( \mathbb  B).\]
+    For the group \(G =  \mathbb  C^ \times\), we have
+    \[H^i_{ \mathbb  C^ \times }( \mathsf {pt} ) = H^i \mathbb  B \mathbb  C^ \times  = H^i \mathbb  P^ \infty  =  \mathbb  Z[x]\]
+    where \(x\) is degree \(2\). The equivariant cohomology of a point is quite important and we denote it
+    \[\Lambda _G := H^*_G( \mathsf {pt} ).\]</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This definition fails in the category of schemes for the simple reason that \(\mathbb  EG\) is constructed as a colimit and \(\mathsf {Sch}\) does not contain colimits. We are saved by the following lemma:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-3726" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Approximation spaces <a class="slug" href="ikm-0012.html">[ikm-0012]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(G\) be any complex linear algebraic group and \(N &gt; 0\) an integer. Then there are nonsingular finite-dimensional algebraic varieties \(\mathbb  E\) and \(\mathbb  B\) with \(\tilde {H}^i \mathbb  E = 0\) for \(i &lt; N\) and \(G\) acting freely on \(\mathbb  E\) so that \(\mathbb  E \to   \mathbb  B =  \mathbb  E/G\) is a principal \(G\)-bundle which is locally trivial in the complex topology. We call \(\mathbb  E\) and \(\mathbb  B\) <em>approximation spaces</em>.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3724" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-346.html">[#346]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link external"><a href="dandersonwfulton-0001.html" title="">[dandersonwfulton-0001, Lemma 2.1]</a></span>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3728" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Approximation spaces of tori <a class="slug" href="ikm-001B.html">[ikm-001B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ul>
+<li>
+            Consider the case \(G =  \mathbb  C^ \times\). Then \(\mathbb  E =  \mathbb  C^{m+1}  \setminus   \{ 0 \}\) and \(\mathbb  B =  \mathbb  P^{m}\) is an approximation space for \(\mathbb  C^ \times\) up to \(i &lt; m\).
+        </li>
+        <li>
+            More generally, \(\mathbb  E= ( \mathbb  C^{m+1} \setminus   \{ 0 \} )^n\) and \(\mathbb  B = ( \mathbb  P^m)^n\) is an approximation space for the algebraic torus \(T = ( \mathbb  C^ \times )^m\) up to \(i &lt; m\).
+        </li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3730" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant cohomlogy using approximation spaces <a class="slug" href="ikm-0016.html">[ikm-0016]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    To define \(H^i_G(X)\) in any range \(i &lt; N\) with \(N \in   \mathbb  N  \cup   \{ \infty \}\) it suffices to find a principal \(G\)-bundle \(\mathbb  E \to   \mathbb  B\) with \(\tilde {H}^i \mathbb  E = 0\) for \(i &lt; N\). We then set
+    \[H^i_G(X) := H^i( \mathbb  E \times ^G X)  \hspace {1cm} \textrm {for} \hspace {0.2cm} i &lt; N.\]
+    
+    We require the <span class="link local"><a href="ikm-0012.html" title=" [ikm-0012]">existence of approximation spaces</a></span> for arbitrarily large \(N\) and a proof that the <span class="link local"><a href="ikm-0017.html" title=" [ikm-0017]">above definition doesn't depend on the choice of </a>\(\mathbb  E\)</span>.
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    It's clear what's happening in the case of \(G =  \mathbb  C^ \times\): 
+
+    <ul>
+<li>\(\mathbb  C^{m+1} \setminus   \{ 0 \}   \simeq  S^{2m+1}\) "approximates" \(~ \mathbb  EG =  \mathbb  C^{ \infty }  \setminus   \{ 0 \}\) as it has trivial cohomology until degree \(2m + 1\)</li>
+        <li>\(\mathbb  P^m\) "approximates" \(\mathbb  BG =  \mathbb  P^ \infty\) since \[H^*( \mathbb  P^m) =  \mathbb  Z[ \alpha ]/( \alpha ^{m+1}),\] the truncated polynomial ring.
+        </li>
+</ul></p>
+<section lang="en" class="block hide-metadata"><details id="tree-3732" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>First functorial properties of equivariant cohomology <a class="slug" href="ikm-0019.html">[ikm-0019]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Equivariant cohomology is functorial in the category of \(G\)-spaces. Given a \(G\)-equivariant map \(f:X \to  Y\) we obtain a continuous map \(\mathbb  E \times ^G X  \to   \mathbb  E \times  ^G Y\) by \([e,x] \mapsto  [e,f(x)]\). Pulling back this map on singular cohomology gives us a homomorphisms
+    \[f^*:H^i_G(Y) \to  H^i_G(X).\]
+    In particular, the map \(X \to   \mathsf {pt}\) is automatically \(G\)-equivariant, so we have a ring homomorphism
+    \[\Lambda _G  \to  H^*(X)\]
+    where \(\Lambda _G\) is the <span class="link local"><a href="ikm-0018.html" title=" [ikm-0018]">equivariant cohomology of a point</a></span>. This means \(H^*_G\) is a contravariant functor
+    \[H^*_G:(G- \text {spaces})  \to  ( \Lambda _G- \text {algebras}).\]</p></div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3736" open="open"><summary><header><h1>
+<span class="taxon"></span>Chern classes and fundamental classes <a class="slug" href="ikm-001A.html">[ikm-001A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3682" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant vector bundle <a class="slug" href="ikm-0006.html">[ikm-0006]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A \(G\)-<em>equivariant vector bundle</em> \(\pi :E \to  X\) is a geometric vector bundle together with a \(G\)-action which is compatible with the action of \(G\) on \(X\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3684" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant chern classes <a class="slug" href="ikm-0004.html">[ikm-0004]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>equivariant Chern classes</em> of a \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> \(E \to  X\) are the characteritic classes
+    \[c_i^G(E) = c_i( \mathbb  E \times ^G E) \in  H^{2i}_G(X) = H^{2i}( \mathbb  E \times ^G X)\]
+    where \(\mathbb  E\) is an appropriately chosen approximation space.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3686" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Basic properties of equivariant chern classes <a class="slug" href="ikm-001F.html">[ikm-001F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The basic properties of Chern classes hold for equivariant Chern classes. In particular we have:
+    <ul>
+<li>
+            Equivariant Chern classes are additive for equivariant line bundles \(L\) and \(M\): \(c_1^G(L \otimes  M) = c_1^G(L) + c_1^G(M)\)</li>
+        <li>
+            When \(0 \to  E' \to  E  \to  E''  \to  0\) is an equivariant short exact sequence, there is a Whitney formula \(c^G(E) = c^G(E') \cdot  C^G(E'')\)</li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3688" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant chern class of a point <a class="slug" href="ikm-0008.html">[ikm-0008]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider \(X =  \textrm {pt}\) together with the trivial group action of a complex algebraic group \(G\). A \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> over \(\textrm {pt}\) is simply a map \(\pi :V  \to   \textrm {pt}\) where \(V\) is a complex vector space together with an action \(G\) on \(V\); it is a representation of \(G\). This means each representation \(V\) of \(G\) has <span class="link local"><a href="ikm-0004.html" title=" [ikm-0004]">equivariant Chern classes</a></span> \(c^G_i(V)  \in  H^{2i}_G( \textrm {pt}) =  \Lambda ^{2i}_G\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3690" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>First Chern classes for \(\mathbb  C^*\) <a class="slug" href="ikm-001D.html">[ikm-001D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For each integer \(a\), \(\mathbb  C^*\) has the 1-dimensional representation \(\mathbb  C_a\) where \(\mathbb  C^*\) acts on \(\mathbb  C\) by \(z \cdot  v = z^av\). Let's calculate its equivariant Chern class. 
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We first fix the following data: let \(\pi : \mathbb  C^{m+1} \setminus   \{ 0 \}   \to   \mathbb  P^m\) be the usual projection, denote by \(l_x =  \pi ^{-1}(x)  \cup   \{ 0 \}\) for \(x \in   \mathbb  P^m\) and recall that the tautological line bundle \(\mathcal  O(-1)\) is the set of pairs \((x,v)\) where \(x \in   \mathbb  P^m\) and \(v  \in  l_x\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now consider the standard representation \(\mathbb  C_1\). To calculate its Chern class we form a \(\mathbb  C^*\)-equivariant vector bundle by taking the balanced product with an approximation space: \(E_1 = ( \mathbb  C^{m+1} \times ^{ \mathbb  C^*}  \mathbb  C_1)\), which fits into the following diagram:
+    <center><img src="resources/310adccfb2accc413e34edf55569341d.svg"></center>
+    Here, \(f\) is induced by the map \(\mathbb  C_1  \to   \mathsf {pt}\), \(p\) is the typical projection map and the bottom map is simply the identification
+    \[( \mathbb  C^{m+1} \setminus   \{ 0 \} )  \times ^{ \mathbb  C^*}  \mathsf {pt}  = ( \mathbb  C^{m+1} \setminus   \{ 0 \} )/ \mathbb  C^* =  \mathbb  P^m.\]
+    The map \(\varphi\) is the only initially non-obvious map. It's defined
+    \[         [v,z]  \mapsto  [z \cdot  v,  \pi (v)].     \]
+    In particular, this diagram shows that
+    \[c_1^{ \mathbb  C^*}( \mathbb  C_1) = c_1(( \mathbb  C^{m+1} \setminus   \{ 0 \} )  \times ^{ \mathbb  C^*}  \mathbb  C_1) = c_1( \mathcal  O(-1)),\]
+    so \(\hbar  = c_1^{ \mathbb  C^*}( \mathbb  C_1)\) generates the cohomology ring \(\Lambda _{ \mathbb  C^*} =  \mathbb  Z[ \hbar ]\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    More generally, since \(\mathbb  C_a  \otimes   \mathbb  C_b\), we get
+    \[c_1^{ \mathbb  C^*}( \mathbb  C_a) = c_1^{ \mathbb  C^*} \left ( \bigotimes _{i=1}^a  \mathbb  C_1 \right ) =  \sum _{i=1}^a c_1^{ \mathbb  C^*}( \mathbb  C_1) = a \hbar .\]</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3692" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant chern classes for the torus action <a class="slug" href="ikm-001E.html">[ikm-001E]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now consider \(T = ( \mathbb  C^*)^n\) acting on \(\mathbb  C^n = V\) by the standard coordinate scaling action. This decomposes as a sum of one-dimensional representations \(\mathbb  C_{t_i}\) where \(z  \cdot  v = z_i v\) for \(1 \leq  i \leq  n\). Thus, by the <span class="link local"><a href="ikm-001C.html" title=" [ikm-001C]">calculation of Chern classes for </a>\(n = 1\)</span>, we get that
+    \[c_i^T(V) = e_i( \hbar _1,..., \hbar _n) ~ \in ~ \Lambda _T =  \mathbb  Z[ \hbar _1,..., \hbar _n]\]
+    from the Whitney sum formula, where \(e_i\) is the \(i\)th symmetric polynomial in \(\hbar _1,..., \hbar _n\).
+</p></div></details></section>
+</div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3750" open="open"><summary><header><h1>
+<span class="taxon"></span>Basic properties of equivariant cohomology <a class="slug" href="ikm-001I.html">[ikm-001I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3740" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Functoriality of equivariant cohomology <a class="slug" href="ikm-001K.html">[ikm-001K]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given group actions \(G\) on \(X\) and \(G'\) on \(X'\), a map \(\varphi :G \to  G'\) of algebraic groups and a map \(f:X \to  X'\), we say that \(f\) is <em>equivariant with respect to \(\varphi\)</em> if \(f(g \cdot  x) =  \varphi (g) \cdot  f(x).\) In such cases, we obtain a ring morphism
+    \[f^*:H^*_{G'}X'  \to  H^*_GX\]
+    via pullback.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3742" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant cohomology for tori <a class="slug" href="ikm-001J.html">[ikm-001J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An algebraic torus \(T\) is a complex algebraic group isomorphic to \(( \mathbb  C^*)^n\). [Under such an isomorphism] we can see that \(\Lambda _T =  \mathbb  Z[ \hbar _1,..., \hbar _n]\). It's possible to see this intrinsically, however.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Define \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)\) to be the group of characters of \(T\), noting that the group operation is written additively. Each \(\chi \in  M\) is a one-dimensional representation of \(T\), and hence determines a \(T\)-equivariant line bundle \(\mathbb  C_ \chi\) over a point by \(z \cdot  v =  \chi (z)v\) for \(z \in  T\) and \(v \in   \mathbb  C\). Since \(\mathbb  C_{ \chi _1 +  \chi _2} =  \mathbb  C_{ \chi _1} \otimes   \mathbb  C_{ \chi _2}\) we get a group homomorphism
+    \[M  \to   \Lambda _{T,2} = H^2_T( \mathsf {pt} ),  \hspace {1cm}  \chi \mapsto  c_1^T( \mathbb  C_ \chi ).\]
+    This can be seen to be an isomorphism by choosing a basis \(\{ \chi _1,..., \chi _n \}\)for \(M\) (giving isomorphisms \(T \cong  ( \mathbb  C^*)^n\) and \(M \cong   \mathbb  Z^n\)) and checking that 
+
+    \(\{ c_1^T( \mathbb  C_{ \chi _1}), ... c_1^T( \mathbb  C_{ \chi _n}) \}\) forms a basis for \(\Lambda _T^2\). Taking \(\operatorname {Sym} (-)\) of both sides then gives us a canonical isomorphism
+    \[\operatorname {Sym}  M  \cong   \operatorname {Sym}  ( \mathbb  Zc_1^T( \mathbb  C_{ \chi _1}) \oplus  ...  \oplus   \mathbb  Z c_1^T( \mathbb  C_{ \chi _n}) )  \cong   \Lambda _T.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Furthermore, this isomorphism is <em>natural for maps of tori</em>. Maps \(\varphi :T' \to  T\) of tori induce homomorphisms \(M \to  M'\) of character groups via pullback (and conversely, maps \(M \to  M'\) induce maps \(T' \to  T\) via
+    \[M \to  M'  \rightsquigarrow   \mathbb  C[M]  \to   \mathbb  C[M']  \rightsquigarrow  T' =  \mathbb  C[M']  \to  T =  \operatorname {Spec} \mathbb  C[M]\]
+    since there is a natural isomorphism \(T \cong   \operatorname {Spec} \mathbb  C[M]\)). Thus a map of tori gives a ring homomorphism \(\operatorname {Sym}  M'  \to   \operatorname {Sym}  M\). However, it <span class="link local"><a href="ikm-001K.html" title=" [ikm-001K]">also induces a ring morphism</a></span> \(\Lambda _{T}  \to   \Lambda {T'}\), and these maps together with the isomorphism \(\operatorname {Sym}  M \cong   \Lambda _T\) constructed above fit into the diagram
+    <center><img src="resources/bcdad25e9ac7d3921dc92960de4cc889.svg"></center></p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3748" open="open"><summary><header><h1>
+<span class="taxon"></span>Equivariant Gysin homomorphisms <a class="slug" href="unstable-344.html">[#344]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3744" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant Gysin homomorphisms <a class="slug" href="ikm-001L.html">[ikm-001L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose a linear algebraic group \(G\) acts on nonsingular varieties \(X\) and \(Y\). For a \(G\)-equivariant proper morphism \(f:X \to  Y\) there is an <em>equivariant Gysin homomorphism</em>
+    \[f_*:H^i_GX \to  H^{i+2d}_GY\]
+    where \(d =  \operatorname {dim}  Y -  \operatorname {dim}  X\). It is defined to be the ordinary Gysin homomorphism for the induced map \(\mathbb  E \times ^G X \to   \mathbb  E \times  ^G Y\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3746" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Properties of Gysin homomorphisms <a class="slug" href="ikm-001N.html">[ikm-001N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol><li>
+            (Self-intersection) If \(\iota :X \hookrightarrow  Y\) is an equivariant closed embedding with normal bundle \(N\) of rank \(d\), then \(\iota ^* \iota _*(a) = c^G_d(N) \cdot  a\) for any \(a \in  H^*_GX\)</li></ol></p></div></details></section>
+</div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3758" open="open"><summary><header><h1>
+<span class="taxon"></span>First case of the localization theorem <a class="slug" href="ikm-001H.html">[ikm-001H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><section lang="en" class="block hide-metadata"><details id="tree-3756" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Localization theorem for smooth varieties with a torus action and finite fixed locus <a class="slug" href="ikm-0005.html">[ikm-0005]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider a \(d\)-dimensional nonsingular variety \(X\) with a torus \(T = ( \mathbb  C^*)^n\) action and finitely many fixed points. Let \(\Lambda  =  \textrm {Sym}^* M\) be the symmetric algebra of the torus character group \(M =  \textrm {Hom}(T, \mathbb  C^*) =  \mathbb  Z^n\), let
+        \[c =  \prod _{p \in  X^T} c^T_d(T_pX)  \in   \Lambda\]
+    and let \(S \subseteq   \Lambda\) be a multiplicative set containing \(c\). (Note that \(c\) is nonzero since all fixed points are isolated.) Assume there are \(m  \leq   \# X^T\) classes in \(H_T^*(X)\) which restrict to a basis of \(H^*X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Then actually \(m =  \# X^T\), the homomorphisms
+        \[S^{-1}H^*_TX \xrightarrow {S^{-1} \iota ^*} S^{-1}H^*_TX^T           \hspace {1em} \textrm {and} \hspace {1em}         S^{-1}H^*_T X^T \xrightarrow {S^{-1} \iota _*} S^{-1}H^*_TX\]
+    are isomorphisms, and \(\iota ^*:H_T^*X \to  H^*_TX^T\) is injective.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3752" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-352.html">[#352]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(\iota :X^T \to  X\) denote the closed embedding of \(X^T\) into \(X\), and set \(n =  \#  X^T\). Composing the Gysin map \(\iota _*\) with the pullback \(\iota ^*\) gives us a map
+        \[\bigoplus _{p \in  X^T}H_T^*( \{ p \} ) =  \Lambda ^{ \oplus  n} = H^{*}_TX^T  \xrightarrow { \iota _*} H^*_TX \xrightarrow { \iota ^*} H^*_TX^T =  \Lambda ^{ \oplus  n}.\]
+        Classes in \(H_T^*( \{ p \} )\) get sent to classes in \(H_T^*( \{ p \} )\) under this map, hence \(\iota ^* \circ   \iota _*: \Lambda ^{ \oplus  n} \to \Lambda ^{ \oplus  n}\) is a diagonal map. On the component corresponding to \(p \in  X^T\) it is simply multiplication by \(c_d^T(T_pX)\) <span class="link local"><a href="justification.html" title=" [justification]">[more justificaiton required]</a></span>. This means
+        \[\det ( \iota ^* \iota _*) =  \prod _{p \in  X^T}c_d^T(T_pX) = c\]
+        and \(\operatorname {coker} ( \iota ^*)\) is annihalated by \(c\). In particular,
+        \[S^{-1} \iota ^*:S^{-1}H^*_TX \to  S^{-1}H^*_TX^T\]
+        is surjective.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We assumed that there are \(m  \leq  n\) classes in \(H^*_T(X)\) which restrict to a basis on \(H^* X\). This means (by <span class="link local"><a href="ikm-0007.html" title=" [ikm-0007]">Leray-Hirsch</a></span>) that \(H^*_T(X)\) is a free \(\Lambda _T-module\) of rank \(m\). Since \(\Lambda\) is Noetherian and \(S^{-1} \iota ^*\) surjective, we must have \(m = n\). It follows then that \(S^{-1} \iota ^*\) is an isomorphism.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We get that \(\iota ^*\) is injective since \(H^*_T X\) is free of rank \(m\), \(\Lambda _T\) is a domain and \(m  \leq  n\).
+    </p>
+</div></details></section>
+ 
+
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-3754" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span> <a class="slug" href="unstable-353.html">[#353]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Most of the hypotheses here are not necessary, but they serve to streamline and clarify the proof. The hypothesis \(m  \leq   \# X^T\) in particular is not necessary.
+        </p></div></details></section>
+ </div></details></section></div></details></section>
+</div></details></section></section></footer></article><nav id="toc"><div class="block">
+<h1>Table of Contents</h1>
+<ul class="block">
+<li>
+<a class="bullet" href="ikm-0013.html" title="Definitions of equivariant cohomology[ikm-0013]">■</a><span class="link local" data-target="#tree-3734"><span class="taxon">1. </span>Definitions of equivariant cohomology</span><ul class="block">
+<li>
+<a class="bullet" href="ikm-001C.html" title="Balanced product[ikm-001C]">■</a><span class="link local" data-target="#tree-3718"><span class="taxon">Definition 1.1. </span>Balanced product</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0014.html" title="Borel construction of equivariant cohomology[ikm-0014]">■</a><span class="link local" data-target="#tree-3720"><span class="taxon">Definition 1.2. </span>Borel construction of equivariant cohomology</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0018.html" title="Equivariant cohomology of a point[ikm-0018]">■</a><span class="link local" data-target="#tree-3722"><span class="taxon">Example 1.3. </span>Equivariant cohomology of a point</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0012.html" title="Approximation spaces[ikm-0012]">■</a><span class="link local" data-target="#tree-3726"><span class="taxon">Lemma 1.4. </span>Approximation spaces</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-001B.html" title="Approximation spaces of tori[ikm-001B]">■</a><span class="link local" data-target="#tree-3728"><span class="taxon">Example 1.5. </span>Approximation spaces of tori</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0016.html" title="Equivariant cohomlogy using approximation spaces[ikm-0016]">■</a><span class="link local" data-target="#tree-3730"><span class="taxon">Definition 1.6. </span>Equivariant cohomlogy using approximation spaces</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0019.html" title="First functorial properties of equivariant cohomology[ikm-0019]">■</a><span class="link local" data-target="#tree-3732"><span class="taxon">Example 1.7. </span>First functorial properties of equivariant cohomology</span><ul class="block"></ul>
+</li>
+</ul>
+</li>
+<li>
+<a class="bullet" href="ikm-001A.html" title="Chern classes and fundamental classes[ikm-001A]">■</a><span class="link local" data-target="#tree-3736"><span class="taxon">2. </span>Chern classes and fundamental classes</span><ul class="block">
+<li>
+<a class="bullet" href="ikm-0006.html" title="Equivariant vector bundle[ikm-0006]">■</a><span class="link local" data-target="#tree-3682"><span class="taxon">Definition 2.1. </span>Equivariant vector bundle</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0004.html" title="Equivariant chern classes[ikm-0004]">■</a><span class="link local" data-target="#tree-3684"><span class="taxon">Definition 2.2. </span>Equivariant chern classes</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-001F.html" title="Basic properties of equivariant chern classes[ikm-001F]">■</a><span class="link local" data-target="#tree-3686"><span class="taxon">Proposition 2.3. </span>Basic properties of equivariant chern classes</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0008.html" title="Equivariant chern class of a point[ikm-0008]">■</a><span class="link local" data-target="#tree-3688"><span class="taxon">Example 2.4. </span>Equivariant chern class of a point</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-001D.html" title="First Chern classes for \mathbb  C^*[ikm-001D]">■</a><span class="link local" data-target="#tree-3690"><span class="taxon">Example 2.5. </span>First Chern classes for \(\mathbb  C^*\)</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-001E.html" title="Equivariant chern classes for the torus action[ikm-001E]">■</a><span class="link local" data-target="#tree-3692"><span class="taxon">Example 2.6. </span>Equivariant chern classes for the torus action</span><ul class="block"></ul>
+</li>
+</ul>
+</li>
+</ul>
+</div></nav>
+</div>
+</body>
+</html>

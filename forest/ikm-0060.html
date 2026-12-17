@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Concrete correspondence between points in toric varieties and semigroup homomorphisms</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1113" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Concrete correspondence between points in toric varieties and semigroup homomorphisms <a class="slug" href="ikm-0060.html">[ikm-0060]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <span class="link local"><a href="ikm-005T.html" title=" [ikm-005T]">correspondence between closed points</a></span> of an affine toric variety \(U_P =  \operatorname {Spec}   \mathbb  C[P]\) for a semigroup \(P \subset  M\) and semigroup homomorphisms \(P  \to   \mathbb  C\) can be described explicitly as follows.
+
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\gamma :P \to   \mathbb  C\) be some semigroup homomorphism and let \(\mathcal  A =  \{ m_1,...,m_s \}\) generate \(P\). Then \(U_P = Y_{ \mathcal  A} \subseteq   \mathbb  C^s\) as in <a class="link local" href="ikm-001Q.html">Construction [ikm-001Q]</a>. Set \(p = ( \gamma (m_1),..., \gamma (m_s)) \in   \mathbb  C^s\). Since \(U_P\) is the set given by the vanishing of all binomials of the form \(x^ \alpha  - x^ \beta\) satisfying
+    \[\sum   \alpha _im_i =  \sum \beta _im_i\]
+    (see <span class="link local"><a href="cls-0001.html" title=" [cls-0001]">CLS, Proposition 1.1.9</a></span>) to ensure \(p \in  U_P\) we need only check that all such monomials vanish at \(p\). This is easy since \(\gamma\) is a semigroup homomorphism:
+    \[\prod   \gamma (m_i)^a_i =  \gamma \left ( \sum  a_im_i \right ) =  \gamma \left ( \sum  b_im_i \right ) =  \prod   \gamma (m_i)^b_i.\]
+    One then only needs to check that this is the same point constructed in the proof of <a class="link local" href="ikm-005T.html">Lemma [ikm-005T]</a>.
+</p>
+</div></details></section><footer><section class="block link-list"><h2>References</h2>
+<section class="block" data-taxon="Reference"><details><summary><header><h1>
+<span class="taxon">Reference. </span>Toric varieties <a class="slug" href="cls-0001.html">[cls-0001]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 9, 2024</li>
+<li class="meta-item"><address class="author">David A. Cox,  John B. Little,  Henry K. Schenck</address></li>
+<li class="meta-item">American Mathematical Society</li>
+<li class="meta-item"><a class="doi link" href="https://www.doi.org/10.1090/gsm/124">10.1090/gsm/124</a></li>
+</ul></div></header></summary><div class="tree-content"></div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Distinguished points of affine toric varieties <a class="slug" href="ikm-005Z.html">[ikm-005Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(U_ \sigma\) be the affine toric variety assocaited to scrpc \(\sigma \subset  N_{ \mathbb  R}\). We setup the following definitions/terminology regarding points in \(U_ \sigma\) and semigroup homomorphisms \(S_ \sigma \to   \mathbb  C\).
+</p>
+<ul xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<span class="link local"><a href="ikm-005T.html" title=" [ikm-005T]">There is a bijective correspondence</a></span> between (closed) points of \(U_ \sigma\) and semigroup homormophisms \(\gamma :S_ \sigma \to   \mathbb  C\), viewing \(\mathbb  C\) as a monoid under multiplication. Recall that \(S_ \sigma  =  \sigma ^ \vee   \cap  M\) and \(U_ \sigma  = \operatorname {Spec} \mathbb  C[S_ \sigma ]\).
+    </li>
+    <li>
+        The torus action on a semigroup homomorphism \(\gamma :S_ \sigma   \to   \mathbb  C\) is given
+        \[(t \cdot   \gamma ) (m) =  \chi ^m(t) \cdot   \gamma (m).\]</li>
+    <li>
+        For each cone \(\sigma\) we have a point \(\gamma \in  U_ \sigma\) defined by the semigroup homomorphism
+        \[m \in  S_ \sigma  =  \begin {cases}1 &amp; m \in  S_ \sigma   \cap   \sigma ^ \perp  =  \sigma ^ \perp   \cap  M  \\  0 &amp;  \text {otherwise} \end {cases}.\]
+        See <a class="link local" href="ikm-0060.html">Remark [ikm-0060]</a> for an explicit construction of this point when \(U_ \sigma\) is embedded in \(\mathbb  C^s\).
+    </li>
+    <li>
+        The torus action on \(U_ \sigma\) has a fixed point if and only if \(\operatorname {dim}   \sigma  =  \operatorname {dim}  N_{ \mathbb  R}\), in which case the fixed point is unique, is defined intrinsically by \(\gamma _ \sigma\) and corresponds to the maximal ideal
+        \[\left \langle \chi ^m ~ \mid ~m \in  S_ \sigma   \setminus   \{ 0 \} \right \rangle \subseteq   \mathbb  C[S_ \sigma ].\]
+        <em>Sketch of proof:</em> \(\gamma\) is fixed under the torus action precisely when \(\sigma ^ \perp  =  \{ 0 \}\), which only occurs when \(\sigma\) is full dimensional. See <span class="link local"><a href="cls-0001.html" title=" [cls-0001]">CLS, Corollary 1.3.3</a></span>.
+    </li>
+    <li>
+        If \(\tau \preceq   \sigma\) is a face then \(\gamma _ \tau   \in  U_ \sigma\). This follows since \(\sigma ^ \perp   \subseteq   \tau ^ \perp\).
+    </li>
+</ul>
+</div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Closed points of a toric variety <a class="slug" href="ikm-005T.html">[ikm-005T]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an <span class="link local"><a href="ikm-005O.html" title=" [ikm-005O]">algebraic torus</a></span>, \(M\) its character lattice, \(P \subset  M\) a monoid and \(X =  \operatorname {Spec} ( \mathbb  C[P])\) the associated (not necessarily normal) toric variety. Then the closed points of \(X\) are precisely monoid homomorphisms \(P \to   \mathbb  C\), where \(\mathbb  C =  \mathbb  C^ \times   \cup   \{ 0 \}\) is regarded as a monoid under multiplication.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1101" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-260.html">[#260]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        For a closed point \(p \in  X\) consider the evaluation morphism \[\varphi _p:P \to   \mathbb  C\] defined \(\varphi _p(m) =  \chi ^m(p)\). This is a monoid homomorphism, giving us one direction of the correspondence. 
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We could instead consider the maximal ideal \(\mathfrak  m_p \subset   \mathbb  C[P]\), which in turn is the kernel of a surjective ring homomorphism \(\varphi : \mathbb  C[P]  \to   \mathbb  C[P]/ \mathfrak  m =  \mathbb  C\). Composing \(\varphi\) with the monoid homomorphism \(P \to   \mathbb  C[P]\) given \(m \mapsto  x^m\) yields the same map \(P \to   \mathbb  C\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        For the other direction, notice that every monoid homormophism \(f:P \to   \mathbb  C\) extends to a surjective map \(\varphi : \mathbb  C[P] \to   \mathbb  C\) simply by defining \(x^p \mapsto  f(p)\). Then \(\operatorname {ker} \varphi\) corresponds to a closed point in \(X\).
+    </p>
+</div></details></section>
+ 
+<section lang="en" class="block hide-metadata"><details id="tree-1103" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Torus action on a semigroup homomorphism <a class="slug" href="unstable-261.html">[#261]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The torus action on a semigroup homomorphism \(\gamma :P \to   \mathbb  C\) is easy: for \(t \in  T\) define \[(t \cdot   \gamma )(m) =  \chi ^m(t) \cdot   \gamma (m).\] Furthermore, given \(p \in  X\) and the evaluation map \(\varphi _p\) in the notation above, \(t \cdot   \varphi _p =  \varphi _{t \cdot  p}\) since
+        \[\varphi _{t \cdot  p}(m) =  \chi ^m(t \cdot  p) =  \chi ^m(t) \cdot  (p)\]
+        where the final equality follows from the facts that (1) every character \(\chi ^m \in  M\) is a group homomorphism \(T \to   \mathbb  C^ \times\) and (2) \(T\) is dense in \(X\).
+    </p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given a semigroup homomorphism \(P \to   \mathbb  C\), it is possible to explicitly describe the corresponding point in \(X\). See <a class="link local" href="ikm-0060.html">Remark [ikm-0060]</a>.
+</p>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Closed points of a toric variety <a class="slug" href="ikm-005T.html">[ikm-005T]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an <span class="link local"><a href="ikm-005O.html" title=" [ikm-005O]">algebraic torus</a></span>, \(M\) its character lattice, \(P \subset  M\) a monoid and \(X =  \operatorname {Spec} ( \mathbb  C[P])\) the associated (not necessarily normal) toric variety. Then the closed points of \(X\) are precisely monoid homomorphisms \(P \to   \mathbb  C\), where \(\mathbb  C =  \mathbb  C^ \times   \cup   \{ 0 \}\) is regarded as a monoid under multiplication.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1101" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-260.html">[#260]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        For a closed point \(p \in  X\) consider the evaluation morphism \[\varphi _p:P \to   \mathbb  C\] defined \(\varphi _p(m) =  \chi ^m(p)\). This is a monoid homomorphism, giving us one direction of the correspondence. 
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We could instead consider the maximal ideal \(\mathfrak  m_p \subset   \mathbb  C[P]\), which in turn is the kernel of a surjective ring homomorphism \(\varphi : \mathbb  C[P]  \to   \mathbb  C[P]/ \mathfrak  m =  \mathbb  C\). Composing \(\varphi\) with the monoid homomorphism \(P \to   \mathbb  C[P]\) given \(m \mapsto  x^m\) yields the same map \(P \to   \mathbb  C\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        For the other direction, notice that every monoid homormophism \(f:P \to   \mathbb  C\) extends to a surjective map \(\varphi : \mathbb  C[P] \to   \mathbb  C\) simply by defining \(x^p \mapsto  f(p)\). Then \(\operatorname {ker} \varphi\) corresponds to a closed point in \(X\).
+    </p>
+</div></details></section>
+ 
+<section lang="en" class="block hide-metadata"><details id="tree-1103" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Torus action on a semigroup homomorphism <a class="slug" href="unstable-261.html">[#261]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The torus action on a semigroup homomorphism \(\gamma :P \to   \mathbb  C\) is easy: for \(t \in  T\) define \[(t \cdot   \gamma )(m) =  \chi ^m(t) \cdot   \gamma (m).\] Furthermore, given \(p \in  X\) and the evaluation map \(\varphi _p\) in the notation above, \(t \cdot   \varphi _p =  \varphi _{t \cdot  p}\) since
+        \[\varphi _{t \cdot  p}(m) =  \chi ^m(t \cdot  p) =  \chi ^m(t) \cdot  (p)\]
+        where the final equality follows from the facts that (1) every character \(\chi ^m \in  M\) is a group homomorphism \(T \to   \mathbb  C^ \times\) and (2) \(T\) is dense in \(X\).
+    </p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given a semigroup homomorphism \(P \to   \mathbb  C\), it is possible to explicitly describe the corresponding point in \(X\). See <a class="link local" href="ikm-0060.html">Remark [ikm-0060]</a>.
+</p>
+</div></details></section><section class="block" data-taxon="Construction"><details><summary><header><h1>
+<span class="taxon">Construction. </span>Affine toric variety from finite subset of the character lattice <a class="slug" href="ikm-001Q.html">[ikm-001Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an algebraic torus with character lattice \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)\) and let \(A= \{ \chi _1,..., \chi _s \}   \subset  M\) be a finite subset of \(M\). Consider the map
+    \[\Phi _A:T \to   \mathbb  C^s,  \hspace {1cm}  \Phi _A(t) =  \left ( \chi _1(t), ... , \chi _s(t) \right ).\]Define \(Y_A\) to be the Zariski closure of \(\Phi _A(T)\) in \(\mathbb  C^s\). Then \(Y_A\) is an affine toric variety whose torus has character lattice \(\mathbb  Z A\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1109" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-343.html">[#343]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The map \(\Phi _A\) can be regarded as a map \(\Phi _A:T \to  ( \mathbb  C^*)^s = T'\) and thus its image \(T' =  \operatorname {img} (T)\) is an algebraic torus and a closed subset of \(( \mathbb  C^*)^s\). The latter implies that \(Y_A  \cap  ( \mathbb  C^*)^s = T' =  \operatorname {img} \Phi _A\) since \(Y_A\) is the Zariski closure of \(\operatorname {img} \Phi _A\) in \(\mathbb  C^s\), and thus \(\operatorname {img} \Phi _A\) is Zariski open in \(Y_A\). Since \(T'\) is a torus, it is irreducible and hence so is its closure \(Y_A\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We now prove that the action of \(T'\) extends to an action on \(Y_A\). Since \(T'  \subset  ( \mathbb  C^*)^s\), any element \(t \in  T'\) acts on \(\mathbb  C^s\) and takes varieties to varieties. Hence
+        \[T' = t \cdot  T'  \subseteq  t \cdot  Y_A,\]
+        and since \(t \cdot  Y_A\) is Zariski closed, \(Y_A  \subseteq  t \cdot  Y_A\). Replacing \(t\) with \(t^{-1}\) yields equality \(Y_A = t \cdot  Y_A\), so the action of \(T'\) on \(Y_A\) thought of as a subset of \(\mathbb  C^s\) fixes \(Y_A\). This implies that \(Y_A\) is an affine toric variety.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        To see that \(\mathbb  ZA\) is the character lattice of \(T'\) we simply apply \(\operatorname {Hom} (-, \mathbb  C^*)\) to the diagram
+        <center><img src="resources/277c069799cab11e02963174153db46a.svg"></center>
+        to get
+        <center><img src="resources/59d191bfe5196fdd947359ab920569dc.svg"></center>
+        Since \(\widehat { \Phi }_A\) takes the standard bases of \(\mathbb  Z^s\) to \(m_1,...,m_s\), its image is \(A\), and then the diagram gives us an isomorphism \(M'  \cong   \mathbb  ZA\).
+    </p>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

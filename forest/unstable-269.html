@@ -1,0 +1,110 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title></title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1846" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-269.html">[#269]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+            The restriction \(L|_C = c_1(L)  \cap  C\) is simultaneously an element of \(A_0C\) and \(A_0 \mathbb  P^r\). We know that \(L  \cong   \mathcal  O(d)\) where \(d =  \operatorname {deg} (L)\), hence the degree of \(L|_C\) is therefore given by
+            \[                  \begin {aligned}                      \operatorname {deg} (L|_C)                        &amp;=  \int _{ \mathbb  P^n} L|_C  \\                        &amp;=  \int _{ \mathbb  P^n} c_1( \mathcal  O(d))  \cap  C  \\                        &amp;= d  \int _{ \mathbb  P^n} c_1( \mathcal  O(1))  \cap  C  \\                        &amp;=  \operatorname {deg}  (L)  \cdot   \operatorname {deg}  (C),                  \end {aligned}             \]
+            where in the second to last line we have used the <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">additivity property</a></span> of the first Chern class.
+        </li>
+        <li>
+            Recall that for any pseudo-divisor \(D\) on a scheme \(X\) and \(k\)-cycle \(\alpha\), \(c_1( \mathcal  O_X(D)) \cap   \alpha  = D \cdot   \alpha\). The class \([C]  \in  A_1( \mathbb  P^r)\) is given
+            \[[C] = [S_1] \cdot  ...  \cdot  [S_{n-1}].\]
+            Furthermore, since each class \([S_i]\) is a Weil divisor of degree \(d_i\),
+            \[[C] = c_1( \mathcal  O(d_1)) \cap  ...  \cap  c_1( \mathcal  O(d_{n-2}))  \cap  [S_{n-1}].\]
+            This implies by <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">commutativity and additivity of Chern classes</a></span> that
+            \[                  \begin {aligned}                      \operatorname {deg} (C)                          &amp;=  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))  \cap  [C]  \\                          &amp;=  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))  \cap  c_1( \mathcal  O(d_1)) \cap  ...  \cap  c_1( \mathcal  O(d_{n-2}))  \cap  [S_{n-1}]  \\                          &amp;= d_1 \cdot  ... \cdot  d_{n-2}  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))^{n-1}[S_{n-1}]  \\                          &amp;=  \operatorname {deg} (S_1) \cdot  ... \cdot   \operatorname {deg} (S_{n-1}).                  \end {aligned}             \]</li>
+</ol>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Example"><details><summary><header><h1>
+<span class="taxon">Example. </span>Proof of two degree formulas <a class="slug" href="ikm-004P.html">[ikm-004P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">The following two formulas appear in the proof of <a class="link local" href="ikm-0040.html">Corollary [ikm-0040]</a>:</p>
+<ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<strong>(Pullback formula.)</strong> If \(C \hookrightarrow   \mathbb  P^r\) is a curve and \(L\) is a line bundle on \(\mathbb  P^r\), then
+    \[( \text {degree of } L|_C) = ( \text { degree of } C)  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]</li>
+    <li>
+<strong>(Intersection formula.)</strong> If \(C = S_1  \cap  ...  \cap  S_{n-1}\) is a complete intersection of hypersurfaces in \(\mathbb  P^n\), then
+    \[\operatorname {deg} (C) =  \prod _{i=1}^{n-1} \operatorname {deg} (S_i).\]</li>
+</ol>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">Intersection theory provides effortless proofs of both of these facts.</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1486" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-269.html">[#269]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+            The restriction \(L|_C = c_1(L)  \cap  C\) is simultaneously an element of \(A_0C\) and \(A_0 \mathbb  P^r\). We know that \(L  \cong   \mathcal  O(d)\) where \(d =  \operatorname {deg} (L)\), hence the degree of \(L|_C\) is therefore given by
+            \[                  \begin {aligned}                      \operatorname {deg} (L|_C)                        &amp;=  \int _{ \mathbb  P^n} L|_C  \\                        &amp;=  \int _{ \mathbb  P^n} c_1( \mathcal  O(d))  \cap  C  \\                        &amp;= d  \int _{ \mathbb  P^n} c_1( \mathcal  O(1))  \cap  C  \\                        &amp;=  \operatorname {deg}  (L)  \cdot   \operatorname {deg}  (C),                  \end {aligned}             \]
+            where in the second to last line we have used the <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">additivity property</a></span> of the first Chern class.
+        </li>
+        <li>
+            Recall that for any pseudo-divisor \(D\) on a scheme \(X\) and \(k\)-cycle \(\alpha\), \(c_1( \mathcal  O_X(D)) \cap   \alpha  = D \cdot   \alpha\). The class \([C]  \in  A_1( \mathbb  P^r)\) is given
+            \[[C] = [S_1] \cdot  ...  \cdot  [S_{n-1}].\]
+            Furthermore, since each class \([S_i]\) is a Weil divisor of degree \(d_i\),
+            \[[C] = c_1( \mathcal  O(d_1)) \cap  ...  \cap  c_1( \mathcal  O(d_{n-2}))  \cap  [S_{n-1}].\]
+            This implies by <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">commutativity and additivity of Chern classes</a></span> that
+            \[                  \begin {aligned}                      \operatorname {deg} (C)                          &amp;=  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))  \cap  [C]  \\                          &amp;=  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))  \cap  c_1( \mathcal  O(d_1)) \cap  ...  \cap  c_1( \mathcal  O(d_{n-2}))  \cap  [S_{n-1}]  \\                          &amp;= d_1 \cdot  ... \cdot  d_{n-2}  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))^{n-1}[S_{n-1}]  \\                          &amp;=  \operatorname {deg} (S_1) \cdot  ... \cdot   \operatorname {deg} (S_{n-1}).                  \end {aligned}             \]</li>
+</ol>
+</div></details></section>
+ 
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Properties of the first chern class of a line bundle <a class="slug" href="ikm-004O.html">[ikm-004O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol>
+<li>
+            If \(\alpha\) is rationally equivalent to zero on \(X\), then \(c_1(L)  \cap   \alpha  = 0\). Thus \(c_1(L) \cap  (-)\) defines a map \(A_kX \to  A_{k-1}X\).
+        </li>
+        <li>
+<em>(Commutativity).</em> If \(L\), \(L'\) are line bundles on \(X\), \(\alpha\) a \(k\)-cycle on \(X\), then
+            \[c_1(L) \cap  (c_1(L') \cap   \alpha ) = c_1(L')  \cap  (c_1(L)  \cap   \alpha )\]
+            in \(A_{k-2}X\).
+        </li>
+        <li>
+<em>(Projection formula).</em> If \(f:X' \to  X\) is a proper morphism, \(L\) a line bundle on \(X\), \(\alpha\) a \(k\)-cycle on \(X'\), then
+            \[f_*(c_1(f^*L) \cap   \alpha ) = c_1(L) \cap  f_*( \alpha )\]
+            in \(A_{k-1}X\).
+        </li>
+        <li>
+<em>(Flat pull-back).</em> If \(f:X' \to  X\) is flat of relative dimension \(n\), \(L\) a line bundle on \(X\), \(\alpha\) a \(k\)-cycle on \(X\), then
+            \[c_1(f^*L) \cap  f^*( \alpha )= f^*(c_1(L) \cap   \alpha )\]
+            in \(A_{k-1}X\).
+        </li>
+        <li>
+<em>(Additivity).</em> If \(L, L'\) are line bundles on \(X\), \(\alpha\) a \(k\)-cycle on \(X\), then
+            \[c_1(L \otimes  L')  \cap   \alpha  = c_1(L) \cap   \alpha  + c_1(L')  \cap   \alpha\]
+            and
+            \[c_1(L^ \vee ) \cap   \alpha  = -c_1(L) \cap   \alpha\]
+            in \(A_{k-1}X\).
+        </li>
+</ol></p></div></details></section></section></footer></article></div>
+</body>
+</html>

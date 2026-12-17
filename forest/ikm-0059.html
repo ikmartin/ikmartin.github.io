@@ -1,0 +1,101 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Initial ideal</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1658" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Initial ideal <a class="slug" href="ikm-0059.html">[ikm-0059]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be as in <a class="link local" href="ikm-0058.html">Convention [ikm-0058]</a> and fix a polynomial \(f \in  K[x_0,...,x_n]\). The tropicalization of \(f\) is the piecewise linear function \(\operatorname {trop} (f): \mathbb  R^{n+1} \to   \mathbb  R\) given by
+    \[\operatorname {trop} (f)(w) =  \min \{ \operatorname {val} (c_u) +  \mathbf  w \cdot   \mathbf  u ~ \mid ~  \mathbf  u  \in   \mathbb  N^{n+1} \} .\]
+    Now fix a weight vector \(\mathbf  w \in   \mathbb  R^{n+1}\) and let 
+    \[W =  \operatorname {trop} (f)( \mathbf  w) =  \min \{ \operatorname {val} (c_{ \mathbf  u}) +  \mathbf  w \cdot   \mathbf  u ~ \mid ~ c_{ \mathbf  u}  \neq  0 \} .\]
+    The <em>initial form</em> with respect to \(w\) is
+    \[\operatorname {in} _{ \mathbf  w} (f) =  \sum _{ \substack { \mathbf  u \in   \mathbb  N^{n+1}  \\   \operatorname {val} (c_{ \mathbf  u}) +  \mathbf  w \cdot   \mathbf  u = W}}\]</p></div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Note"><details><summary><header><h1>
+<span class="taxon">Note. </span>Gröbner bases for fields with split valuations <a class="slug" href="ikm-0057.html">[ikm-0057]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1404" open="open"><summary><header><h1>
+<span class="taxon">Convention. </span>Gröbner basis conventions <a class="slug" href="ikm-0058.html">[ikm-0058]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We assume \(K\) to be a valued field whose valuation has a splitting \(\phi : \Gamma _{ \operatorname {val} } \to  K^ \times\), \(w \mapsto  t^w\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    When \(a \in  K^ \times\) and \(\operatorname {val} (a)  \geq  0\), \(a \in  R\) and hence \(\overline  a  \in   \mathbb  k\), the residue field of \(K\). Splitting ensures that for each \(a \in  K^ \times\) we get a unique element \(\overline {t^{- \operatorname {val} (a)}a}  \in   \mathbb  k\), giving us a group homomorphism \(K^ \times   \to   \mathbb  k^*\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1406" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Initial ideal <a class="slug" href="ikm-0059.html">[ikm-0059]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(K\) be as in <a class="link local" href="ikm-0058.html">Convention [ikm-0058]</a> and fix a polynomial \(f \in  K[x_0,...,x_n]\). The tropicalization of \(f\) is the piecewise linear function \(\operatorname {trop} (f): \mathbb  R^{n+1} \to   \mathbb  R\) given by
+    \[\operatorname {trop} (f)(w) =  \min \{ \operatorname {val} (c_u) +  \mathbf  w \cdot   \mathbf  u ~ \mid ~  \mathbf  u  \in   \mathbb  N^{n+1} \} .\]
+    Now fix a weight vector \(\mathbf  w \in   \mathbb  R^{n+1}\) and let 
+    \[W =  \operatorname {trop} (f)( \mathbf  w) =  \min \{ \operatorname {val} (c_{ \mathbf  u}) +  \mathbf  w \cdot   \mathbf  u ~ \mid ~ c_{ \mathbf  u}  \neq  0 \} .\]
+    The <em>initial form</em> with respect to \(w\) is
+    \[\operatorname {in} _{ \mathbf  w} (f) =  \sum _{ \substack { \mathbf  u \in   \mathbb  N^{n+1}  \\   \operatorname {val} (c_{ \mathbf  u}) +  \mathbf  w \cdot   \mathbf  u = W}}\]</p></div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Equivalent defintions of tangent cone in affine space <a class="slug" href="ikm-006U.html">[ikm-006U]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k =  \overline  k\), \(X \subset   \mathbb  A^n_k\) be an affine variety and let \(p \in  X\) be a closed point. In <span class="link local"><a href="ref-0009.html" title=" [ref-0009]">Harris chapter 20</a></span> there are two definitions given for the tangent cone at \(p\):
+    <ul>
+<li>\(C_pX\) is the subvariety of \(\mathbb  A^n_k\) generated by the <span class="link local"><a href="ikm-0059.html" title=" [ikm-0059]">initial ideal</a></span> \(\operatorname {in} I(X)\).</li>
+      <li>Let \(\mathfrak  m_p\) be the maximal ideal corresponding to the point \(p\), and define \[A =  \bigoplus _{d=0}^ \infty   \operatorname {Sym} ^d( \mathfrak  m_p/ \mathfrak  m_p^2)\] and \[B =  \bigoplus _{d=0}^ \infty   \mathfrak  m_p^{d}/ \mathfrak  m_p^{d+1}\]. Then \(B\) is generated in degree 1 by definition and hence there is a surjective ring homomorphism \(\varphi :A \to  B\) given by extending the identity map in degree 1. Equivalently, \(\varphi\) can be viewed as the morphism given by the universal property of \(\operatorname {Sym}\) applied to the linear isomorphism of \(k\)-vector spaces \(\mathfrak  m_p / \mathfrak  m_p^2  \to   \mathfrak  m_p / \mathfrak  m_p^2\). Then \(C_pX\) is the subvariety of \(\mathbf {Spec}  A\) associated to \(I =  \operatorname {ker}   \varphi\)</li>
+</ul>
+    Exercise 20.1 in <span class="link local"><a href="ref-0009.html" title=" [ref-0009]">Harris</a></span> says that these two definitions agree.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-601" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-248.html">[#248]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+  <li xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><span class="link local"><a href="justification.html" title=" [justification]">fill in this proof</a></span></li>
+</div></details></section>
+ 
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Convention"><details><summary><header><h1>
+<span class="taxon">Convention. </span>Gröbner basis conventions <a class="slug" href="ikm-0058.html">[ikm-0058]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">June 18, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We assume \(K\) to be a valued field whose valuation has a splitting \(\phi : \Gamma _{ \operatorname {val} } \to  K^ \times\), \(w \mapsto  t^w\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    When \(a \in  K^ \times\) and \(\operatorname {val} (a)  \geq  0\), \(a \in  R\) and hence \(\overline  a  \in   \mathbb  k\), the residue field of \(K\). Splitting ensures that for each \(a \in  K^ \times\) we get a unique element \(\overline {t^{- \operatorname {val} (a)}a}  \in   \mathbb  k\), giving us a group homomorphism \(K^ \times   \to   \mathbb  k^*\).
+</p>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

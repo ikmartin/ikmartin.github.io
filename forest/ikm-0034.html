@@ -1,0 +1,94 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Noetherian topological spaces have finitely many irreducible components</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3073" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Noetherian topological spaces have finitely many irreducible components <a class="slug" href="ikm-0034.html">[ikm-0034]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a Noetherian topological space, that is, suppose that every descending chain \(Z_0 \supset  Z_1  \supset  Z_2  \supset ...\) of closed subsets in \(X\) eventually stabilizes. Then \(X\) has finitely many irreducible components.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2322" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-332.html">[#332]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    See <a class="link local" href="ikm-0033.html">Lemma [ikm-0033]</a>.
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Order of a rational function vanishes at all but finitely many subvarieties <a class="slug" href="ikm-003Z.html">[ikm-003Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a variety in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">intersection theory</a></span> and \(r \in  K(X)^*\) a rational function. Then the <span class="link local"><a href="ikm-003W.html" title=" [ikm-003W]">order of </a>\(r\)<a href="ikm-003W.html" title=" [ikm-003W]"> on </a>\(V\)</span> a closed codimension 1 subvariety of \(X\) is \(0\) for all but finitely many choices of \(V\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2326" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-292.html">[#292]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        First note that varieties are assumed irreducible, and hence the sheaf of total quotient rings of \(X\) is the constant sheaf \(K^* =  \mathcal  O_{ \eta , X}\) where \(\eta\) is the generic point of \(X\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Choose a rational function \(r \in  K^*\) and let \(U =  \operatorname {Spec}  (A)\) be an open affine of \(X\) on which \(r\) is regular. Indeed, such a \(U\) must exist: \(r\) is represented by some pair \((U,f)\) where \(f \in   \mathcal  O_X(U)\), \(\eta \in  U\) and \(f_ \eta  = r\). We can then find an affine open \(V\) with a distinguished open in the intersection \(V \cap  U\). 
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Since \(U\) is nonempty, \(Z = X  \setminus  U\) is a proper closed subset of \(X\). If it is codimension \(2\) then \(f\) it contains no codimension 1 subvarieties of \(X\). If it is codimension \(1\), then any codimension \(1\) subvariety of \(X\) contained in \(Z\) is an irreducible component of \(Z\). Varieties are noetherian <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">according to our conventions</a></span>, hence \(Z\) is noetherian and hence <span class="link local"><a href="ikm-0034.html" title=" [ikm-0034]">has finitely many irreducible components</a></span>. All codimension 1 subvarieties of \(X\) upon which \(r\) has a negative order of vanishing are contained in \(Z\), hence \(\operatorname {ord} _W(r) &lt; 0\) for only finitely many codimension 1 subvarieties \(W\). Running this same argument for \(r^{-1}\) shows that \(\operatorname {ord} _W(r) &gt; 0\) for only finitely many \(W\) as well.
+    </p>
+</div></details></section>
+ 
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>There are finitely many minimal primes in a Noetherian ring <a class="slug" href="ikm-0033.html">[ikm-0033]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(I \subset  R\) be an ideal in a ring \(R\), a Noetherian ring. Then there are finitely many primes \(\mathfrak  p\) containing \(I\) which are minimal with respect to inclusion.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3019" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-333.html">[#333]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose, for the sake of contradiction, that the claim is false. Let \(\mathcal  S\) denote the collection of ideals in \(R\) which have infinitely many minimal primes over them. All chains in \(\mathcal  S\) must terminate by the Noetherian hypothesis, hence \(\mathcal  S\) contains maximal elements (note we don't need Zorn here due to the finiteness of the chains!).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(I\) be a maximal element in \(\mathcal  S\) and let \(\{ \mathfrak  p_i \}\) denote the infinite collection of minimal primes over \(I\). Since \(I\) is not prime – if it were it would be minimal over itself and hence not in \(S\) – there must exist \(f,g \in  R\) such that \(fg \in  I\) but \(f,g \not \in  I\). However \(fg \in  I \subset   \mathfrak  p_i\) for each \(i\), hence either \(f \in   \mathfrak  p_i\) or \(g \in   \mathfrak  p_i\) for each \(i\). Without loss of generality, \(g  \in   \mathfrak  p_i\) for infinitely many \(i\) by the pigeonhole principal. These primes are minimal over \((I,g)\), and hence \((I,g)  \in   \mathcal  S\). However, this contradicts the maximality of \(I\). Thus \(\mathcal  S\) must be empty.
+    </p>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

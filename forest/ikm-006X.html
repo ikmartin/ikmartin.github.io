@@ -1,0 +1,168 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Moduli functor of schemes over an algebraically closed field</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-581" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Moduli functor of schemes over an algebraically closed field <a class="slug" href="ikm-006X.html">[ikm-006X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be an algbraically closed field and let \(F: \mathsf {Sch}_k^{op}  \to   \mathsf {Set}\) be the <span class="link local"><a href="ikm-006W.html" title=" [ikm-006W]">moduli functor</a></span> of schemes over \(k\) (maybe schemes locally finite over \(k\)?) which sends a scheme \(S/k\) to equivalence classes of flat families \(X/S\) over \(S\). Here we illustrate how to recover a geometric object from \(F\), namely, a set \(M\) with a topology and a sheaf of functions \(\mathcal  O_M\).
+</p>
+<ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<strong>Set</strong>: Define \(M = F( \operatorname {Spec}  k)\) to be the <em>set of families over \(\operatorname {Spec}  k\).</em> Note that since every scheme over \(k\) is flat over \(k\), every object \(X \in   \mathsf {Sch}_k\) represents a unique point in \(F( \operatorname {Spec}  k).\)</li>
+  <li>
+<p><strong>Topology:</strong> We'll first define what it means to be open in \(M\) and then we will explain. Fix a base \(S \in  M\) for a moment. Let \(s \in  S\) be a closed point and \(X/S\) a flat family over \(S\). Then the scheme theoretic fiber \(X_s = X \times _S \{ s \}\) is a family over \(k\), since \(\{ s \}\) is isomorphic to \(\operatorname {Spec}  k\) as a scheme, and thus \(X_s \in  M\). With this in mind, we say that \(U \subset  M\) is <em>open</em> if for all bases \(S \in  U\) and all families \(X/S \in  F(S)\) the set
+      \[s  \in  |S| ~ \mid ~ s \text { is a closed point such that the fiber } X_{s}  \in  U\]
+      is open in \(S\).
+    </p>
+    <p><span class="link local"><a href="justification.html" title=" [justification]">Explain this definition</a></span>. For each closed point \(s \in  S\) we get a map \(\varphi :F(S)  \to  M\) defined
+      \[\varphi (X/S) = X_s /  \operatorname {Spec}  k.\]
+      Perhaps this ensures all these maps are continuous in some sense?
+    </p>
+</li>
+  <li><p><strong>Sheaf of functions:</strong> The sheaf of functions is the most difficult to see, as it requires the <span class="link local"><a href="ikm-006Z.html" title=" [ikm-006Z]">Yoneda lemma</a></span>. First, for any open subset \(U \subset  M\) we define the <em>restricted functor</em> \(F_U\) by
+        \[S \mapsto   \{ X/S  \in  F(S)~  \mid  ~ X_s  \in  U  \text { for all closed points } s  \in  S \} .\]
+        Then, we define
+        \[\mathcal  O_{M}(U) :=  \operatorname {Nat}  (F_U, h_{ \mathbb  A^1_k}).\]
+        where for any \(h_{ \mathbb  A^1_k}: \mathsf {Sch}_k^{ \text {op}} \to   \mathsf {Set}\) is the functor
+        \[X \mapsto   \operatorname {Hom} (X, \mathbb  A^1_k)\]</p></li>
+</ol>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Note"><details><summary><header><h1>
+<span class="taxon">Note. </span>The moduli functor <a class="slug" href="ikm-006V.html">[ikm-006V]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-496" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The moduli functor <a class="slug" href="ikm-006W.html">[ikm-006W]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  Let \(\mathsf {B}\) be a category (of schemes, complex manifolds, etc.) thought of as the "category of bases". A <em>moduli functor</em> is a contravariant functor
+  \[     F: \mathsf  B^{ \text {op}}~ \to ~  \mathsf {Set}   \]
+  which sends an object \(B\) to the set of families over \(B\),
+  \[     B~ \mapsto  ~  \left \{ \text {equivalence classes of families }  \begin {matrix}X  \\   \downarrow   \\  B \end {matrix} \right \} ,   \]
+  and morphisms \(\varphi :B' \to  B\) to the pullback map \(\varphi ^*:F(B) \to  F(B')\) on families,
+  \[     ( \varphi :B' \to  B) ~ \mapsto  ~ \left ( \varphi ^*:~ \begin {matrix}X \\   \downarrow \\ B \end {matrix}~  \mapsto  ~ \begin {matrix} \varphi ^* X \\   \downarrow \\ B' \end {matrix}~ \right ).     \]</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  At first, it's not obvious at all how this recovers anything resembling the naïve idea of a moduli space. Ideally, we should still be able to point to ageometric object; that is, a set with a topology and a sheaf of functions.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Question:</strong> How can we produce a topology and a sheaf of functions from the moduli functor?
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-498" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Moduli functor of schemes over an algebraically closed field <a class="slug" href="ikm-006X.html">[ikm-006X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be an algbraically closed field and let \(F: \mathsf {Sch}_k^{op}  \to   \mathsf {Set}\) be the <span class="link local"><a href="ikm-006W.html" title=" [ikm-006W]">moduli functor</a></span> of schemes over \(k\) (maybe schemes locally finite over \(k\)?) which sends a scheme \(S/k\) to equivalence classes of flat families \(X/S\) over \(S\). Here we illustrate how to recover a geometric object from \(F\), namely, a set \(M\) with a topology and a sheaf of functions \(\mathcal  O_M\).
+</p>
+<ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<strong>Set</strong>: Define \(M = F( \operatorname {Spec}  k)\) to be the <em>set of families over \(\operatorname {Spec}  k\).</em> Note that since every scheme over \(k\) is flat over \(k\), every object \(X \in   \mathsf {Sch}_k\) represents a unique point in \(F( \operatorname {Spec}  k).\)</li>
+  <li>
+<p><strong>Topology:</strong> We'll first define what it means to be open in \(M\) and then we will explain. Fix a base \(S \in  M\) for a moment. Let \(s \in  S\) be a closed point and \(X/S\) a flat family over \(S\). Then the scheme theoretic fiber \(X_s = X \times _S \{ s \}\) is a family over \(k\), since \(\{ s \}\) is isomorphic to \(\operatorname {Spec}  k\) as a scheme, and thus \(X_s \in  M\). With this in mind, we say that \(U \subset  M\) is <em>open</em> if for all bases \(S \in  U\) and all families \(X/S \in  F(S)\) the set
+      \[s  \in  |S| ~ \mid ~ s \text { is a closed point such that the fiber } X_{s}  \in  U\]
+      is open in \(S\).
+    </p>
+    <p><span class="link local"><a href="justification.html" title=" [justification]">Explain this definition</a></span>. For each closed point \(s \in  S\) we get a map \(\varphi :F(S)  \to  M\) defined
+      \[\varphi (X/S) = X_s /  \operatorname {Spec}  k.\]
+      Perhaps this ensures all these maps are continuous in some sense?
+    </p>
+</li>
+  <li><p><strong>Sheaf of functions:</strong> The sheaf of functions is the most difficult to see, as it requires the <span class="link local"><a href="ikm-006Z.html" title=" [ikm-006Z]">Yoneda lemma</a></span>. First, for any open subset \(U \subset  M\) we define the <em>restricted functor</em> \(F_U\) by
+        \[S \mapsto   \{ X/S  \in  F(S)~  \mid  ~ X_s  \in  U  \text { for all closed points } s  \in  S \} .\]
+        Then, we define
+        \[\mathcal  O_{M}(U) :=  \operatorname {Nat}  (F_U, h_{ \mathbb  A^1_k}).\]
+        where for any \(h_{ \mathbb  A^1_k}: \mathsf {Sch}_k^{ \text {op}} \to   \mathsf {Set}\) is the functor
+        \[X \mapsto   \operatorname {Hom} (X, \mathbb  A^1_k)\]</p></li>
+</ol>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-500" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Fine moduli space <a class="slug" href="ikm-0070.html">[ikm-0070]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">September 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  A <em>universal family</em> for a moduli problem is a family \(U/M\) with the property that for any family \(\mathfrak  X/B\) there exists a unique morphism \(\kappa :B \to  M\) such that \(\kappa ^* U\) is equivalent to \(\mathfrak  X\) as families over \(B\). The base of a universal family is called a <strong>fine moduli space</strong>.
+</p></div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Theorem"><details><summary><header><h1>
+<span class="taxon">Theorem. </span>Yoneda lemma <a class="slug" href="ikm-006Z.html">[ikm-006Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(Y\) be an object in an arbitrary category \(\mathsf  S\) and let \(h_y:S^{ \text {op}} \to   \mathsf {Set}\) be any functor. Recall that a natural transformation \(\mathsf  u:h_Y \to  F\) consists of a map of sets \[\mathsf  u_X:h_Y(X) =  \operatorname {Hom} (X,Y)  \to  F(X)\] for each object \(X\), compatible with morphisms in the sense that for every morphism \(\varphi :X' \to  X\) this diagram commutes:
+    <center><img src="resources/bca618dbba70ac3b429e81c84753ef04.svg"></center>
+    We write \(\operatorname {Nat} (h_Y,F)\) for the set of natural transformations from \(h_Y\) to \(F\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><em>Yoneda Lemma:</em> There is a natural bijection \[\operatorname {Nat} (h_Y,F) \leftrightarrow  F(Y).\] (This is the contravariant version.)
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-460" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-247.html">[#247]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+  <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We first construct a map \(\operatorname {Nat} (h_Y, F) \to  F(Y)\). Given a natural transformation \(\mathsf  u:h_Y \implies  F\), at \(Y\) we get a map \(\mathsf  u_Y:h_Y(Y) =  \operatorname {Hom} (Y,Y) \to  F(Y)\). Send \(\mathsf  u\) to \(\mathsf  u_Y( \operatorname {id} _Y)\).
+  </p>
+  <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The element \(\mathsf  u_Y( \operatorname {id} _Y)\) uniquely determines \(\mathsf  u\). Indeed, the natural transformation \(\mathsf  u\) is entirely determined by the maps \(\mathsf  u_X\) parameterized by objects \(X \in   \mathsf  S\). If \(X\) is such an object, then to describe \(\mathsf  u_X\) we must say what it does to an arbitrary element \((f:X \to  Y) \in  h_Y(X) =  \operatorname {Hom} (X,Y)\). The commutativity of the naturality square
+    <center><img src="resources/38d71eb6246769ec2b1b630d53f75493.svg"></center>
+    means that 
+    \[\mathsf  u_X(f) =  \mathsf  u_X( \operatorname {id} _Y \circ  f) = F(f)( \mathsf  u_Y( \operatorname {id} _Y)),\]
+    thus \(u_X\) is entirely determined by the data \(u_Y( \operatorname {id} _Y)\). In particular, the map \(\mathsf  u  \mapsto   \mathsf  u_Y( \operatorname {id} _Y)\) is "injective".
+  </p>
+  <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    To show bijectivity, we construct an inverse. Given the data of \(\alpha \in  F(Y)\), we must construct a natural transformation \(\mathsf  u:h_Y \implies  F\). In particular, we need to define a collection of arrows \(\mathsf  u_X: \operatorname {Hom} (X,Y) \to  F(X)\) so that the necessary naturality squares commute. A morphism \(f:X \to  Y\) is both an element of \(h_Y(X) =  \operatorname {Hom} (X,Y)\) and an arrow to which we can apply \(h_Y\), that is, it gives us a map \(\operatorname {Hom} (Y,Y)  \xrightarrow {h_Y(f)}  \operatorname {Hom} (X,Y)\). This means that if we simply define \(\mathsf  u_Y( \operatorname {id} _Y) =  \alpha\), then for any other morphism \(f:X \to  Y\) we get \(\mathsf  u_X(f) = F(f)( \alpha )\) simply by insisting on naturality. This is clearer in the below diagram:
+    <center><img src="resources/825734269b3f721666643f85cb0817f6.svg"></center>
+    Thus, by defining \(\mathsf  u\) via \(\mathsf  u_X(f) = F(f)( \alpha )\), we get a map \(F(Y) \to   \operatorname {Nat} (h_Y,F)\) which is clearly the inverse of the map we defined above. This proves the bijection.
+  </p>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>The moduli functor <a class="slug" href="ikm-006W.html">[ikm-006W]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  Let \(\mathsf {B}\) be a category (of schemes, complex manifolds, etc.) thought of as the "category of bases". A <em>moduli functor</em> is a contravariant functor
+  \[     F: \mathsf  B^{ \text {op}}~ \to ~  \mathsf {Set}   \]
+  which sends an object \(B\) to the set of families over \(B\),
+  \[     B~ \mapsto  ~  \left \{ \text {equivalence classes of families }  \begin {matrix}X  \\   \downarrow   \\  B \end {matrix} \right \} ,   \]
+  and morphisms \(\varphi :B' \to  B\) to the pullback map \(\varphi ^*:F(B) \to  F(B')\) on families,
+  \[     ( \varphi :B' \to  B) ~ \mapsto  ~ \left ( \varphi ^*:~ \begin {matrix}X \\   \downarrow \\ B \end {matrix}~  \mapsto  ~ \begin {matrix} \varphi ^* X \\   \downarrow \\ B' \end {matrix}~ \right ).     \]</p></div></details></section><section class="block"><details><summary><header><h1>
+<span class="taxon"></span>More justification required <a class="slug" href="justification.html">[justification]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See backlinks for list of trees requiring more justification.
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

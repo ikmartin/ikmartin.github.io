@@ -1,0 +1,204 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Quick note on tangent space of a distinguished fixed point</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1069" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Quick note on tangent space of a distinguished fixed point <a class="slug" href="ikm-0062.html">[ikm-0062]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\sigma \subset  N_{ \mathbb  R}\) be a strongly convex rational polyhedral cone with associated affine toric variety \(U_ \sigma\). Let \(\gamma _ \sigma\) be the <span class="link local"><a href="ikm-005Z.html" title=" [ikm-005Z]">distinguished point</a></span> of \(U_ \sigma\), the unique fixed point of the toric action on \(U_ \sigma\). Then it corresponds to the maximal ideal
+    \[\left \langle \chi ^m ~ \mid ~m \in  S_ \sigma   \setminus   \{ 0 \} \right \rangle \subseteq   \mathbb  C[S_ \sigma ].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The Zariski tangent space of any point \(p\) in a scheme \(X\) is defined 
+    \[T_pX =  \operatorname {Hom} _{k_p}( \mathfrak  m_p/ \mathfrak  m_p^2, k_p)\]
+    where \(k_p =  \mathcal  O_{X, x}/ \mathfrak  m_p\) is the residue field at \(p\). In the case of the unique fixed point \(x_ \sigma   \in  U_ \sigma\), we therefore get that
+    \[\operatorname {dim}  T_{x_ \sigma } = | \mathcal  H|\]
+    where \(\mathcal  H\) is the Hilbert basis of \(S_ \sigma\).
+</p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Entry"><details><summary><header><h1>
+<span class="taxon">Entry. </span>2024-07-15 <a class="slug" href="entry-000A.html">[entry-000A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This is a continuation of <span class="link local"><a href="entry-0009.html" title=" [entry-0009]">the previous entry</a></span>. I'm trying to understand the normal/tangent cone of a fixed point of a toric variety, in particular I'd like to find it's cone representation and explicit equations. Since the normal cone of a point is local, it suffices to understand the case of affine toric varieties.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Main two questions:</strong>
+    <ol>
+<li>What, torically, is the tangent cone \(C_pX\) of an affine toric variety with fixed point \(p\)?</li>
+        <li>What is the class \([C_pX]  \subset  A_{ \operatorname {dim}  X}^T(T_pX) = A_{ \operatorname {dim}  X}^T( \mathsf {pt} )?\)</li>
+</ol></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A good resource to reading about tangent cones is <span class="link local"><a href="eisenbud-0001.html" title=" [eisenbud-0001]">Eisenbud's </a><em><a href="eisenbud-0001.html" title=" [eisenbud-0001]">Commutative Algebra with a View Toward Algebraic Geometry</a></em></span>. The main chapter of interest is Chapter 5, and in section 5.4 it is proven that for
+    \(R = k[x_1,...,x_r]/J, ~ I = (x_1,...,x_r)\)
+    the tangent cone at the origin is \(\operatorname {in}_{I}(J)\). Using this let's now make some observations about the tangent cone of a distinguished point in a toric variety.
+</p>
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-647"><summary><header><h1>
+<span class="taxon">Remark. </span>Quick note on tangent space of a distinguished fixed point <a class="slug" href="ikm-0062.html">[ikm-0062]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\sigma \subset  N_{ \mathbb  R}\) be a strongly convex rational polyhedral cone with associated affine toric variety \(U_ \sigma\). Let \(\gamma _ \sigma\) be the <span class="link local"><a href="ikm-005Z.html" title=" [ikm-005Z]">distinguished point</a></span> of \(U_ \sigma\), the unique fixed point of the toric action on \(U_ \sigma\). Then it corresponds to the maximal ideal
+    \[\left \langle \chi ^m ~ \mid ~m \in  S_ \sigma   \setminus   \{ 0 \} \right \rangle \subseteq   \mathbb  C[S_ \sigma ].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The Zariski tangent space of any point \(p\) in a scheme \(X\) is defined 
+    \[T_pX =  \operatorname {Hom} _{k_p}( \mathfrak  m_p/ \mathfrak  m_p^2, k_p)\]
+    where \(k_p =  \mathcal  O_{X, x}/ \mathfrak  m_p\) is the residue field at \(p\). In the case of the unique fixed point \(x_ \sigma   \in  U_ \sigma\), we therefore get that
+    \[\operatorname {dim}  T_{x_ \sigma } = | \mathcal  H|\]
+    where \(\mathcal  H\) is the Hilbert basis of \(S_ \sigma\).
+</p>
+</div></details></section>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Use the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard toric setup</a></span>. Let \(X\) be an affine toric variety associated to the cone \(\sigma \subset  N\), and assume \(\sigma\) is full dimensional. Then there is a <span class="link local"><a href="ikm-005Z.html" title=" [ikm-005Z]">unique toric fixed point</a></span> which we will call \(p \in  X\). Let \(\mathfrak  p\) denote the maximal ideal corresponding to \(p\) and note that it is equal to \(\langle   \chi ^m ~ \mid ~  \chi   \in  S_ \sigma   \setminus   \{ 0 \} \rangle\).
+    <ul>
+<li>
+            The Zariski tangent space \(T_pX\) at \(p\) is \(\operatorname {Hom} _{ \mathbb  C}( \mathfrak  m/ \mathfrak  m^2,  \mathbb  C)\). As a scheme it is \(\mathbf {Spec}   \operatorname {Sym}   \mathfrak  m/ \mathfrak  m^2  \cong   \mathbb  A^s\) where \(s = | \mathcal  H|\) and \(\mathcal  H\) is the Hilbert basis of \(\sigma\). 
+        </li>
+        <li>
+            The <span class="link local"><em><a href="ikm-0051.html" title=" [ikm-0051]">tangent cone</a></em></span> of \(p\) is \[C_xX =  \mathbf {Spec} ( \operatorname {gr} _{ \mathfrak  m} \mathbb  C[S_ \sigma ]),\]
+            using the notation of Eisenbud. More usefully, if \(X =  \operatorname {Spec}   \mathbb  C[x_1,...,x_s]/J\), then \[C_xX = V( \operatorname {in} _{ \mathfrak  m}(J))  \hookrightarrow   \operatorname {Spec}   \mathbb  C[x_1,...,x_s] = T_xX.\]
+            That is, \(C_xX\) is given by the initial ideal of \(J\) with respect to \(\mathfrak  m\).
+        </li>
+</ul></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Observation: whenever \(X\) is an affine nonsingular toric variety with cone \(\sigma\) and fixed point \(x\), both the tangent space \(T_xX\) and the tangent cone \(C_xX\) are isomorphic to \(\mathbb  A^s\). In more generality, we get an embedding \(C_xX \hookrightarrow  T_xX =  \mathbb  A^s_{ \mathbb  C}\). 
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-649" open="open"><summary><header><h1>
+<span class="taxon">Example. </span> <a class="slug" href="unstable-355.html">[#355]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Consider \(N  \cong   \mathbb  Z^2\) and \(\sigma  = (e_1, e_1 + 2e_2 ).\) Then \(\sigma ^ \vee  =  \operatorname {Cone} (a = e_1^ \vee , b = e_2^ \vee , c = 2e_1^ \vee  - e_2^ \vee )\) with relation \(2a = b + c\), so \(X =  \mathbb  C[x,y,z]/(z^2 - xy)\). Then the tangent cone at the unique toric fixed point \(p\) is \(\operatorname {in} (z^2 - xy) = z^2 - xy\), so \(C_pX\) is exactly the toric variety \(X\) embedded in \(\mathbb  A^3\).
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Now suppose \(N  \cong   \mathbb  Z^2\) and \(\sigma  = (e_1, e_1 + de_2 )\) for \(d \geq  3\). Then \(\sigma ^ \vee  =  \operatorname {Cone} (a = e_1^ \vee , b = e_2^ \vee , c = de_1^ \vee  - e_2^ \vee )\) with relation \(da = b + c\), so \(X =  \mathbb  C[x,y,z]/(z^d - xy)\). Then the tangent cone at the unique toric fixed point \(p\) is \(\operatorname {in} (z^d - xy) = xy\), so \(C_pX\) is the toric variety \(xy = 0\) in \(\mathbb  A^3\).
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        How does this relate to the fan picture? In the first case the generators of \(S_ \sigma\) are all colinear, but they aren't for any other value of \(d\). It seems then that the tangent cone at \(p\) is somehow related to the monoid \(P\) generated by everything except the "outer edge" of the convex hull \(\operatorname {conv}( \mathcal  H)\).
+    </p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-655" open="open"><summary><header><h1>
+<span class="taxon"></span>Main point <a class="slug" href="unstable-356.html">[#356]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-651" open="open"><summary><header><h1>
+<span class="taxon"></span>Affine cone degree \(d\) <a class="slug" href="unstable-357.html">[#357]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Let's turn our attention now to localization. If \(X\) is an affine toric variety of dimension \(n\) with a single fixed point \(p\) whose tangent space is dimension \(m\), then part 5 from <span class="link local"><a href="ikm-004X.html" title=" [ikm-004X]">Proposition 17.4.4</a></span> in <span class="link local"><a href="andersonfulton-0001.html" title=" [andersonfulton-0001]">Anderson and Fulton</a></span> tells us
+            \[[X]^T =  \varepsilon ^T_p(X) \frown  [p]^T  \in  A^T_*(X).\]
+            The complexity is all hidden in the local class 
+            \[\varepsilon ^T_P(X) =  \frac { \eta _p^T(X)}{c_m^T(T_pX)} =  \frac {[C_pX]^T}{c_m^T(T_pX)} \in  A_*^T( \mathsf {pt} ) =  \Lambda .\]
+            How on earth do we compute \([C_pX]^T\)?
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            The class associated to the tangent cone is a class in \(A^T_n(T_pX)  \cong  A^{m - n}_T(T_pX)  \cong  A^{m - n}_T( \mathsf {pt} )\). The first isomorphism is Poincaré duality and the second follows from the fact that toric fixed points are isolated and hence degenerate. Let's look at an example.
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Take \(X\) to be the <span class="link local"><a href="ikm-0038.html" title=" [ikm-0038]">affine degree </a>\(d\)<a href="ikm-0038.html" title=" [ikm-0038]"> cone</a></span> associated to \(\sigma  =  \operatorname {Cone} (e_1, e_1 + de_2)\), i.e. the situation of the above example. We previously computed that
+            \[[X]^T =  \frac {d}{ \hbar _2(d \hbar _1 -  \hbar _2)} \iota _*[p]^T\]
+            where \(\hbar _i\) are the generators of \(\Lambda\) and \(\iota :X^T =  \{ p \}   \to  X\) is the inclusion. Pattern matching, \(\frac {d}{ \hbar _2(d \hbar _1 -  \hbar _2)}\) should be the local class \(\varepsilon _p^T(X)\), but the degree of the numerator and denominator are off: the denominator should be degree \(m = 3\) and the numerator degree \(m - n = 3 - 2 = 1\). Perhaps we can use Brion's relations to compute \([T_pX]\) and \([C_pX]\) as varieties inside \(T_pX\).
+        </p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-653" open="open"><summary><header><h1>
+<span class="taxon"></span>Attempting a calculation of \([C_pT]\) <a class="slug" href="unstable-358.html">[#358]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            To be super explicit, \(N =  \mathbb  Z^2\), \(\sigma  =  \operatorname {Cone} (e_1,e_1 + de_2)\), \(\sigma ^ \vee  =  \{ a=de_1^* - e_2^*, b=e_2^*, c=e_1^* \}\), \(x =  \chi ^a,\) \(y =  \chi ^b\), \(z =  \chi ^c\) and \(X =  \operatorname {Spec}   \mathbb  C[x,y,z]/(z^d - xy)\). Then \(p = (0,0,0)  \in  X\) is the unique toric fixed point, \(T_pX =  \operatorname {Spec}   \mathbb  C[x,y,z]\) and \(C_pX =  \operatorname {Spec}   \mathbb  C[x,y,z]/(xy)\). Below is the sketch of \(\sigma\) for \(d = 2\), but we will explicitly assume that \(d &gt; 2\) -- otherwise \(C_pX  \neq  V(xy)\), as noted in the above example.
+            
+ 
+  
+  <center><img src="resources/21c66bd5d9d42aeb307bae3683051517.svg"></center>
+ 
+
+            The torus \(T = ( \mathbb  C^*)^2\) acts on \(T_pX\) via the characters \(\chi ^a, \chi ^b, \chi ^c\). We can think of this action as factoring through the inclusion \(T  \to  ( \mathbb  C^*)^3\) defined \((u,v) \mapsto  (u^dv^{-1}, v, u)\), so that the action of \(T\) on \(T_pX\) in coordinates is
+            \[(u,v) \cdot  (x,y,z) = (u^dv^{-1}x, vy, uz).\]
+            The top Chern class \(c_3(T_pX)\) is the product of the first Chern classes of the line bundles determined by the characters \(\chi ^a,  \chi ^b, \chi ^c\):
+            \[c_3(T_pX) = c_1( \mathbb  C_{ \chi ^a}) \cdot  c_1( \mathbb  C_{ \chi ^b}) \cdot  c_1( \mathbb  C_{ \chi ^c}) = (d \hbar _1 -  \hbar _2) \cdot  ( \hbar _2) \cdot  ( \hbar _1)  \in   \Lambda  =  \mathbb  Z[ \hbar _1, \hbar _2].\]
+            This gives us the denominator of \(\varepsilon _pX\), and it is degree \(3\) as expected.
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            At this point we can guess what \([C_pX] \in  A^T_2(T_pX)\) must be: working backwards, it ought to be
+            \[[C_pX] = d \cdot \hbar _1\]
+            so that
+            \[                  \varepsilon _p^T(X) =  \frac {[C_pX]}{c_3(T_pX)} =  \frac {d \hbar _1}{(d \hbar _1 -  \hbar _2) \hbar _1 \hbar _2} =  \frac {d}{(d \hbar _1 -  \hbar _2) \hbar _2}             \]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Now let's try and compute \([C_pX]\) in \(T_pX\) using <span class="link local"><a href="ikm-0036.html" title=" [ikm-0036]">Brion's generators and relations</a></span>. The invariant irreducible subvarieties of \(C_pX\) are
+            <ol>
+<li>
+                    the coordinate planes \(H_x\) and \(H_y\) given by \(x = 0\) and \(y = 0\) respectively
+                </li>
+                <li>
+                    the coordinate lines \(\ell _{x} = V(y=0,z=0)\), \(\ell _y = V(x=0,z=0)\) and \(\ell _z = H_x  \cap  H_y\)</li>
+                <li>
+                    the origin \(p\).
+                </li>
+</ol>
+            Brion tells us that these generate \(A_*^T(C_pX)\). However, at this point we have a problem – \(C_pX\) has two components, so shouldn't we have that \([C_pX] = [H_x] + [H_y]\) in \(A_*^T(T_pX)\)?
+        </p>
+</div></details></section>
+</div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Distinguished points of affine toric varieties <a class="slug" href="ikm-005Z.html">[ikm-005Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(U_ \sigma\) be the affine toric variety assocaited to scrpc \(\sigma \subset  N_{ \mathbb  R}\). We setup the following definitions/terminology regarding points in \(U_ \sigma\) and semigroup homomorphisms \(S_ \sigma \to   \mathbb  C\).
+</p>
+<ul xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<span class="link local"><a href="ikm-005T.html" title=" [ikm-005T]">There is a bijective correspondence</a></span> between (closed) points of \(U_ \sigma\) and semigroup homormophisms \(\gamma :S_ \sigma \to   \mathbb  C\), viewing \(\mathbb  C\) as a monoid under multiplication. Recall that \(S_ \sigma  =  \sigma ^ \vee   \cap  M\) and \(U_ \sigma  = \operatorname {Spec} \mathbb  C[S_ \sigma ]\).
+    </li>
+    <li>
+        The torus action on a semigroup homomorphism \(\gamma :S_ \sigma   \to   \mathbb  C\) is given
+        \[(t \cdot   \gamma ) (m) =  \chi ^m(t) \cdot   \gamma (m).\]</li>
+    <li>
+        For each cone \(\sigma\) we have a point \(\gamma \in  U_ \sigma\) defined by the semigroup homomorphism
+        \[m \in  S_ \sigma  =  \begin {cases}1 &amp; m \in  S_ \sigma   \cap   \sigma ^ \perp  =  \sigma ^ \perp   \cap  M  \\  0 &amp;  \text {otherwise} \end {cases}.\]
+        See <a class="link local" href="ikm-0060.html">Remark [ikm-0060]</a> for an explicit construction of this point when \(U_ \sigma\) is embedded in \(\mathbb  C^s\).
+    </li>
+    <li>
+        The torus action on \(U_ \sigma\) has a fixed point if and only if \(\operatorname {dim}   \sigma  =  \operatorname {dim}  N_{ \mathbb  R}\), in which case the fixed point is unique, is defined intrinsically by \(\gamma _ \sigma\) and corresponds to the maximal ideal
+        \[\left \langle \chi ^m ~ \mid ~m \in  S_ \sigma   \setminus   \{ 0 \} \right \rangle \subseteq   \mathbb  C[S_ \sigma ].\]
+        <em>Sketch of proof:</em> \(\gamma\) is fixed under the torus action precisely when \(\sigma ^ \perp  =  \{ 0 \}\), which only occurs when \(\sigma\) is full dimensional. See <span class="link local"><a href="cls-0001.html" title=" [cls-0001]">CLS, Corollary 1.3.3</a></span>.
+    </li>
+    <li>
+        If \(\tau \preceq   \sigma\) is a face then \(\gamma _ \tau   \in  U_ \sigma\). This follows since \(\sigma ^ \perp   \subseteq   \tau ^ \perp\).
+    </li>
+</ul>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

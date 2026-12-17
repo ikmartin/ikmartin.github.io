@@ -1,0 +1,96 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Polytope</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-823" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Polytope <a class="slug" href="ikm-006F.html">[ikm-006F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>polytope</em> is the convex hull of finitely many points in \(\mathbb  R^n\). In the context of <span class="link local"><a href="ikm-0031.html" title=" [ikm-0031]">toric geometry</a></span>, we typically mean a polytope to be the convex hull of a finite set of points in either \(N_ \mathbb  R\) or \(M_ \mathbb  R\).
+</p></div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Entry"><details><summary><header><h1>
+<span class="taxon">Entry. </span>2024-07-23: Figuring out polytope constructions <a class="slug" href="entry-000C.html">[entry-000C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-793" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Polyhedron <a class="slug" href="ikm-006H.html">[ikm-006H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>polyhedron</em> \(P \subseteq  M_ \mathbb  R\) is the intersection of finitely many closed half spaces
+    \[P =  \{ m \in  M_ \mathbb  R ~|~  \langle  m, u_i  \rangle   \geq  -a_i, i=1,...,s \} .\]
+    A basic structure theorem says that \(P = Q + C\) where \(Q\) is a polytope (<a class="link local" href="ikm-006F.html">Definition [ikm-006F]</a>) and \(C\) is a cone (<span class="link local"><a href="ref-0001.html" title=" [ref-0001]">Ziegler, Theorem 1.2</a></span>). If \(P\) is presented as above, then the cone part of \(P\) is
+    \[C =  \{ m  \in  M_ \mathbb  R ~|~  \langle  m, u_i  \rangle   \geq  0, i = 1,...,s \} .\]
+    Following <a class="link local" href="ref-0001.html">Reference [ref-0001]</a>, we call \(C\) the <em>recession cone</em> of \(P\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-795" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Polytope <a class="slug" href="ikm-006F.html">[ikm-006F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>polytope</em> is the convex hull of finitely many points in \(\mathbb  R^n\). In the context of <span class="link local"><a href="ikm-0031.html" title=" [ikm-0031]">toric geometry</a></span>, we typically mean a polytope to be the convex hull of a finite set of points in either \(N_ \mathbb  R\) or \(M_ \mathbb  R\).
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Polyhedra have supporting hyperplanes, faces, facets, vertices, edges etc. However, not all polyhedra need have vertices.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-797" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Polyhedra need not have vertices <a class="slug" href="ikm-006G.html">[ikm-006G]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(P \subseteq  M_ \mathbb  R\) be a polyhedron with recession cone \(C\).
+    <ol>
+<li>The set \(V =  \{ v  \in  P ~|~ v  \text { is a vertex} \}\) is finite and is nonempty if and only if \(C\) is strongly convex.</li>
+        <li>If \(C\) is strongly convex, then \(P =  \text {Conv}(V) + C.\)</li>
+</ol></p></div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Polyhedron <a class="slug" href="ikm-006H.html">[ikm-006H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>polyhedron</em> \(P \subseteq  M_ \mathbb  R\) is the intersection of finitely many closed half spaces
+    \[P =  \{ m \in  M_ \mathbb  R ~|~  \langle  m, u_i  \rangle   \geq  -a_i, i=1,...,s \} .\]
+    A basic structure theorem says that \(P = Q + C\) where \(Q\) is a polytope (<a class="link local" href="ikm-006F.html">Definition [ikm-006F]</a>) and \(C\) is a cone (<span class="link local"><a href="ref-0001.html" title=" [ref-0001]">Ziegler, Theorem 1.2</a></span>). If \(P\) is presented as above, then the cone part of \(P\) is
+    \[C =  \{ m  \in  M_ \mathbb  R ~|~  \langle  m, u_i  \rangle   \geq  0, i = 1,...,s \} .\]
+    Following <a class="link local" href="ref-0001.html">Reference [ref-0001]</a>, we call \(C\) the <em>recession cone</em> of \(P\).
+</p></div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Notation"><details><summary><header><h1>
+<span class="taxon">Notation. </span>Toric geometry terms and notation <a class="slug" href="ikm-0031.html">[ikm-0031]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ul>
+<li>\(M\): the character lattice \(\operatorname {Hom} _{ \mathsf {alg-grp} }(T,  \mathbb  C^*)\) of a toric variety \(X\) with torus \(T\).</li>
+        <li>\(M( \sigma )\): for a cone \(\sigma \in   \Sigma\) and a toric variety \(X( \Sigma )\), \(M( \sigma ) =  \sigma ^ \perp   \cap  M\).</li>
+        <li>\(N\): the cocharacter lattice \(\operatorname {Hom} _{ \mathsf {alg-grp} }( \mathbb  C^*, T)\) of a toric variety. <span class="link local"><a href="ikm-005N.html" title=" [ikm-005N]">Naturally dual to </a>\(M\)</span>.</li>
+        <li>\(N_ \sigma\): for a cone \(\sigma \in   \Sigma\) and a toric variety \(X( \Sigma )\), \(N_ \sigma\) is the sublattice of \(N\) generated (as a group) by \(\sigma \cap  N\).</li>
+        <li>\(N( \sigma )\): for a cone \(\sigma \in   \Sigma\) and a toric variety \(X( \Sigma )\), \(N( \sigma )\) is the lattice \(N/N_ \sigma\).</li>
+        <li>\(\sigma ^ \perp\): for a cone \(\sigma \in   \Sigma\) and a toric variety \(X( \Sigma )\), \(\sigma ^ \perp\) is the linear subspace of \(M\) generated by \(m \in  M\) such that \(\langle  m, u \rangle  = 0\) for all \(u  \in   \sigma\).</li>
+        <li>
+<strong>Polytope</strong>: Convex hull of a finite set of points in \(N_{ \mathbb  R}\).</li>
+        <li>
+<strong>Polyhedra</strong>: The intersection of finitely many closed halfspaces in \(M_{ \mathbb  R}\).</li>
+</ul></p></div></details></section></section></footer></article></div>
+</body>
+</html>

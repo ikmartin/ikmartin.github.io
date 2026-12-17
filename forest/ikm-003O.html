@@ -1,0 +1,494 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Hartshorne 4.1.5</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-2831" open="open"><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 4.1.5 <a class="slug" href="ikm-003O.html">[ikm-003O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For an effective divisor \(D\) on a curve \(X\) of genus \(g\), show that \(\operatorname {dim}  |D|  \leq   \operatorname {deg}  D\). Furthermore, equality holds if and only if \(D = 0\) or \(g = 0\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1924" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-311.html">[#311]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\operatorname {dim}  |D| = h^0( \mathcal  O_X(D)) - 1.\) By Riemann-Roch we have that
+        \[h^0( \mathcal  O_X(D)) - h^0( \mathcal  O_X(K_X - D)) =  \operatorname {deg} (D) - g + 1.\]
+        Rearranging gives us
+        \[\operatorname {dim}  |D| -  \operatorname {deg}  (D) = h^0( \mathcal  O_X(K_X - D)) - g,\]
+        hence we need to show \(h^0( \mathcal  O_X(K_X - D)) - g  \leq  0\). Since \(D\) is effective <span class="link local"><a href="ikm-003P.html" title=" [ikm-003P]">there exists an exact sequence</a></span>
+        \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X  \to   \mathcal  O_D  \to  0\]
+        where \(\mathcal  O_D\) is a skyscraper sheaf supported by the points of \(D\). Locally free sheaves are flat, so tensoring by \(K_X\) gives us
+        \[0 \to   \mathcal  O_X(K_X - D)  \to   \mathcal  O_X(K_X)  \to   \mathcal  O_D \to  0,\]
+        noting that \(\mathcal  O_D \otimes _{ \mathcal  O_X}K_X  \cong   \mathcal  O_D\) since we have an isomorphism at stalks (however, I think this isomorphism is not natural as it depends on the choice of local trivialization of \(K_X\)). This gives us an inclusion \(\Gamma (X, \mathcal  O_X(K_X - D))  \subseteq   \Gamma (X, \mathcal  O_X(K_X))\) of global sections implying
+        \[h^0( \mathcal  O_X(K_X - D))  \leq  h^0( \mathcal  O_X(K_X)) = g,\]
+        the last equality following from <a class="link local" href="ikm-003Q.html">Lemma [ikm-003Q]</a>. This proves the first claim.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If \(D = 0\) then \(\operatorname {dim}  |D| = 0 =  \operatorname {deg}  0\). If \(g = 0\) then \(h^0( \mathcal  O_X(K_X - D))= 0\) by what we previously showed, so Riemann Roch gives us
+        \[h^0( \mathcal  O_X(D)) - 1 =  \operatorname {deg} (D),\]
+        as desired.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have equality \(\operatorname {dim}  |D| =  \operatorname {deg}  (D)\). This occurs if and only if \(h^0( \mathcal  O_X(K_X - D)) = h^0( \mathcal  O_X(K_X))\) by our argument above, i.e. if and only if every rational function with zeros and poles on the support of \(K_X\) of the pmultiplicity prescribed by \(K_X\) also has zeros and poles of the same multiplicities prescribed by \(K_X - D\). This is only possible if \(K_X = K_X - D\), i.e. if \(D = 0\).
+    </p>
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span><span class="link local"><a href="ikm-003I.html" title=" [ikm-003I]">Solutions to hartshorne chapter 4</a></span> › Section 1 <a class="slug" href="unstable-323.html">[#323]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1912"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-0039.html">[ikm-0039]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a curve and let \(P \in  X\) be a point. Then there exists a nonconstant rational function \(f \in  K(X)\) which is regular everywhere except at \(P\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1826" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-330.html">[#330]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Choose \(n &gt;  \operatorname {deg} (K) = 2g - 2\), the last equality following from <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Example 4.1.3.3.</a></span>. Then \(\operatorname {deg} ( \mathcal  O_X(nP)) = n\) and \(\operatorname {deg} (K - nP) = 2g -g - n &lt; 0\), hence \(K - nP\) is not effective and thus admits no global sections: \(h^0(X,  \mathcal  O_X(K - nP)) = 0\). By Riemann-Roch we have
+    \[h^0(X,  \mathcal  O_X(nP)) = n - g + 1 &gt; 1.\]
+    This means there is some nonconstant rational function \(f \in   \mathcal  O_X(nP)\), and by definition, this rational function poles only at \(P\). Note that since \(h^0(X, \mathcal  O_X(K - nP))  \geq  0\), we only need \(n &gt; g\).
+
+    Note also that \(f\) necessarily has a pole at \(P\) since otherwise it would be a global regular function on \(X\) and hence constant.
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1916"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003B.html">[ikm-003B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Again let \(X\) be a curve, and let \(P_1,...,P_r \in  X\) be points. Then there is a rational function \(f \in  K(X)\) having poles (of some order) at each of the \(P_i\) and regular elsewhere.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1914" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-329.html">[#329]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    We proceed by induction on \(r\). The base case \(r = 1\) is handled by <span class="link local"><a href="ikm-0039.html" title=" [ikm-0039]">Exercise 4.1.1</a></span>, so suppose then that we have a rational function \(f\) which has poles at \(P_1,...,P_{r-1}\) and is regular everywhere else. Let \(n\) be the order of vanishing of \(f\) at \(P_r\). According to Exercise 4.1.1, we can find a rational function \(g\) which is regular everywhere except at \(P_r\). Then \(f \cdot  g^n\) has poles at \(P_1,...,P_r\) and is regular everywhere else, as desired.
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1920"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003C.html">[ikm-003C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be an integral, separated, regular, one-dimensional scheme of finite type over \(k\), which is <em>not</em> proper over \(k\). Then \(X\) is affine. [Hint: Embed \(X\) in a proper curve \(\overline {X}\) over \(k\), and use <span class="link local"><a href="ikm-003B.html" title=" [ikm-003B]">Exercise 4.1.2</a></span> to construct a morphism \(f: \overline {X}  \to   \mathbb  P^1\) such that \(f^{-1}( \mathbb  A^1) = X\).]
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1918" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-328.html">[#328]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose first that we have the \(\overline  X\) from the hint, so that there is an open immersion \(\iota :X \to   \overline {X}\) mapping \(X\) isomorphically onto an open set \(\overline {X}  \setminus   \{ P_1,...,P_r \}\). According to <span class="link local"><a href="ikm-003B.html" title=" [ikm-003B]">Exercise 4.1.2</a></span>, we can find a rational function \(f \in  K( \overline {X})\) which has poles at \(P_1,...,P_r\) and is regular everywhere else. This rational function \(g(x)/h(x)\) gives us a map \(\varphi : \overline {X}  \to   \mathbb  P^1\) defined \(x \mapsto   \left [1: \frac {g(x)}{h(x)} \right ][h(x):g(x)]\). Since \(g(x)/h(x)\) is regular at precisely \(\iota (X) =  \overline {X}  \setminus   \{ P_1,...,P_r \}\), we have that
+        \[\iota (X) =  \varphi ^{-1}( \mathbb  P^1  \setminus   \{ [0:1] \} )  = \varphi ^{-1}( \mathbb  A^1).\]
+        By <span class="link local"><a href="ikm-003D.html" title=" [ikm-003D]">Hartshorne Theorem II.6.8</a></span>, since \(\varphi\) is not constant, it is a finite morphism, and thus <span class="link local"><a href="ikm-003E.html" title=" [ikm-003E]">necessarily affine</a></span>.
+</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        It thus suffices to find a proper curve \(\overline {X}\) and an open immersion \(X \xrightarrow { \iota }  \overline {X}\). This can be done either by Nagata compactification, which says that every variety can be embedded as an open dense subset of a complete variety (<span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Remark II.4.10.1</a></span>), or by the taking \(\overline {X}\) to be the scheme \(t(C_K)\), where \(C_K\) is the abstract variety constructed as the set of all discrete valuation rings of \(K = K(X)\) in <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne I.6</a></span>.
+    </p>
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1922"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003F.html">[ikm-003F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Show that a separated, one-dimensional scheme of finite type over \(k\), none of whose irreducible components is proper over \(k\), is affine. [Hint: Combine <a class="link local" href="ikm-003B.html">Exercise [ikm-003B]</a> with <a class="link local" href="ikm-003G.html">Exercise [ikm-003G]</a>, <a class="link local" href="ikm-003M.html">Exercise [ikm-003M]</a> and <a class="link local" href="ikm-003N.html">Exercise [ikm-003N]</a>]
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1896" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-326.html">[#326]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    By <a class="link local" href="ikm-003G.html">Exercise [ikm-003G]</a> we can assume that \(X\) is reduced, and by <a class="link local" href="ikm-003M.html">Exercise [ikm-003M]</a> we may assume that \(X\) is irreducible. This means we're in the situation of <a class="link local" href="ikm-003C.html">Exercise [ikm-003C]</a> except that we don't have regularity. Let \(\pi : \widetilde  X \to  X\) be the normalization and the corresponding projection. This is a finite morphism by <a class="link local" href="ikm-004Q.html">Exercise [ikm-004Q]</a> and if \(\widetilde  X\) were proper over \(k\), then since finite morphisms are proper and properness is stable under composition, we'd have that \(X\) is proper over \(k\). Thus \(\widetilde  X\) is not proper and satisfies the conditions of <a class="link local" href="ikm-003C.html">Exercise [ikm-003C]</a>. Thus it's affine and by <a class="link local" href="ikm-003N.html">Exercise [ikm-003N]</a>, \(X\) is affine too.
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1926"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003O.html">[ikm-003O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For an effective divisor \(D\) on a curve \(X\) of genus \(g\), show that \(\operatorname {dim}  |D|  \leq   \operatorname {deg}  D\). Furthermore, equality holds if and only if \(D = 0\) or \(g = 0\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1924" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-311.html">[#311]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\operatorname {dim}  |D| = h^0( \mathcal  O_X(D)) - 1.\) By Riemann-Roch we have that
+        \[h^0( \mathcal  O_X(D)) - h^0( \mathcal  O_X(K_X - D)) =  \operatorname {deg} (D) - g + 1.\]
+        Rearranging gives us
+        \[\operatorname {dim}  |D| -  \operatorname {deg}  (D) = h^0( \mathcal  O_X(K_X - D)) - g,\]
+        hence we need to show \(h^0( \mathcal  O_X(K_X - D)) - g  \leq  0\). Since \(D\) is effective <span class="link local"><a href="ikm-003P.html" title=" [ikm-003P]">there exists an exact sequence</a></span>
+        \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X  \to   \mathcal  O_D  \to  0\]
+        where \(\mathcal  O_D\) is a skyscraper sheaf supported by the points of \(D\). Locally free sheaves are flat, so tensoring by \(K_X\) gives us
+        \[0 \to   \mathcal  O_X(K_X - D)  \to   \mathcal  O_X(K_X)  \to   \mathcal  O_D \to  0,\]
+        noting that \(\mathcal  O_D \otimes _{ \mathcal  O_X}K_X  \cong   \mathcal  O_D\) since we have an isomorphism at stalks (however, I think this isomorphism is not natural as it depends on the choice of local trivialization of \(K_X\)). This gives us an inclusion \(\Gamma (X, \mathcal  O_X(K_X - D))  \subseteq   \Gamma (X, \mathcal  O_X(K_X))\) of global sections implying
+        \[h^0( \mathcal  O_X(K_X - D))  \leq  h^0( \mathcal  O_X(K_X)) = g,\]
+        the last equality following from <a class="link local" href="ikm-003Q.html">Lemma [ikm-003Q]</a>. This proves the first claim.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If \(D = 0\) then \(\operatorname {dim}  |D| = 0 =  \operatorname {deg}  0\). If \(g = 0\) then \(h^0( \mathcal  O_X(K_X - D))= 0\) by what we previously showed, so Riemann Roch gives us
+        \[h^0( \mathcal  O_X(D)) - 1 =  \operatorname {deg} (D),\]
+        as desired.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have equality \(\operatorname {dim}  |D| =  \operatorname {deg}  (D)\). This occurs if and only if \(h^0( \mathcal  O_X(K_X - D)) = h^0( \mathcal  O_X(K_X))\) by our argument above, i.e. if and only if every rational function with zeros and poles on the support of \(K_X\) of the pmultiplicity prescribed by \(K_X\) also has zeros and poles of the same multiplicities prescribed by \(K_X - D\). This is only possible if \(K_X = K_X - D\), i.e. if \(D = 0\).
+    </p>
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1928"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-004R.html">[ikm-004R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a curve of genus \(g\). Show that there is a finite morphism \(f:X \to   \mathbb  P^1\) of degree \(\leq  g+1\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1830" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-267.html">[#267]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    By <a class="link local" href="ikm-0039.html">Exercise [ikm-0039]</a> for any point \(P\) on \(X\) and \(n = g + 1\) we can find a function \(f  \in  K(X)\) with a pole of order at most \(n\) at \(P\) and regular everywhere else. Define \(p:X \to   \mathbb  P^1\) by \(p(x) = (1: f(x)) = (h(x) : g(x))\) where \(f(x) = g(x)/h(x)\) with \(g,h\) relatively prime to one another and \(h\) vanishing nowhere except at \(P\). Then \(p\) is nonconstant, \(p^{-1}( \mathbb  P^1  \setminus   \{ (0 : 1) \} ) = X  \setminus   \{ P \}\) and \(p^{-1}(0:1) = P\). So by <a class="link local" href="ikm-004G.html">Exercise [ikm-004G]</a> (Hartshorne Exercise II.6.2) \(p\) is finite and we get that \(\operatorname {deg}  p =  \operatorname {deg}  p^*(0:1)  \leq  n = g + 1\).
+</div></details></section>
+ 
+</div></details></section>
+    </div></details></section><section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Solutions to hartshorne chapter 4 <a class="slug" href="ikm-003I.html">[ikm-003I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><section lang="en" class="block hide-metadata"><details id="tree-1932" open="open"><summary><header><h1>
+<span class="taxon"></span>Section 1 <a class="slug" href="unstable-323.html">[#323]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1912"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-0039.html">[ikm-0039]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a curve and let \(P \in  X\) be a point. Then there exists a nonconstant rational function \(f \in  K(X)\) which is regular everywhere except at \(P\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1826" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-330.html">[#330]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Choose \(n &gt;  \operatorname {deg} (K) = 2g - 2\), the last equality following from <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Example 4.1.3.3.</a></span>. Then \(\operatorname {deg} ( \mathcal  O_X(nP)) = n\) and \(\operatorname {deg} (K - nP) = 2g -g - n &lt; 0\), hence \(K - nP\) is not effective and thus admits no global sections: \(h^0(X,  \mathcal  O_X(K - nP)) = 0\). By Riemann-Roch we have
+    \[h^0(X,  \mathcal  O_X(nP)) = n - g + 1 &gt; 1.\]
+    This means there is some nonconstant rational function \(f \in   \mathcal  O_X(nP)\), and by definition, this rational function poles only at \(P\). Note that since \(h^0(X, \mathcal  O_X(K - nP))  \geq  0\), we only need \(n &gt; g\).
+
+    Note also that \(f\) necessarily has a pole at \(P\) since otherwise it would be a global regular function on \(X\) and hence constant.
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1916"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003B.html">[ikm-003B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Again let \(X\) be a curve, and let \(P_1,...,P_r \in  X\) be points. Then there is a rational function \(f \in  K(X)\) having poles (of some order) at each of the \(P_i\) and regular elsewhere.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1914" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-329.html">[#329]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    We proceed by induction on \(r\). The base case \(r = 1\) is handled by <span class="link local"><a href="ikm-0039.html" title=" [ikm-0039]">Exercise 4.1.1</a></span>, so suppose then that we have a rational function \(f\) which has poles at \(P_1,...,P_{r-1}\) and is regular everywhere else. Let \(n\) be the order of vanishing of \(f\) at \(P_r\). According to Exercise 4.1.1, we can find a rational function \(g\) which is regular everywhere except at \(P_r\). Then \(f \cdot  g^n\) has poles at \(P_1,...,P_r\) and is regular everywhere else, as desired.
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1920"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003C.html">[ikm-003C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be an integral, separated, regular, one-dimensional scheme of finite type over \(k\), which is <em>not</em> proper over \(k\). Then \(X\) is affine. [Hint: Embed \(X\) in a proper curve \(\overline {X}\) over \(k\), and use <span class="link local"><a href="ikm-003B.html" title=" [ikm-003B]">Exercise 4.1.2</a></span> to construct a morphism \(f: \overline {X}  \to   \mathbb  P^1\) such that \(f^{-1}( \mathbb  A^1) = X\).]
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1918" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-328.html">[#328]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 24, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Suppose first that we have the \(\overline  X\) from the hint, so that there is an open immersion \(\iota :X \to   \overline {X}\) mapping \(X\) isomorphically onto an open set \(\overline {X}  \setminus   \{ P_1,...,P_r \}\). According to <span class="link local"><a href="ikm-003B.html" title=" [ikm-003B]">Exercise 4.1.2</a></span>, we can find a rational function \(f \in  K( \overline {X})\) which has poles at \(P_1,...,P_r\) and is regular everywhere else. This rational function \(g(x)/h(x)\) gives us a map \(\varphi : \overline {X}  \to   \mathbb  P^1\) defined \(x \mapsto   \left [1: \frac {g(x)}{h(x)} \right ][h(x):g(x)]\). Since \(g(x)/h(x)\) is regular at precisely \(\iota (X) =  \overline {X}  \setminus   \{ P_1,...,P_r \}\), we have that
+        \[\iota (X) =  \varphi ^{-1}( \mathbb  P^1  \setminus   \{ [0:1] \} )  = \varphi ^{-1}( \mathbb  A^1).\]
+        By <span class="link local"><a href="ikm-003D.html" title=" [ikm-003D]">Hartshorne Theorem II.6.8</a></span>, since \(\varphi\) is not constant, it is a finite morphism, and thus <span class="link local"><a href="ikm-003E.html" title=" [ikm-003E]">necessarily affine</a></span>.
+</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        It thus suffices to find a proper curve \(\overline {X}\) and an open immersion \(X \xrightarrow { \iota }  \overline {X}\). This can be done either by Nagata compactification, which says that every variety can be embedded as an open dense subset of a complete variety (<span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Remark II.4.10.1</a></span>), or by the taking \(\overline {X}\) to be the scheme \(t(C_K)\), where \(C_K\) is the abstract variety constructed as the set of all discrete valuation rings of \(K = K(X)\) in <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne I.6</a></span>.
+    </p>
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1922"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003F.html">[ikm-003F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Show that a separated, one-dimensional scheme of finite type over \(k\), none of whose irreducible components is proper over \(k\), is affine. [Hint: Combine <a class="link local" href="ikm-003B.html">Exercise [ikm-003B]</a> with <a class="link local" href="ikm-003G.html">Exercise [ikm-003G]</a>, <a class="link local" href="ikm-003M.html">Exercise [ikm-003M]</a> and <a class="link local" href="ikm-003N.html">Exercise [ikm-003N]</a>]
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1896" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-326.html">[#326]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    By <a class="link local" href="ikm-003G.html">Exercise [ikm-003G]</a> we can assume that \(X\) is reduced, and by <a class="link local" href="ikm-003M.html">Exercise [ikm-003M]</a> we may assume that \(X\) is irreducible. This means we're in the situation of <a class="link local" href="ikm-003C.html">Exercise [ikm-003C]</a> except that we don't have regularity. Let \(\pi : \widetilde  X \to  X\) be the normalization and the corresponding projection. This is a finite morphism by <a class="link local" href="ikm-004Q.html">Exercise [ikm-004Q]</a> and if \(\widetilde  X\) were proper over \(k\), then since finite morphisms are proper and properness is stable under composition, we'd have that \(X\) is proper over \(k\). Thus \(\widetilde  X\) is not proper and satisfies the conditions of <a class="link local" href="ikm-003C.html">Exercise [ikm-003C]</a>. Thus it's affine and by <a class="link local" href="ikm-003N.html">Exercise [ikm-003N]</a>, \(X\) is affine too.
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1926"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-003O.html">[ikm-003O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For an effective divisor \(D\) on a curve \(X\) of genus \(g\), show that \(\operatorname {dim}  |D|  \leq   \operatorname {deg}  D\). Furthermore, equality holds if and only if \(D = 0\) or \(g = 0\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1924" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-311.html">[#311]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\operatorname {dim}  |D| = h^0( \mathcal  O_X(D)) - 1.\) By Riemann-Roch we have that
+        \[h^0( \mathcal  O_X(D)) - h^0( \mathcal  O_X(K_X - D)) =  \operatorname {deg} (D) - g + 1.\]
+        Rearranging gives us
+        \[\operatorname {dim}  |D| -  \operatorname {deg}  (D) = h^0( \mathcal  O_X(K_X - D)) - g,\]
+        hence we need to show \(h^0( \mathcal  O_X(K_X - D)) - g  \leq  0\). Since \(D\) is effective <span class="link local"><a href="ikm-003P.html" title=" [ikm-003P]">there exists an exact sequence</a></span>
+        \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X  \to   \mathcal  O_D  \to  0\]
+        where \(\mathcal  O_D\) is a skyscraper sheaf supported by the points of \(D\). Locally free sheaves are flat, so tensoring by \(K_X\) gives us
+        \[0 \to   \mathcal  O_X(K_X - D)  \to   \mathcal  O_X(K_X)  \to   \mathcal  O_D \to  0,\]
+        noting that \(\mathcal  O_D \otimes _{ \mathcal  O_X}K_X  \cong   \mathcal  O_D\) since we have an isomorphism at stalks (however, I think this isomorphism is not natural as it depends on the choice of local trivialization of \(K_X\)). This gives us an inclusion \(\Gamma (X, \mathcal  O_X(K_X - D))  \subseteq   \Gamma (X, \mathcal  O_X(K_X))\) of global sections implying
+        \[h^0( \mathcal  O_X(K_X - D))  \leq  h^0( \mathcal  O_X(K_X)) = g,\]
+        the last equality following from <a class="link local" href="ikm-003Q.html">Lemma [ikm-003Q]</a>. This proves the first claim.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If \(D = 0\) then \(\operatorname {dim}  |D| = 0 =  \operatorname {deg}  0\). If \(g = 0\) then \(h^0( \mathcal  O_X(K_X - D))= 0\) by what we previously showed, so Riemann Roch gives us
+        \[h^0( \mathcal  O_X(D)) - 1 =  \operatorname {deg} (D),\]
+        as desired.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Conversely, suppose we have equality \(\operatorname {dim}  |D| =  \operatorname {deg}  (D)\). This occurs if and only if \(h^0( \mathcal  O_X(K_X - D)) = h^0( \mathcal  O_X(K_X))\) by our argument above, i.e. if and only if every rational function with zeros and poles on the support of \(K_X\) of the pmultiplicity prescribed by \(K_X\) also has zeros and poles of the same multiplicities prescribed by \(K_X - D\). This is only possible if \(K_X = K_X - D\), i.e. if \(D = 0\).
+    </p>
+</div></details></section>
+ 
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1928"><summary><header><h1>
+<span class="taxon">Exercise. </span> <a class="slug" href="ikm-004R.html">[ikm-004R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a curve of genus \(g\). Show that there is a finite morphism \(f:X \to   \mathbb  P^1\) of degree \(\leq  g+1\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1830" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-267.html">[#267]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    By <a class="link local" href="ikm-0039.html">Exercise [ikm-0039]</a> for any point \(P\) on \(X\) and \(n = g + 1\) we can find a function \(f  \in  K(X)\) with a pole of order at most \(n\) at \(P\) and regular everywhere else. Define \(p:X \to   \mathbb  P^1\) by \(p(x) = (1: f(x)) = (h(x) : g(x))\) where \(f(x) = g(x)/h(x)\) with \(g,h\) relatively prime to one another and \(h\) vanishing nowhere except at \(P\). Then \(p\) is nonconstant, \(p^{-1}( \mathbb  P^1  \setminus   \{ (0 : 1) \} ) = X  \setminus   \{ P \}\) and \(p^{-1}(0:1) = P\). So by <a class="link local" href="ikm-004G.html">Exercise [ikm-004G]</a> (Hartshorne Exercise II.6.2) \(p\) is finite and we get that \(\operatorname {deg}  p =  \operatorname {deg}  p^*(0:1)  \leq  n = g + 1\).
+</div></details></section>
+ 
+</div></details></section>
+    </div></details></section></div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Degree and rank of the canonical divisor <a class="slug" href="ikm-003Q.html">[ikm-003Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a curve (a complete, nonsingular, integral scheme proper over an algebraically closed field) with canonical divisor \(K_X\). Then \(h^0( \mathcal  O_X(K_X)) = g\) and \(\operatorname {deg} (K_X) = 2g - 2\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2312" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-309.html">[#309]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    The arithmetic and geometric genus agree for curves (<span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Proposition IV.1.1</a></span>). The geometric genus of \(X\) is defined to be \(h^0( \mathcal  O_X(K_X))\), so the first claim is immediate. The second follows from Riemann-Roch:
+    \[\operatorname {deg} (K_X) = h^0( \mathcal  O_X(K_X)) + g - h^0( \mathcal  O_X(K_X - K_X))  - 1 = 2g - 2.\]
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Short exact sequence of an effective divisor <a class="slug" href="ikm-003P.html">[ikm-003P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(D\) be an effective divisor on a scheme \(X\). Then there is an exact sequence
+    \[0 \to   \mathcal  O_X(-D)  \to   \mathcal  O_X \to   \mathcal  O_D \to  0.\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2630" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-310.html">[#310]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 26, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">More justification needed</a></span>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

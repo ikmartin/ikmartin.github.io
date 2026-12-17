@@ -1,0 +1,100 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Intersection with pseudo-divisors › intersection with several pseudo-divisors</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1970" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span><span class="link local"><a href="ikm-004M.html" title=" [ikm-004M]">Intersection with pseudo-divisors</a></span> › intersection with several pseudo-divisors <a class="slug" href="unstable-273.html">[#273]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D_1,...,D_n\) all be pseudo-divisors on a scheme \(X\) with a closed subvariety of \(Y\). We obtain a map \(A_kY  \to  A_{k-n}(|D_1| \cap  ... \cap  |D_n| \cap  Y)\) by recursively defining
+        \[\alpha   \to  D_1  \cdot  ...  \cdot  D_n  \cdot   \alpha  = D_1  \cdot  (D_2  \cdot  ...  \cdot  D_n  \cdot   \alpha ).\]
+        By <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.2</a></span>, this is independent of the ordering on the \(D_i\). 
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        More generally, if \(P\) is a homogeneous polynomial in \(T_1,...,T_n\) of degree \(d\) with integer coefficients and \(Z\) is any closed subscheme of \(X\) containing the support of each \(D_i\) and \(\alpha\), then we can define
+        \[P(D_1,...,D_n) \cdot   \alpha   \in  A_{k-d}(Z).\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Finally, in the special case that \(k = n\) and \(Y = |D_1| \cap  ...  \cap  |D_n| \cap  | \alpha |\) is complete, we define an <em>intersection number</em> 
+        \[(D_1 \cdot  ...  \cdot  D_n \cdot   \alpha )_X =  \int _Y D_1 \cdot  ...  \cdot  D_n  \cdot   \alpha .\]</p>
+</div></details></section><footer><section class="block link-list"><h2>References</h2>
+<section class="block" data-taxon="Reference"><details><summary><header><h1>
+<span class="taxon">Reference. </span>Intersection Theory <a class="slug" href="fulton-0002.html">[fulton-0002]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author">William Fulton</address></li>
+<li class="meta-item">Springer-Verglag, Berlin</li>
+<li class="meta-item"><a class="doi link" href="https://www.doi.org/10.1007/978-1-4612-1700-8">10.1007/978-1-4612-1700-8</a></li>
+</ul></div></header></summary><div class="tree-content"></div></details></section></section><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with pseudo-divisors <a class="slug" href="ikm-004M.html">[ikm-004M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">This definition requires a series of constructions.</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1532" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with a single subvariety <a class="slug" href="unstable-270.html">[#270]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a <span class="link local"><a href="ikm-004L.html" title=" [ikm-004L]">pseudo-divisor</a></span> on a scheme \(X\), and let \(V\) be a \(k\)-dimensional subvariety of \(X\). Define a class, denoted \(D \cdot  [V]\) or \(D \cdot  V\) in \(A_{k-1}(|D| \cap  V)\) as follows. Let \(j:V \to  X\) be the closed embedding of \(V\) into \(X\). The restriction \(j^*D\) is then a pseudo-divisor on \(V\) whose support is \(|D| \cap  V\). Define \(D \cdot  [V]\) to be the Weil divisor class of \(j^*D\):
+        \[D \cdot  [V] = [j^*D].\]
+        We can regard \(D \cdot  [V]\) as an element of \(A_{k-1}Y\) for any \(|D| \cap  V  \subset  Y \subset  X\).
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1534" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with a cycle <a class="slug" href="unstable-271.html">[#271]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a pseudo-divisor on a scheme \(X\) and \(\alpha  =  \sum  n_V[V]\) a \(k\)-cycle. The <em>support</em> of \(\alpha\) is the union of all \(V\) appearing with nonzero coefficient in the sum defining \(\alpha\):
+        \[| \alpha | =  \bigcup _{n_V  \neq  0} V.\]
+        We define the <em>intersection class</em> \(D \cdot   \alpha\) in \(A_{k-1}(|D| \cap  | \alpha |)\) by setting
+        \[D \cdot   \alpha  =  \sum _{V} n_V D \cdot  [V].\]
+        As before, we can view \(D \cdot   \alpha\) as a class in \(A_{k-1}Y\) for any subvariety \(Y \subset  X\) containing \(|D| \cap  | \alpha |\).
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1536" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection as a map on Chow groups <a class="slug" href="unstable-272.html">[#272]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a pseudo-divisor on a scheme \(X\) and \(Y\) a closed subscheme of \(X\). Then the mapping \(\alpha   \mapsto  D \cdot   \alpha\) determines a homomorphism
+        \[A_kY  \to  A_{k-1}(|D| \cap  Y)\]
+        by <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.1</a></span>.
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1538" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with several pseudo-divisors <a class="slug" href="unstable-273.html">[#273]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D_1,...,D_n\) all be pseudo-divisors on a scheme \(X\) with a closed subvariety of \(Y\). We obtain a map \(A_kY  \to  A_{k-n}(|D_1| \cap  ... \cap  |D_n| \cap  Y)\) by recursively defining
+        \[\alpha   \to  D_1  \cdot  ...  \cdot  D_n  \cdot   \alpha  = D_1  \cdot  (D_2  \cdot  ...  \cdot  D_n  \cdot   \alpha ).\]
+        By <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.2</a></span>, this is independent of the ordering on the \(D_i\). 
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        More generally, if \(P\) is a homogeneous polynomial in \(T_1,...,T_n\) of degree \(d\) with integer coefficients and \(Z\) is any closed subscheme of \(X\) containing the support of each \(D_i\) and \(\alpha\), then we can define
+        \[P(D_1,...,D_n) \cdot   \alpha   \in  A_{k-d}(Z).\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Finally, in the special case that \(k = n\) and \(Y = |D_1| \cap  ...  \cap  |D_n| \cap  | \alpha |\) is complete, we define an <em>intersection number</em> 
+        \[(D_1 \cdot  ...  \cdot  D_n \cdot   \alpha )_X =  \int _Y D_1 \cdot  ...  \cdot  D_n  \cdot   \alpha .\]</p>
+</div></details></section>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

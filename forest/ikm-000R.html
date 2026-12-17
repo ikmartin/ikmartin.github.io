@@ -1,0 +1,134 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Pullbacks of principal G-bundles</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-4016" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Pullbacks of principal G-bundles <a class="slug" href="ikm-000R.html">[ikm-000R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given a continuous map \(\alpha :S' \to  S\) and a <span class="link local"><a href="ikm-000M.html" title=" [ikm-000M]">principal </a>\(G\)<a href="ikm-000M.html" title=" [ikm-000M]">-bundle</a></span> \(p:E \to  S\), the <em>pullback of \(\alpha\)</em> is the bundle \(\alpha ^*E =  \{ (e,s')  \in  E \times  S~ \mid ~ p(e) =  \alpha (s') \}\) over \(S'\) making the following square Cartesian, where \(p_1\) and \(p_2\) are the obvious projection maps:
+    
+ 
+  
+  <center><img src="resources/7e2ae16432ad5b8204f6fa6f4fa12304.svg"></center></p></div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Principal bundles <a class="slug" href="ikm-000Q.html">[ikm-000Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1341" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The category of G-spaces <a class="slug" href="ikm-000N.html">[ikm-000N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(G\) be a topological group. The category of <em>\(G\)-spaces</em> is the category where objects are topological spaces with \(G\)-actions and morphisms are continuous \(G\)-equivariant maps.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    More explicitly,
+    <ul>
+<li>objects are pairs \((X,  \sigma )\) where \(\sigma : G \to   \operatorname {Aut} (X)\)</li>
+    <li>
+        morphisms are maps \(f:X \to  Y\) such that
+        
+ 
+  
+  <center><img src="resources/ec660b4f2de86f41966950ef51eced2c.svg"></center>
+ 
+
+        commutes (here \(\varphi _X\) is simply the map \((g,x) \mapsto   \sigma _X(g)x\)).
+    </li>
+</ul></p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1343" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Principal bundles <a class="slug" href="ikm-000M.html">[ikm-000M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a topological space and let \(E\) be a <span class="link local">\(G\)<a href="ikm-000N.html" title=" [ikm-000N]">-space</a></span>. A <em>principal \(G\)-bundle</em> \((E,p)\) is a fiber bundle \(p:E \to  X\) in the category of \(G\)-spaces (where \(G\) acts trivially on \(X\)) whose fibers are all isomorphic to \(G\). By convention we take the action of \(G\) on \(E\) to be a right action.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>morphism of principal \(G\)-bundles</em> \(\alpha :E \to  F\) is a \(G\)-equivariant map of the total spaces which commutes with the projections down to \(X\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1347" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Immediate properties of principal G-bundles <a class="slug" href="ikm-000O.html">[ikm-000O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \((E,p)\) be a <span class="link local"><a href="ikm-000M.html" title=" [ikm-000M]">principal </a>\(G\)<a href="ikm-000M.html" title=" [ikm-000M]">-bundle</a></span> over \(X\). Then \(G\) acts freely on \(E\) and there is a canonical isomorphism \(E/G  \cong  X\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1345" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-347.html">[#347]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        By definition there exists a local trivialization \(\{ X_i \}\) of \(X\) such that \(p^{-1}(X_i)  \cong  G \times  X_i\). The \(G\)-action on \(G \times  X_i\) is free, hence is free on \(p^{-1}(X_i)\). It follows that \(G\) acts freely on \(E\) since \(\{ p^{-1}(X_i) \} _i\) covers \(E\) since \(\{ p^{-1}(X_i) \} _i\) covers \(E\).
+    </p>
+
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Over the above local trivialization,
+        \[(p^{-1}(X_i))/G = (X_i \times  G)/G = X_i,\]
+        and gluing gives us the homeomorphism \(E/G \cong  X\). This is natural since it doesn't depend on the local trivialization chosen.
+    </p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1349" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Pullbacks of principal G-bundles <a class="slug" href="ikm-000R.html">[ikm-000R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given a continuous map \(\alpha :S' \to  S\) and a <span class="link local"><a href="ikm-000M.html" title=" [ikm-000M]">principal </a>\(G\)<a href="ikm-000M.html" title=" [ikm-000M]">-bundle</a></span> \(p:E \to  S\), the <em>pullback of \(\alpha\)</em> is the bundle \(\alpha ^*E =  \{ (e,s')  \in  E \times  S~ \mid ~ p(e) =  \alpha (s') \}\) over \(S'\) making the following square Cartesian, where \(p_1\) and \(p_2\) are the obvious projection maps:
+    
+ 
+  
+  <center><img src="resources/7e2ae16432ad5b8204f6fa6f4fa12304.svg"></center></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1351" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Principal G-bundles are invariant under homotopy <a class="slug" href="ikm-000S.html">[ikm-000S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(E\) be a principal \(G\)-bundle over \(S\). If \(\alpha , \beta :S'  \to  S\) are homotopic maps, then \(\alpha ^*E\) and \(\beta ^*E\) are naturally isomorphic.
+</p></div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Principal bundles <a class="slug" href="ikm-000M.html">[ikm-000M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a topological space and let \(E\) be a <span class="link local">\(G\)<a href="ikm-000N.html" title=" [ikm-000N]">-space</a></span>. A <em>principal \(G\)-bundle</em> \((E,p)\) is a fiber bundle \(p:E \to  X\) in the category of \(G\)-spaces (where \(G\) acts trivially on \(X\)) whose fibers are all isomorphic to \(G\). By convention we take the action of \(G\) on \(E\) to be a right action.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>morphism of principal \(G\)-bundles</em> \(\alpha :E \to  F\) is a \(G\)-equivariant map of the total spaces which commutes with the projections down to \(X\).
+</p>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

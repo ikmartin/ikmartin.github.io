@@ -1,0 +1,682 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Standard lattice setup for toric geometry</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3475" open="open"><summary><header><h1>
+<span class="taxon">Convention. </span>Standard lattice setup for toric geometry <a class="slug" href="ikm-001X.html">[ikm-001X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 16, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N  \cong   \mathbb  Z^{ \oplus  n}\) be a lattice (a free \(\mathbb  Z\)-module of finite rank n), let \(M =  \operatorname {Hom} _{ \mathbb  Z}(N, \mathbb  Z)  \cong   \mathbb  Z^{ \oplus  n}\) be the dual lattice and define vector spaces \(N_{ \mathbb  R} = N \otimes _{ \mathbb  Z} \mathbb  R\) \(M_{ \mathbb  R} = M \otimes _{ \mathbb  Z} \mathbb  R\). We call \(M\) the <em>character lattice</em> and \(N\) the <em>cocharacter lattice</em>, or sometimes the <em>lattice of one-paramter subgroups</em>.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See <a class="link local" href="ikm-005N.html">Note [ikm-005N]</a> for a writeup of these lattices as they relate to toric geometry.
+</p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Cones in toric geometry <a class="slug" href="ikm-0025.html">[ikm-0025]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3327" open="open"><summary><header><h1>
+<span class="taxon">Convention. </span>Standard lattice setup for toric geometry <a class="slug" href="ikm-001X.html">[ikm-001X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 16, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N  \cong   \mathbb  Z^{ \oplus  n}\) be a lattice (a free \(\mathbb  Z\)-module of finite rank n), let \(M =  \operatorname {Hom} _{ \mathbb  Z}(N, \mathbb  Z)  \cong   \mathbb  Z^{ \oplus  n}\) be the dual lattice and define vector spaces \(N_{ \mathbb  R} = N \otimes _{ \mathbb  Z} \mathbb  R\) \(M_{ \mathbb  R} = M \otimes _{ \mathbb  Z} \mathbb  R\). We call \(M\) the <em>character lattice</em> and \(N\) the <em>cocharacter lattice</em>, or sometimes the <em>lattice of one-paramter subgroups</em>.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See <a class="link local" href="ikm-005N.html">Note [ikm-005N]</a> for a writeup of these lattices as they relate to toric geometry.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3329" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Convex polyhedral cone <a class="slug" href="ikm-001Z.html">[ikm-001Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N\), \(M\), \(N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard lattice setup</a></span>. A <em>convex polyhedral cone</em> in \(N_{ \mathbb  R}\) is a set
+    \[\sigma  =  \{ r_1v_1 + ... + r_sv_s  \in  V : r_i \geq  0 \}  =  \operatorname {span}(v_1,...,v_s)_{ \mathbb  R_{ \geq  0}}\]
+    generated by any set of vectors in \(v_1,...,v_s\) in \(N_ \mathbb  R\). <em>Convex</em> refers to the fact that \(\sigma\) is necessarily convex, <em>polyhedral</em> refers to the fact that \(\sigma\) is finitely generated.
+    <ol>
+<li>
+            The <em>dual cone</em> is the set
+            \[\sigma ^ \vee  =  \{ u  \in  M_{ \mathbb  R} ~ \mid ~  \langle  u,v \rangle   \geq  0 ~ \text { for all } v \in   \sigma \} .\]
+            It is a convex polyhedral cone in \(M_{ \mathbb  R}\) (a fact known as Farkas' Theorem).
+        </li>
+        <li>
+            The <em>dimension</em> of \(\sigma\) is the dimension of the linear space \[\mathbb  R \cdot   \sigma  =  \sigma  + (- \sigma )\] spanned by \(\sigma\).
+        </li>
+        <li>
+            A <em>face</em> of \(\sigma\) is the intersection of \(\sigma\) with any supporting hyperplane: \[\tau  =  \sigma   \cap  u^ \perp  =  \{ v  \in   \sigma  ~ \mid ~  \langle  u, v \rangle  = 0 \}\] for some \(u \in   \sigma ^ \vee\). A cone is regarded as a face of itself while all others are called <em>proper</em> faces.
+        </li>
+        <li>
+            A <em>facet</em> is a face of codimension 1.
+        </li>
+        <li>
+            Given a face \(\tau\) of \(\sigma\), we define
+            \[                  \begin {align*}                      \tau ^ \perp  &amp;=  \{ m  \in  M_{ \mathbb  R} ~|~  \langle  m, u \rangle  = 0,  \text { ~ for all ~} u \in   \tau \}   \\                       \tau ^* &amp;=  \{ m  \in   \sigma ^ \vee  ~|~  \langle  m, u \rangle  = 0,  \text { ~ for all ~} u \in   \tau \}   \\                      &amp;=  \sigma ^ \vee   \cap   \tau ^ \perp .                  \end {align*}             \]</li>
+        <li>
+            The cone \(\sigma\) is said to be <em>rational</em> if its generators can be taken from \(N\).
+        </li>
+        <li>
+            We say that \(\sigma\) is <em>strictly convex</em> if it does not contain an affine one dimensional subspace of \(N_{ \mathbb  R}\)</li>
+        <li>
+            A <em>rational strictly convex polyhedral cone</em> is abbreviated rscpc.
+        </li>
+</ol>
+    The <span class="link local"><a href="ikm-0020.html" title=" [ikm-0020]">duality theorem</a></span> yields many of the basic properties of polyhedral cones. This definition comes from <span class="link local"><a href="fulton-0001.html" title=" [fulton-0001]">Introduction to toric varieties</a></span>.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3331" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Duality theorem for convex polyhedral cones <a class="slug" href="ikm-0020.html">[ikm-0020]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N\), \(M\), \(N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard lattice setup</a></span>. If \(\sigma\) is a <span class="link local"><a href="ikm-001Z.html" title=" [ikm-001Z]">convex polyhedral cone</a></span> then there is some \(u_0  \in   \sigma ^ \vee\) with \(\langle  u_0, v_0 \rangle  &lt; 0\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Immediate consequences:
+    <ol>
+<li>\(( \sigma ^ \vee )^ \vee  =  \sigma .\) This is often referred to as the duality theorem rather than the above statement.
+        </li>
+        <li>
+<em>Any face of a convex polyhedral cone is itself a polyhedral cone.</em> Indeed, \(\sigma \cap  u^ \perp\) is generated by those vectors \(v_i\) in the generating set of \(\sigma\) for which \(\langle  u, v_j \rangle  = 0\). This implies that <em>a cone has only finitely many faces</em>.
+        </li>
+        <li>
+<em>Any intersection of faces is also a face</em>.
+        </li>
+        <li><em>Any face of a face is a face.</em></li>
+        <li><em>Any proper face is contained in some facet</em></li>
+        <li><em>Any proper face is the intersection of all facets containing it.</em></li>
+        <li>
+            The topological boundary of a cone that spans \(V\) is the union of its proper faces (or facets).
+        </li>
+        <li>
+            If \(\sigma\) spans \(N_{ \mathbb  R}\) and \(\sigma \neq  N_{ \mathbb  R}\) then \(\sigma\) is the intersection of the half-spaces \[H_ \tau  =  \{ v  \in  N_{ \mathbb  R} ~|~  \langle  u_ \tau , v \rangle   \geq  0 \} ,\] as \(\tau\) ranges over the facets of \(\sigma\).
+        </li>
+        <li><em>The dual of a convex cone is a conex polyhedral cone.</em></li>
+</ol></p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3333" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Separation lemma <a class="slug" href="ikm-0021.html">[ikm-0021]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(\sigma\) and \(\sigma '\) are convex polyhedral cones whose intersection \(\tau\) is a face of each, then there is a \(u\) in \(\sigma ^ \vee   \cap  (- \sigma ')^ \vee\) with
+    \[\tau  =  \sigma \cap  u^ \perp  =  \sigma '  \cap  u^ \perp .\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This says that convex cones can be separated by a hyperplane, and can be viewed as a strengthening of the <span class="link local"><a href="ikm-0020.html" title=" [ikm-0020]">duality theorem</a></span>.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3335" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Gordon's lemma <a class="slug" href="ikm-0022.html">[ikm-0022]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N,M,N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">the lattice setup for toric varieties</a></span>. If \(\sigma\) is a rational convex polyhedral cone then \(S_ \sigma  =  \sigma ^ \vee   \cap  M\) is a finitely generated semigroup.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1071" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-339.html">[#339]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\sigma ^ \vee\) is a rational polyhedral cone. By rationality there exists some set \(T \subset  M\) such that \(\sigma ^ \vee  =  \operatorname {Cone} (T)\), and because \(\sigma ^ \vee\) is polyhedral this set can be assumed to be finite (for example, take \(T\) to be the collection of all primal rays of the extremal edges of \(\sigma ^ \vee\)).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Define \(K =  \{ \sum _{m \in  T} \delta _m m ~ \mid ~ 0  \leq   \delta _m &lt; 1 \}\). This is a bounded region of \(M_{ \mathbb  R}\) and hence \(K \cap  M\) is finite since \(M \cong   \mathbb  Z^n\). Note that \(T \cup  (K \cap  M)  \subseteq  S_ \sigma\). We now prove that this generates \(S_ \sigma\) as an affine semigroup/monoid.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        To see this, fix \(w \in  S_ \sigma\) and write \(w =  \sum _{m \in  T} \lambda _mm\) for \(\lambda _m  \geq  0\). Then \(\lambda _m =  \lfloor   \lambda _m \rfloor  +  \delta _m\) for some \(0  \leq   \delta _m &lt; 1\), hence
+        \[w =  \sum _{m \in  T}  \lfloor  lambda_m \rfloot  m ~+~  \sum _{m \in  T}  \delta _m m.\]
+        The second sum is in \(K \cap  M\) since it is equal to \(w -  \sum _{m \in  T}  \lfloor  lambda_m \rfloot  m\), and hence \(w\) is a nonnegative integer linear combination of elements in \(T \cup  (K \cap  M)\).
+    </p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3337" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Faces of a rational convex polyhedral cone <a class="slug" href="ikm-0023.html">[ikm-0023]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N,M,N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">the lattice setup for toric varieties</a></span>. Let \(\sigma\) be a rational convex polyhedral cone and let \(u\) be in \(S_ \sigma  =  \sigma ^ \cap  M\). Then \(\tau  =  \sigma   \cap  u^ \perp\) is a rational convex polyhedral cone. All face of \(\sigma\) have this form, and
+    \[S_ \tau  = S_ \sigma  ~+~  \mathbb  Z_{ \geq  0} \cdot  (-u).\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3339" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Semi-groups of cone intersections <a class="slug" href="ikm-0024.html">[ikm-0024]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose \(\sigma\) and \(\sigma '\) are <span class="link local"><a href="ikm-001Z.html" title=" [ikm-001Z]">rational convex polyhedral cones</a></span> whose intersection \(\tau\) is a face of each, then
+    \[S_ \tau  = S_ \sigma  ~+~ S_{ \sigma '}.\]</p></div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Example"><details><summary><header><h1>
+<span class="taxon">Example. </span>Localization from Brion in the 2-dimensional case <a class="slug" href="ikm-006S.html">[ikm-006S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">August 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a 2-dimensional affine toric variety corresponding to a cone \(\sigma\) with rays \(\tau _1\) and \(\tau _2\) with primitive generators \(v_1\) and \(v_2\) respectively. Denote by \(x_ \sigma\) the unique fixed point. Here we're in the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard toric setup</a></span>. See <a class="link local" href="ikm-0031.html">Notation [ikm-0031]</a> for other toric notation used here without reference. All classes are equivariant classes, so we suppress the superscript \(T\) notation.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The equivariant cohomology of \(X\) is generated by the classes \([V(O)]\), \([V( \tau _{1})]\), \([V( \tau _2)]\) and \([V( \sigma )]\). These are the orbit closures corresponding to the cones in \(\sigma\), thought of as a fan -- \(V(O)\) is the whole variety \(X\), \(V( \tau _1)\) and \(V( \tau _2)\) are one-dimensional subvarieties and \(V( \sigma )\) is the unique fixed point.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let's consider the character lattice \(M\) of \(X\) for a moment. Recall that the only regular functions on \(X\) which are eigenvectors of the torus action are the monomials. These correspond to the characters \(m \in  M\) of \(X\), which are additionally identified with the degree one portions of \(\Lambda  = A_*^T( \mathsf {pt} ) =  \operatorname {Sym}  M\). We thus have correspondences
+    \[      \begin {aligned}          \text { eigenfunctions/monomials } f_m  \text { of X}         &amp; \leftrightarrow   \text { characters } m  \in  M  \\          &amp; \leftrightarrow   \text {degree one elements }  \chi ^m  \text { of }  \Lambda  =  \operatorname {Sym}  M.      \end {aligned}     \]
+    If we consider instead a torus invariant subvariety \(Y\) of \(X\) corresponding to a cone \(\tau\) instead, then the eigenfunctions of the torus action \(T\) on \(Y\) correspond to the characters in \(M( \tau ) =  \tau ^ \perp   \cap  M  \subset  M\). Brion tells us that the relations in \(A^T_*(X)\) are all of the form
+    \[\operatorname {div} _Y (f) =  \chi [Y],\]
+    where \(Y\) is a torus-invariant subvariety of \(X\), \(f\) is an eigenfunction of the torus action on \(Y\) of weight \(\chi \in  M  \subset   \operatorname {Sym}  M\). The multiplication \(\chi [Y]\) is the action of \(\Lambda   \cong   \operatorname {Sym}  M\) on \(A_*^T(X)\), thought of as a \(\Lambda\)-module. The correspondence above tells us how to write these relations more explicitly.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(e_1, e_2\) be the generators for the lattice \(N\) and \(e_1^*, e_2^*\) be the corresponding generators for \(M\). We have that \(\Lambda  =  \operatorname {Sym}  M =  \mathbb  Z[ \hbar _1, \hbar _2]\), and \(M\) is identified with the degree \(1\) portion of \(\Lambda\) via \(e_i^*  \mapsto   \hbar _i\) for \(i=1,2\). To compute \([X]\) in terms of the unique fixed point \([x_ \sigma ]\), we first write down Brion's relations for the various choices of torus-invariant subvariety \(Y\), using a <span class="link local"><a href="ikm-002Z.html" title=" [ikm-002Z]">lemma of CLS</a></span> to expand \(\operatorname {div} _Yf\) in each case.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    To be even more explicit, let \(v_1 = a_1e_1 + b_1e_2\) and \(v_2 = a_2e_1 + b_2e_2\) be the presentation of the primitive vectors \(v_1\) and \(v_2\) in terms of the chosen generators for \(N\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Case 1:</strong> \(Y = V(O) = X\). It suffices to consider the monomials \(f_1\) and \(f_2\) of \(\mathcal  O_X\) corresponding to \(e_1^*\) and \(e_2^*\):
+\[  \begin {aligned}      \operatorname {div} _Y f_1     &amp; \overset { \star }{=}  \langle  v_{1},e_1^* \rangle [V( \tau _1)] +  \langle  v_2, e_1^* \rangle  [V( \tau _2)] \\      &amp;= a_1[V( \tau _1)] + a_2[V( \tau _2)]  \\      &amp; \overset { \dagger }{=} \hbar _1[V(O)] =  \hbar _1[X].  \end {aligned} \]
+Equality (\(\star\)) comes from the lemma of CLS and (\(\dagger\)) from Brion's relations.
+This means
+\[[X] =  \frac {a_1}{ \hbar _1}[V( \tau _1)] +  \frac {a_2}{ \hbar _1}[V( \tau _2)].\]
+Similarly, we get
+\[\operatorname {div} _Y f_2 = b_1[V( \tau _1)] + b_2[V( \tau _2)] =  \hbar _2[X]\]
+which gives us
+\[[X] =  \frac {b_1}{ \hbar _2}[V( \tau _1)] +  \frac {b_2}{ \hbar _2}[V( \tau _2)].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Case 2:</strong> \(Y = V( \tau _1)\). As in <span class="link local"><a href="ikm-002Z.html" title=" [ikm-002Z]">CLS</a></span>, the rational cycles on \(Y\) will be of the form \(\operatorname {div} _Y x^m\) with \(m\) a character in \(M( \tau _1) =  \tau ^ \perp _1  \cap  M\). Let then \(m_1\) be the primitive generator of \(\tau _1^ \perp\) so that \(m_1 \in   \sigma ^ \dual\). Then
+    \[\operatorname {div} _Y x^m =  \langle  u_ \sigma ^1, m_1 \rlangle [V( \sigma )]\]
+    where \(u_ \sigma ^1  \in  N_ \sigma\) is a generator of the lattice \(N_ \sigma  / N_{ \tau _1} \cong   \mathbb  Z\) chosen such that the projections of every element in \(N_ \sigma \setminus  N_{ \tau _1}\) to the quotient lattice is a positive multiple of \(u_ \sigma\). <strong>THE CHOICE OF \(u_ \sigma\) IS NOT UNIQUE</strong>, as far as I can tell. In any case, after inverting \(m_1  \in  M  \subset   \operatorname {Sym}  M\), we get
+    \[[V( \tau _1)] =  \frac { \langle  u^1_ \sigma , m_1 \rangle }{m_1}[V( \sigma )].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Case 3:</strong> \(Y = V( \tau _2)\). Similarly to the previouse case, we choose \(m_2\) to be the primitive generator of \(\tau _2\) contained in \(\sigma ^ \dual\) and \(u_ \sigma ^2\) to be a generator for \(N_ \sigma  / N_{ \tau _2}\) satisfying the property that every element of \(N_ \sigma   \setminus  N_{ \tau _2}\) is a positive multiple of \(u^2_ \sigma\). Then
+    \[[V( \tau _2)] =  \frac { \langle  u^2_ \sigma , m_2 \rangle }{m_1}[V( \sigma )].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Case 4:</strong> \(Y = V( \sigma ) =  \{ x_ \sigma \}\). This case doesn't provide any new relations, since there are no proper subvarieties of a point.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Putting together the various cases gives us two different formulas for the fundamental class, depending on whether we use the first or second expressions for \([X]\) found in Case 1:
+    \[[X] =  \frac {a_1 \langle  u_ \sigma ^1, m_1 \rangle  m_2 + a_2 \langle  u^2_ \sigma , m_2 \rangle  m_1}{ \hbar _1m_1m_2}[x_ \sigma ]\]
+    or
+    \[[X] =  \frac {b_1 \langle  u_ \sigma ^1, m_1 \rangle  m_2 + b_2 \langle  u^2_ \sigma , m_2 \rangle  m_1}{ \hbar _2m_1m_2}[x_ \sigma ].\]
+    These two formulae must be equal.
+</p>
+</div></details></section><section class="block" data-taxon="Entry"><details><summary><header><h1>
+<span class="taxon">Entry. </span>2024-07-15 <a class="slug" href="entry-000A.html">[entry-000A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This is a continuation of <span class="link local"><a href="entry-0009.html" title=" [entry-0009]">the previous entry</a></span>. I'm trying to understand the normal/tangent cone of a fixed point of a toric variety, in particular I'd like to find it's cone representation and explicit equations. Since the normal cone of a point is local, it suffices to understand the case of affine toric varieties.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Main two questions:</strong>
+    <ol>
+<li>What, torically, is the tangent cone \(C_pX\) of an affine toric variety with fixed point \(p\)?</li>
+        <li>What is the class \([C_pX]  \subset  A_{ \operatorname {dim}  X}^T(T_pX) = A_{ \operatorname {dim}  X}^T( \mathsf {pt} )?\)</li>
+</ol></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A good resource to reading about tangent cones is <span class="link local"><a href="eisenbud-0001.html" title=" [eisenbud-0001]">Eisenbud's </a><em><a href="eisenbud-0001.html" title=" [eisenbud-0001]">Commutative Algebra with a View Toward Algebraic Geometry</a></em></span>. The main chapter of interest is Chapter 5, and in section 5.4 it is proven that for
+    \(R = k[x_1,...,x_r]/J, ~ I = (x_1,...,x_r)\)
+    the tangent cone at the origin is \(\operatorname {in}_{I}(J)\). Using this let's now make some observations about the tangent cone of a distinguished point in a toric variety.
+</p>
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-647"><summary><header><h1>
+<span class="taxon">Remark. </span>Quick note on tangent space of a distinguished fixed point <a class="slug" href="ikm-0062.html">[ikm-0062]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\sigma \subset  N_{ \mathbb  R}\) be a strongly convex rational polyhedral cone with associated affine toric variety \(U_ \sigma\). Let \(\gamma _ \sigma\) be the <span class="link local"><a href="ikm-005Z.html" title=" [ikm-005Z]">distinguished point</a></span> of \(U_ \sigma\), the unique fixed point of the toric action on \(U_ \sigma\). Then it corresponds to the maximal ideal
+    \[\left \langle \chi ^m ~ \mid ~m \in  S_ \sigma   \setminus   \{ 0 \} \right \rangle \subseteq   \mathbb  C[S_ \sigma ].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The Zariski tangent space of any point \(p\) in a scheme \(X\) is defined 
+    \[T_pX =  \operatorname {Hom} _{k_p}( \mathfrak  m_p/ \mathfrak  m_p^2, k_p)\]
+    where \(k_p =  \mathcal  O_{X, x}/ \mathfrak  m_p\) is the residue field at \(p\). In the case of the unique fixed point \(x_ \sigma   \in  U_ \sigma\), we therefore get that
+    \[\operatorname {dim}  T_{x_ \sigma } = | \mathcal  H|\]
+    where \(\mathcal  H\) is the Hilbert basis of \(S_ \sigma\).
+</p>
+</div></details></section>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Use the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard toric setup</a></span>. Let \(X\) be an affine toric variety associated to the cone \(\sigma \subset  N\), and assume \(\sigma\) is full dimensional. Then there is a <span class="link local"><a href="ikm-005Z.html" title=" [ikm-005Z]">unique toric fixed point</a></span> which we will call \(p \in  X\). Let \(\mathfrak  p\) denote the maximal ideal corresponding to \(p\) and note that it is equal to \(\langle   \chi ^m ~ \mid ~  \chi   \in  S_ \sigma   \setminus   \{ 0 \} \rangle\).
+    <ul>
+<li>
+            The Zariski tangent space \(T_pX\) at \(p\) is \(\operatorname {Hom} _{ \mathbb  C}( \mathfrak  m/ \mathfrak  m^2,  \mathbb  C)\). As a scheme it is \(\mathbf {Spec}   \operatorname {Sym}   \mathfrak  m/ \mathfrak  m^2  \cong   \mathbb  A^s\) where \(s = | \mathcal  H|\) and \(\mathcal  H\) is the Hilbert basis of \(\sigma\). 
+        </li>
+        <li>
+            The <span class="link local"><em><a href="ikm-0051.html" title=" [ikm-0051]">tangent cone</a></em></span> of \(p\) is \[C_xX =  \mathbf {Spec} ( \operatorname {gr} _{ \mathfrak  m} \mathbb  C[S_ \sigma ]),\]
+            using the notation of Eisenbud. More usefully, if \(X =  \operatorname {Spec}   \mathbb  C[x_1,...,x_s]/J\), then \[C_xX = V( \operatorname {in} _{ \mathfrak  m}(J))  \hookrightarrow   \operatorname {Spec}   \mathbb  C[x_1,...,x_s] = T_xX.\]
+            That is, \(C_xX\) is given by the initial ideal of \(J\) with respect to \(\mathfrak  m\).
+        </li>
+</ul></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Observation: whenever \(X\) is an affine nonsingular toric variety with cone \(\sigma\) and fixed point \(x\), both the tangent space \(T_xX\) and the tangent cone \(C_xX\) are isomorphic to \(\mathbb  A^s\). In more generality, we get an embedding \(C_xX \hookrightarrow  T_xX =  \mathbb  A^s_{ \mathbb  C}\). 
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-649" open="open"><summary><header><h1>
+<span class="taxon">Example. </span> <a class="slug" href="unstable-355.html">[#355]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Consider \(N  \cong   \mathbb  Z^2\) and \(\sigma  = (e_1, e_1 + 2e_2 ).\) Then \(\sigma ^ \vee  =  \operatorname {Cone} (a = e_1^ \vee , b = e_2^ \vee , c = 2e_1^ \vee  - e_2^ \vee )\) with relation \(2a = b + c\), so \(X =  \mathbb  C[x,y,z]/(z^2 - xy)\). Then the tangent cone at the unique toric fixed point \(p\) is \(\operatorname {in} (z^2 - xy) = z^2 - xy\), so \(C_pX\) is exactly the toric variety \(X\) embedded in \(\mathbb  A^3\).
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Now suppose \(N  \cong   \mathbb  Z^2\) and \(\sigma  = (e_1, e_1 + de_2 )\) for \(d \geq  3\). Then \(\sigma ^ \vee  =  \operatorname {Cone} (a = e_1^ \vee , b = e_2^ \vee , c = de_1^ \vee  - e_2^ \vee )\) with relation \(da = b + c\), so \(X =  \mathbb  C[x,y,z]/(z^d - xy)\). Then the tangent cone at the unique toric fixed point \(p\) is \(\operatorname {in} (z^d - xy) = xy\), so \(C_pX\) is the toric variety \(xy = 0\) in \(\mathbb  A^3\).
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        How does this relate to the fan picture? In the first case the generators of \(S_ \sigma\) are all colinear, but they aren't for any other value of \(d\). It seems then that the tangent cone at \(p\) is somehow related to the monoid \(P\) generated by everything except the "outer edge" of the convex hull \(\operatorname {conv}( \mathcal  H)\).
+    </p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-655" open="open"><summary><header><h1>
+<span class="taxon"></span>Main point <a class="slug" href="unstable-356.html">[#356]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-651" open="open"><summary><header><h1>
+<span class="taxon"></span>Affine cone degree \(d\) <a class="slug" href="unstable-357.html">[#357]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Let's turn our attention now to localization. If \(X\) is an affine toric variety of dimension \(n\) with a single fixed point \(p\) whose tangent space is dimension \(m\), then part 5 from <span class="link local"><a href="ikm-004X.html" title=" [ikm-004X]">Proposition 17.4.4</a></span> in <span class="link local"><a href="andersonfulton-0001.html" title=" [andersonfulton-0001]">Anderson and Fulton</a></span> tells us
+            \[[X]^T =  \varepsilon ^T_p(X) \frown  [p]^T  \in  A^T_*(X).\]
+            The complexity is all hidden in the local class 
+            \[\varepsilon ^T_P(X) =  \frac { \eta _p^T(X)}{c_m^T(T_pX)} =  \frac {[C_pX]^T}{c_m^T(T_pX)} \in  A_*^T( \mathsf {pt} ) =  \Lambda .\]
+            How on earth do we compute \([C_pX]^T\)?
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            The class associated to the tangent cone is a class in \(A^T_n(T_pX)  \cong  A^{m - n}_T(T_pX)  \cong  A^{m - n}_T( \mathsf {pt} )\). The first isomorphism is Poincaré duality and the second follows from the fact that toric fixed points are isolated and hence degenerate. Let's look at an example.
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Take \(X\) to be the <span class="link local"><a href="ikm-0038.html" title=" [ikm-0038]">affine degree </a>\(d\)<a href="ikm-0038.html" title=" [ikm-0038]"> cone</a></span> associated to \(\sigma  =  \operatorname {Cone} (e_1, e_1 + de_2)\), i.e. the situation of the above example. We previously computed that
+            \[[X]^T =  \frac {d}{ \hbar _2(d \hbar _1 -  \hbar _2)} \iota _*[p]^T\]
+            where \(\hbar _i\) are the generators of \(\Lambda\) and \(\iota :X^T =  \{ p \}   \to  X\) is the inclusion. Pattern matching, \(\frac {d}{ \hbar _2(d \hbar _1 -  \hbar _2)}\) should be the local class \(\varepsilon _p^T(X)\), but the degree of the numerator and denominator are off: the denominator should be degree \(m = 3\) and the numerator degree \(m - n = 3 - 2 = 1\). Perhaps we can use Brion's relations to compute \([T_pX]\) and \([C_pX]\) as varieties inside \(T_pX\).
+        </p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-653" open="open"><summary><header><h1>
+<span class="taxon"></span>Attempting a calculation of \([C_pT]\) <a class="slug" href="unstable-358.html">[#358]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 15, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            To be super explicit, \(N =  \mathbb  Z^2\), \(\sigma  =  \operatorname {Cone} (e_1,e_1 + de_2)\), \(\sigma ^ \vee  =  \{ a=de_1^* - e_2^*, b=e_2^*, c=e_1^* \}\), \(x =  \chi ^a,\) \(y =  \chi ^b\), \(z =  \chi ^c\) and \(X =  \operatorname {Spec}   \mathbb  C[x,y,z]/(z^d - xy)\). Then \(p = (0,0,0)  \in  X\) is the unique toric fixed point, \(T_pX =  \operatorname {Spec}   \mathbb  C[x,y,z]\) and \(C_pX =  \operatorname {Spec}   \mathbb  C[x,y,z]/(xy)\). Below is the sketch of \(\sigma\) for \(d = 2\), but we will explicitly assume that \(d &gt; 2\) -- otherwise \(C_pX  \neq  V(xy)\), as noted in the above example.
+            
+ 
+  
+  <center><img src="resources/21c66bd5d9d42aeb307bae3683051517.svg"></center>
+ 
+
+            The torus \(T = ( \mathbb  C^*)^2\) acts on \(T_pX\) via the characters \(\chi ^a, \chi ^b, \chi ^c\). We can think of this action as factoring through the inclusion \(T  \to  ( \mathbb  C^*)^3\) defined \((u,v) \mapsto  (u^dv^{-1}, v, u)\), so that the action of \(T\) on \(T_pX\) in coordinates is
+            \[(u,v) \cdot  (x,y,z) = (u^dv^{-1}x, vy, uz).\]
+            The top Chern class \(c_3(T_pX)\) is the product of the first Chern classes of the line bundles determined by the characters \(\chi ^a,  \chi ^b, \chi ^c\):
+            \[c_3(T_pX) = c_1( \mathbb  C_{ \chi ^a}) \cdot  c_1( \mathbb  C_{ \chi ^b}) \cdot  c_1( \mathbb  C_{ \chi ^c}) = (d \hbar _1 -  \hbar _2) \cdot  ( \hbar _2) \cdot  ( \hbar _1)  \in   \Lambda  =  \mathbb  Z[ \hbar _1, \hbar _2].\]
+            This gives us the denominator of \(\varepsilon _pX\), and it is degree \(3\) as expected.
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            At this point we can guess what \([C_pX] \in  A^T_2(T_pX)\) must be: working backwards, it ought to be
+            \[[C_pX] = d \cdot \hbar _1\]
+            so that
+            \[                  \varepsilon _p^T(X) =  \frac {[C_pX]}{c_3(T_pX)} =  \frac {d \hbar _1}{(d \hbar _1 -  \hbar _2) \hbar _1 \hbar _2} =  \frac {d}{(d \hbar _1 -  \hbar _2) \hbar _2}             \]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Now let's try and compute \([C_pX]\) in \(T_pX\) using <span class="link local"><a href="ikm-0036.html" title=" [ikm-0036]">Brion's generators and relations</a></span>. The invariant irreducible subvarieties of \(C_pX\) are
+            <ol>
+<li>
+                    the coordinate planes \(H_x\) and \(H_y\) given by \(x = 0\) and \(y = 0\) respectively
+                </li>
+                <li>
+                    the coordinate lines \(\ell _{x} = V(y=0,z=0)\), \(\ell _y = V(x=0,z=0)\) and \(\ell _z = H_x  \cap  H_y\)</li>
+                <li>
+                    the origin \(p\).
+                </li>
+</ol>
+            Brion tells us that these generate \(A_*^T(C_pX)\). However, at this point we have a problem – \(C_pX\) has two components, so shouldn't we have that \([C_pX] = [H_x] + [H_y]\) in \(A_*^T(T_pX)\)?
+        </p>
+</div></details></section>
+</div></details></section>
+</div></details></section><section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Hilbert basis of a cone <a class="slug" href="ikm-005X.html">[ikm-005X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We use the standard <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">toric setup</a></span>. Let \(\sigma \subseteq  N_ \mathbb  R\) be a strongly convex rational polyhedral cone of maximal dimension and let \(S_ \sigma  =  \sigma ^ \vee   \cap  M\). We say that \(m \in  S_ \sigma\) is <em>irreducible</em> if whenever \(m = m' + m''\) for some \(m',m'' \in  S_ \sigma\) either \(m'=0\) or \(m'' = 0\). Then
+    \[\mathcal  H =  \{ m  \in  S_ \sigma  ~ \mid ~ m \text { is irreducible} \}\]
+    has the following properties:
+    <ol>
+<li>\(\mathcal  H\) is finite and generates \(S_ \sigma\) as a monoid/semigroup</li>
+        <li>\(\mathcal  H\) contains the <span class="link local"><a href="ikm-005Y.html" title=" [ikm-005Y]">ray generators</a></span> of the edges of \(\sigma ^ \vee\)</li>
+        <li>\(\mathcal  H\) is the minimal generating set of \(S_ \sigma\) with respect to inclusion.</li>
+</ol>
+    We call \(\mathcal  H\) a <em>Hilbert basis</em> of \(S_ \sigma\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-944" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-254.html">[#254]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<p>
+            We first argue that every element of \(\sigma ^ \vee\) can be written as a sum of irreducibles. First, recall that by strong convexity of \(\sigma ^ \vee\) there exists a \(u \in   \sigma   \cap  N\) such that for all \(m \in   \sigma ^ \vee   \setminus   \{ 0 \}\), \(\langle  m, u \rangle   \in   \mathbb  N \setminus   \{ 0 \}\).
+        </p>
+        <p>
+            Now suppose \(m \in  S_ \sigma\) is not irreducible and can therefore be written \(m = m' + m''\) for some \(m',m'' \in  S_ \sigma\). Then
+            \[\langle  m, u \rangle  =  \langle  m', u \rangle  +  \langle  m'', u \rangle\]
+            with
+            \[0 &lt;  \langle  m', u \rangle  &lt;  \langle  m, u \rangle  ~ \text { and }~ 0 &lt;  \langle  m'', u \rangle  &lt;  \langle  m, u \rangle .\]
+            Inducting on \(\langle  m, u \rangle\), we see that every element of \(S_ \sigma\) is a sum of irreducible elements, and hence \(\mathcal  H\) generates \(S_ \sigma\).
+        </p>
+        <p>
+            By <span class="link local"><a href="ikm-0022.html" title=" [ikm-0022]">Gordon's Lemma</a></span> there exists a finite generating set for \(S_ \sigma\). We have just shown every element in \(S_ \sigma\) is a sum of irreducibles, hence \(\mathcal  H\) must also be finite. This proves the first claim.
+        </p>
+</li>
+    <li><p>
+            Suppose that \(v \in  S_ \sigma\) is not irreducible so that \(v = m' + m''\) for some other points \(m', m'' \in  S_ \sigma\). Then either \(v\) lies on a extremal ray of \(\sigma\) but isn't the ray generator, or it lives on the relative interior of the cone \(\operatorname {Cone} (m', m'')\) and thus doesn't lie on an extremal ray of \(\sigma\). We conclude that the ray generators of \(\sigma\) are irreducible and hence are elements of \(\mathcal  H\).
+        </p></li>
+    <li><p>
+            Clearly any generating set of \(S_ \sigma\) must contain the irreducible elements, since they aren't nonnegative integer sums of other elements in \(S_ \sigma\) by definition. Thus the final claim follows from the first.
+        </p></li>
+</ol>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Rational cones and ray generators <a class="slug" href="ikm-005Y.html">[ikm-005Y]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Assume the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard toric lattice setup</a></span>. A cone \(\sigma   \subseteq  N_ \mathbb  R\) is said to be <em>rational</em> if there exists a finite set \(T \subset  N\) such that \(\sigma  =  \operatorname {Cone} (T)\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(\sigma\) is rational and strongly convex, then every edge \(\rho\) of \(\sigma\) is a ray, and there is a unique element \(u_ \rho   \in   \rho   \cap  N\) such that \(u_ \rho\) generates \(\rho\). We call \(u_ \rho\) a <em>ray generator</em> of \(\sigma\), or sometimes a \(primal generator of the extremal ray  \sigma\). Since \(\sigma\) is generated as a cone by its edges, it is clear that it is generated by its ray generators.
+</p>
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Distinguished point of an affine toric variety <a class="slug" href="ikm-002E.html">[ikm-002E]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N\), \(M\), \(N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard lattice setup</a></span>. For any cone \(\sigma\) in \(N\), the <em>distinguished point</em> of \(\sigma\) is the point \(x_ \sigma   \in  X_ \sigma\) given by the semigroup homomorphism
+    \[         M \cap   \sigma ^ \vee  = S \to   \mathbb  C, ~ u \mapsto            \begin {cases}             1 &amp; u  \in   \sigma ^ \perp   \\              0 &amp;  \text {otherwise}          \end {cases}.     \]</p></div></details></section><section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Faces of a rational convex polyhedral cone <a class="slug" href="ikm-0023.html">[ikm-0023]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N,M,N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">the lattice setup for toric varieties</a></span>. Let \(\sigma\) be a rational convex polyhedral cone and let \(u\) be in \(S_ \sigma  =  \sigma ^ \cap  M\). Then \(\tau  =  \sigma   \cap  u^ \perp\) is a rational convex polyhedral cone. All face of \(\sigma\) have this form, and
+    \[S_ \tau  = S_ \sigma  ~+~  \mathbb  Z_{ \geq  0} \cdot  (-u).\]</p></div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Gordon's lemma <a class="slug" href="ikm-0022.html">[ikm-0022]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N,M,N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">the lattice setup for toric varieties</a></span>. If \(\sigma\) is a rational convex polyhedral cone then \(S_ \sigma  =  \sigma ^ \vee   \cap  M\) is a finitely generated semigroup.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1071" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-339.html">[#339]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that \(\sigma ^ \vee\) is a rational polyhedral cone. By rationality there exists some set \(T \subset  M\) such that \(\sigma ^ \vee  =  \operatorname {Cone} (T)\), and because \(\sigma ^ \vee\) is polyhedral this set can be assumed to be finite (for example, take \(T\) to be the collection of all primal rays of the extremal edges of \(\sigma ^ \vee\)).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Define \(K =  \{ \sum _{m \in  T} \delta _m m ~ \mid ~ 0  \leq   \delta _m &lt; 1 \}\). This is a bounded region of \(M_{ \mathbb  R}\) and hence \(K \cap  M\) is finite since \(M \cong   \mathbb  Z^n\). Note that \(T \cup  (K \cap  M)  \subseteq  S_ \sigma\). We now prove that this generates \(S_ \sigma\) as an affine semigroup/monoid.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        To see this, fix \(w \in  S_ \sigma\) and write \(w =  \sum _{m \in  T} \lambda _mm\) for \(\lambda _m  \geq  0\). Then \(\lambda _m =  \lfloor   \lambda _m \rfloor  +  \delta _m\) for some \(0  \leq   \delta _m &lt; 1\), hence
+        \[w =  \sum _{m \in  T}  \lfloor  lambda_m \rfloot  m ~+~  \sum _{m \in  T}  \delta _m m.\]
+        The second sum is in \(K \cap  M\) since it is equal to \(w -  \sum _{m \in  T}  \lfloor  lambda_m \rfloot  m\), and hence \(w\) is a nonnegative integer linear combination of elements in \(T \cup  (K \cap  M)\).
+    </p>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Convention"><details><summary><header><h1>
+<span class="taxon">Convention. </span>Variety conventions in toric geometry <a class="slug" href="ikm-001Y.html">[ikm-001Y]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Any finitely generated commutative \(\mathbb  C\)-algebra \(A\) determines a complex affine variety, denoted \(\operatorname {Spec}  A\). If generators of \(A\) are chosen, then this presents \(A\) as \(\mathbb  C[X_1,...,X_m]/I\) where \(I\) is an ideal. Then \(\operatorname {Spec} (A)\) can be identified with the subvariety \(V(I)\) of affine space \(\mathbb  C^m\) of common zeros of the polynomials in \(I\), but it is often convenient to use descriptions that are independent of coordinates.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In toric geometry, \(A\) will be a domain and hence \(\operatorname {Spec} (A)\) will be an irreducible vareity. When we refer to a <em>point</em> of \(\operatorname {Spec} (A)\), we mean a <em>closed point</em> corresponding to a maximal ideal unless otherwise specified. Any homomorphism \(A \to  B\) of \(\mathbb  C\)-algebras determines a morphism \(\operatorname {Spec} (B)  \to   \operatorname {Spec} (A)\), and in particular, the closed points of \(A\) are precisely the images of maps \(\operatorname {Spec}   \mathbb  C  \to   \mathbb  A\) and are thus in bijection with \(\mathbb  C\)-algebra homomorphisms \(A  \to   \mathbb  C\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For \(A =  \mathbb  C[S]\) constructed from a semigroup \(S\), this correspondence goes further: \[          \begin {align*}              \text {closed points in }  \operatorname {Spec}  A &amp; \leftrightarrow   \text {morphisms} ~  \operatorname {Spec}   \mathbb  C  \to   \operatorname {Spec}  A \\              &amp; \leftrightarrow   \mathbb  C \text {-algebra homomorphisms } ~A \to   \mathbb  C  \\              &amp; \leftrightarrow   \text {semigroup homomorphisms } ~S \to   \mathbb  C =  \mathbb  C^* \cup   \{ 0 \}           \end {align*}     \]
+    where \(\mathbb  C\) is regarded as an abelian semigroup under multiplication. We will therefore commonly use the identification
+    \[\operatorname {MaxSpec}   \mathbb  C[S] =  \operatorname {Hom} _{ \textsf {sg}}(S, \mathbb  C)\].
+    Under this identification, for a semigroup homomorphism \(x:S \to   \mathbb  C\) and \(u \in  S\) the value of the corresponding function \(\chi ^u \in   \mathbb  C[S]\) at the corresponding point of \(\operatorname {MaxSpec}   \mathbb  C[S]\) is the image of \(u\) by the map \(x\), that is,
+    \[\chi ^u(x) = x(u)  \in   \mathbb  C.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Using the usual <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">lattice setup for toric varieties</a></span>, when \(S = S_ \sigma  =  \sigma ^ \vee   \cap  M\) arises from a strongly convex rational polyhedral cone \(\sigma\), we set \(A_ \sigma  =  \mathbb  C[S_ \sigma ]\) and by
+    \(         U_ \sigma  =  \operatorname {Spec}   \mathbb  C[S_ \sigma ] =  \operatorname {Spec}  A_ \sigma      \)
+    we denote the corresponding <span class="link local"><a href="ikm-001O.html" title=" [ikm-001O]">affine toric variety</a></span>.
+</p>
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Convex polyhedral cone <a class="slug" href="ikm-001Z.html">[ikm-001Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N\), \(M\), \(N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard lattice setup</a></span>. A <em>convex polyhedral cone</em> in \(N_{ \mathbb  R}\) is a set
+    \[\sigma  =  \{ r_1v_1 + ... + r_sv_s  \in  V : r_i \geq  0 \}  =  \operatorname {span}(v_1,...,v_s)_{ \mathbb  R_{ \geq  0}}\]
+    generated by any set of vectors in \(v_1,...,v_s\) in \(N_ \mathbb  R\). <em>Convex</em> refers to the fact that \(\sigma\) is necessarily convex, <em>polyhedral</em> refers to the fact that \(\sigma\) is finitely generated.
+    <ol>
+<li>
+            The <em>dual cone</em> is the set
+            \[\sigma ^ \vee  =  \{ u  \in  M_{ \mathbb  R} ~ \mid ~  \langle  u,v \rangle   \geq  0 ~ \text { for all } v \in   \sigma \} .\]
+            It is a convex polyhedral cone in \(M_{ \mathbb  R}\) (a fact known as Farkas' Theorem).
+        </li>
+        <li>
+            The <em>dimension</em> of \(\sigma\) is the dimension of the linear space \[\mathbb  R \cdot   \sigma  =  \sigma  + (- \sigma )\] spanned by \(\sigma\).
+        </li>
+        <li>
+            A <em>face</em> of \(\sigma\) is the intersection of \(\sigma\) with any supporting hyperplane: \[\tau  =  \sigma   \cap  u^ \perp  =  \{ v  \in   \sigma  ~ \mid ~  \langle  u, v \rangle  = 0 \}\] for some \(u \in   \sigma ^ \vee\). A cone is regarded as a face of itself while all others are called <em>proper</em> faces.
+        </li>
+        <li>
+            A <em>facet</em> is a face of codimension 1.
+        </li>
+        <li>
+            Given a face \(\tau\) of \(\sigma\), we define
+            \[                  \begin {align*}                      \tau ^ \perp  &amp;=  \{ m  \in  M_{ \mathbb  R} ~|~  \langle  m, u \rangle  = 0,  \text { ~ for all ~} u \in   \tau \}   \\                       \tau ^* &amp;=  \{ m  \in   \sigma ^ \vee  ~|~  \langle  m, u \rangle  = 0,  \text { ~ for all ~} u \in   \tau \}   \\                      &amp;=  \sigma ^ \vee   \cap   \tau ^ \perp .                  \end {align*}             \]</li>
+        <li>
+            The cone \(\sigma\) is said to be <em>rational</em> if its generators can be taken from \(N\).
+        </li>
+        <li>
+            We say that \(\sigma\) is <em>strictly convex</em> if it does not contain an affine one dimensional subspace of \(N_{ \mathbb  R}\)</li>
+        <li>
+            A <em>rational strictly convex polyhedral cone</em> is abbreviated rscpc.
+        </li>
+</ol>
+    The <span class="link local"><a href="ikm-0020.html" title=" [ikm-0020]">duality theorem</a></span> yields many of the basic properties of polyhedral cones. This definition comes from <span class="link local"><a href="fulton-0001.html" title=" [fulton-0001]">Introduction to toric varieties</a></span>.
+</p></div></details></section><section class="block" data-taxon="Theorem"><details><summary><header><h1>
+<span class="taxon">Theorem. </span>Duality theorem for convex polyhedral cones <a class="slug" href="ikm-0020.html">[ikm-0020]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 22, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(N\), \(M\), \(N_{ \mathbb  R}\) and \(M_{ \mathbb  R}\) be as in the <span class="link local"><a href="ikm-001X.html" title=" [ikm-001X]">standard lattice setup</a></span>. If \(\sigma\) is a <span class="link local"><a href="ikm-001Z.html" title=" [ikm-001Z]">convex polyhedral cone</a></span> then there is some \(u_0  \in   \sigma ^ \vee\) with \(\langle  u_0, v_0 \rangle  &lt; 0\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Immediate consequences:
+    <ol>
+<li>\(( \sigma ^ \vee )^ \vee  =  \sigma .\) This is often referred to as the duality theorem rather than the above statement.
+        </li>
+        <li>
+<em>Any face of a convex polyhedral cone is itself a polyhedral cone.</em> Indeed, \(\sigma \cap  u^ \perp\) is generated by those vectors \(v_i\) in the generating set of \(\sigma\) for which \(\langle  u, v_j \rangle  = 0\). This implies that <em>a cone has only finitely many faces</em>.
+        </li>
+        <li>
+<em>Any intersection of faces is also a face</em>.
+        </li>
+        <li><em>Any face of a face is a face.</em></li>
+        <li><em>Any proper face is contained in some facet</em></li>
+        <li><em>Any proper face is the intersection of all facets containing it.</em></li>
+        <li>
+            The topological boundary of a cone that spans \(V\) is the union of its proper faces (or facets).
+        </li>
+        <li>
+            If \(\sigma\) spans \(N_{ \mathbb  R}\) and \(\sigma \neq  N_{ \mathbb  R}\) then \(\sigma\) is the intersection of the half-spaces \[H_ \tau  =  \{ v  \in  N_{ \mathbb  R} ~|~  \langle  u_ \tau , v \rangle   \geq  0 \} ,\] as \(\tau\) ranges over the facets of \(\sigma\).
+        </li>
+        <li><em>The dual of a convex cone is a conex polyhedral cone.</em></li>
+</ol></p>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Note"><details><summary><header><h1>
+<span class="taxon">Note. </span>The character and cocharacter lattice of an algebraic torus <a class="slug" href="ikm-005N.html">[ikm-005N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    These notes are intended as a sort of "cheat sheet" to the character and cocharacter lattice of an algebraic torus. In particular I want to highlight that these objects really are intrinsic to the torus and aren't "copies of \(\mathbb  Z^n\) that appear from thin air. We start by defining algebraic tori:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-928" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Algebraic torus <a class="slug" href="ikm-005O.html">[ikm-005O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be a field. The multiplicative group scheme \(\mathbb  G_m\) is the affine scheme defined by \(xy - 1\) in \(\mathbb  A^2\) with the natural group structure. It's \(k\)-points can be identified with \(k^ \times  = k \setminus   \{ 0 \}\) via projection to an axis; similarly, its \(\ell\)-rational points over any extension \(\ell  / k\) are \(\ell ^ \times\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An <em>algebraic torus</em> over \(k\) is any algebraic group \(T\) which becomes isomorphic to finitely many products of copies of \(\mathbb  G_m\) over some finite extension of \(k\). Over \(\mathbb  C\), all algebraic tori are isomorphic to \(( \mathbb  C^ \times )^n\) for some \(n\).
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We now work exclusively over an algebraically closed field \(k\) of characteristic \(0\); i.e. \(\mathbb  C\) by the Lefschetz principle.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-930" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The character lattice <a class="slug" href="ikm-005P.html">[ikm-005P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T = ( \mathbb  C^ \times )^n\) be an algebraic torus over \(\mathbb  C\). The <em>character lattice</em> is the group \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T,  \mathbb  C^ \times )\); <span class="link local"><a href="ikm-000D.html" title=" [ikm-000D]">as is stated here</a></span>. 
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We additionally note that \(M\) is precisely the set of monomials in \(\mathbb  C[T] =  \mathbb  C[x_1^{pm},...,x_n^{ \pm }]\), the coordinate ring of \(T\). Indeed, every element \(\chi   \in  M\) must be a homomorphism of groups and a regular map of varieties. The latter requires that \(\chi\) be given coordinatewise by polynomial maps and the latter that \(\chi\) be a monomial. We often write elements of \(M\) as \(\chi ^ \alpha\) for this reason.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-932" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The cocharacter lattice of an algebraic torus <a class="slug" href="ikm-005Q.html">[ikm-005Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>cocharacter lattice</em> of the algebraic torus \(T = ( \mathbb  C^ \times )^n\) is the set of one-paramter subgroups \(N =  \operatorname {Hom} _{ \mathsf {alg-grp} }( \mathbb  C^ \times , T)\). It has a <span class="link local"><a href="ikm-005S.html" title=" [ikm-005S]">perfect pairing</a></span> with the character lattice \(M\) and is therefore naturally isomorphic to its dual \(\operatorname {Hom} _{ \mathbb  Z}(M, \mathbb  Z)\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-934" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Character and cocharacter lattice of a torus are both \(\mathbb  Z^n\) <a class="slug" href="ikm-005R.html">[ikm-005R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <span class="link local"><a href="ikm-005P.html" title=" [ikm-005P]">character lattice</a></span> and <span class="link local"><a href="ikm-005Q.html" title=" [ikm-005Q]">cocharacter lattice</a></span> of the algebraic torus \(T = ( \mathbb  C^ \times )^n\) can both be identified with \(\mathbb  Z^n\). Elements of \(M\) are precisely the monomials of \(\mathbb  C[T] =  \mathbb  C[x_1^{ \pm },...,x_n^{ \pm }]\) and hence we have an identification \(M \cong   \mathbb  Z^n\) via
+    \[x_1^{ \alpha _1} \cdot  ... \cdot  x_n^{ \alpha _n}  \mapsto  ( \alpha _1,..., \alpha _n) \in   \mathbb  Z\]
+    or in multinomial notation
+    \[x^ \alpha   \mapsto   \alpha .\]
+    Similarly, every one paramter subgroup \(\lambda   \in  N\) is a regular map \(\mathbb  C^ \times   \to  T\) and is hence given coordinatewise by \(t \mapsto  (f_1(t),...,f_n(t))\) for some polynomials \(f_i \in   \mathbb  C[t^ \pm ]\). Requiring this map to be a group homomorphism necessitates that each \(f_i\) be a monomial, hence this map takes the form
+    \[\varphi _ \beta :t \mapsto  (t^{ \beta _1},...,t^{ \beta _n})\]
+    for some \(\beta \in   \mathbb  Z\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-936" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Perfect pairing between the character and cocharacter lattice <a class="slug" href="ikm-005S.html">[ikm-005S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an <span class="link local"><a href="ikm-005O.html" title=" [ikm-005O]">algebraic torus over </a>\(T\)</span> and \(M\) and \(N\) its <span class="link local"><a href="ikm-005P.html" title=" [ikm-005P]">character</a></span> and <span class="link local"><a href="ikm-005Q.html" title=" [ikm-005Q]">cocharacter</a></span> lattices respectively.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    There exists a perfect pairing \[\langle \cdot , \cdot \rangle :N \times  M \to   \mathbb  Z\] of \(N\) and \(M\). Recall that every element of \(M\) is a morphism of algebraic groups \(T \to   \mathbb  C^ \times\) which can be written as a monomial \(\chi ^ \alpha\) and that every element of \(N\) is a map \(\varphi _ \beta : \mathbb  C^ \times   \to  T\) given coordinate-wise by \(t \mapsto  (t^{ \beta _1},...,t^{ \beta _n})\). Composition then gives us a map \(\mathbb  C^* \to   \mathbb  C^*\), which is an integer under the identification \(\operatorname {Hom} _{ \mathsf {alg-grp} }( \mathbb  C^ \times ,  \mathbb  C^ \times ) \cong   \mathbb  Z\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In coordinates, it is clear that this is simply the dot product:
+    \[\langle   \varphi _ \beta ,  \chi ^ \alpha \rangle  =  \chi ^ \alpha \circ \varphi _ \beta  =  \chi ^ \alpha (t^{ \alpha _1},...,t^{ \alpha _n}) = t^{alpha_1 \beta _1 + ... +  \alpha _n \beta _n}.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We can also interpret this geometrically: the map \(\chi _ \alpha \circ   \varphi _ \alpha\) is a rational map on \(\mathbb  C\), and the integer \(\langle   \chi ^ \alpha ,  \varphi _ \beta \rangle\) is its order of vanishing at \(0\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Finally, the map \(\varphi _ \alpha   \mapsto   \langle   \varphi _ \alpha , - \rangle\) gives us an isomorphism \(N \to   \operatorname {Hom} _{ \grp }(M, \mathbb  Z)  \cong \mathbb  Z^n\), and thus this is a perfect pairing and we are vindicated in calling \(N\) the "dual of \(M\)".
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-938" open="open"><summary><header><h1>
+<span class="taxon">Remark. </span>Roles of \(M\) and \(N\) in the construction of toric varieties <a class="slug" href="unstable-262.html">[#262]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 10, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        I'd now like to highlight the roles of \(M\) and \(N\) in the construction of affine toric varieties. It is affine semigroups/monoids contained in the character lattice \(M\), not \(N\), that give us toric varieties. Indeed, given any monoid  \(P\) in \(M\), we can build \(U_P =  \operatorname {Spec}   \mathbb  C[P]\) in which sits the torus \(T\). The <span class="link local"><a href="ikm-002F.html" title=" [ikm-002F]">closed points</a></span> are easy to describe; they are <span class="link local"><a href="ikm-005T.html" title=" [ikm-005T]">morphisms of monoids</a></span> from \(P\) to \(\mathbb  C\) where \[\mathbb  C =  \mathbb  C^{ \times }  \cup   \{ 0 \}\] is regarded as a monoid under multiplication. However, \(U_P\), constructed in this way, is not necessarily normal since \(P\) is not necessarily saturated.
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Associated to the monoid \(P \subset  M\) is a <em>cone</em> \(\sigma _P \in  N\) defined
+        \[\sigma _P =  \{ n \in  N ~ \mid ~  \langle  n, m \rangle   \geq  0  \text { for all } m \in  P \} .\]
+        We can then dualize this to get back something in \(M\); setting \(\sigma  =  \sigma _P\) we get
+        \[\sigma ^ \vee  =  \{ m  \in  M ~ \mid ~  \langle  n, m \rangle   \geq  0  \text { for all } n  \in   \sigma \} .\]
+        However, \(\sigma ^ \vee\) is saturated: if \(k  \in   \mathbb  N  \setminus   \{ 0 \}\) and \(m \in  M\), then
+        \[\langle  n, km \rangle   \geq   \implies  k \langle  n, m \rangle   \geq  0  \implies   \langle  n, m \rangle   \geq  0.\]
+        So by starting with cones in \(N\) rather than arbitrary monoids in \(M\), we ensure that the varieties we construct are normal. The words "rational polyhedral" attached to the front of "cone" then ensure that our cone is finitely generated (polyhedral) by elements of the lattice \(N\) (rational).
+    </p>
+</div></details></section>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Order of a rational function vanishes at all but finitely many subvarieties</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-2448" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Order of a rational function vanishes at all but finitely many subvarieties <a class="slug" href="ikm-003Z.html">[ikm-003Z]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a variety in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">intersection theory</a></span> and \(r \in  K(X)^*\) a rational function. Then the <span class="link local"><a href="ikm-003W.html" title=" [ikm-003W]">order of </a>\(r\)<a href="ikm-003W.html" title=" [ikm-003W]"> on </a>\(V\)</span> a closed codimension 1 subvariety of \(X\) is \(0\) for all but finitely many choices of \(V\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2326" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-292.html">[#292]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        First note that varieties are assumed irreducible, and hence the sheaf of total quotient rings of \(X\) is the constant sheaf \(K^* =  \mathcal  O_{ \eta , X}\) where \(\eta\) is the generic point of \(X\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Choose a rational function \(r \in  K^*\) and let \(U =  \operatorname {Spec}  (A)\) be an open affine of \(X\) on which \(r\) is regular. Indeed, such a \(U\) must exist: \(r\) is represented by some pair \((U,f)\) where \(f \in   \mathcal  O_X(U)\), \(\eta \in  U\) and \(f_ \eta  = r\). We can then find an affine open \(V\) with a distinguished open in the intersection \(V \cap  U\). 
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Since \(U\) is nonempty, \(Z = X  \setminus  U\) is a proper closed subset of \(X\). If it is codimension \(2\) then \(f\) it contains no codimension 1 subvarieties of \(X\). If it is codimension \(1\), then any codimension \(1\) subvariety of \(X\) contained in \(Z\) is an irreducible component of \(Z\). Varieties are noetherian <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">according to our conventions</a></span>, hence \(Z\) is noetherian and hence <span class="link local"><a href="ikm-0034.html" title=" [ikm-0034]">has finitely many irreducible components</a></span>. All codimension 1 subvarieties of \(X\) upon which \(r\) has a negative order of vanishing are contained in \(Z\), hence \(\operatorname {ord} _W(r) &lt; 0\) for only finitely many codimension 1 subvarieties \(W\). Running this same argument for \(r^{-1}\) shows that \(\operatorname {ord} _W(r) &gt; 0\) for only finitely many \(W\) as well.
+    </p>
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Chow cycles, chow groups and rational equivalence <a class="slug" href="ikm-003X.html">[ikm-003X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be an algebraic scheme in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">intersection theory</a></span>. A <em>\(k\)-cycle</em> on \(X\) is a finite formal sum
+    \[\sum _{n_i}[V_i]\]
+    where \(V_i\) are \(k\)-dimensional subvarieties of \(X\) and the \(n_i\) are integers. The group of \(k\)-cycles on \(X\) is denoted \(Z_kX\) and is a free-abelian group on the \(k\)-dimensional subvarieties of \(X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For any \((k+1)\)-dimensional subvariety \(W\) of \(X\) and any rational function \(r \in  K(W)^*\) on \(W\), we define \([ \operatorname {div} (r)]\) on \(X\) by
+    \[[ \operatorname {div} (r)] =  \sum   \operatorname {ord} _V(r)[V],\]
+    where the sum is taken over all dimension \(k\) subvarities of \(W\). <span class="link local"><a href="ikm-003Z.html" title=" [ikm-003Z]">Since </a>\(\operatorname {ord} _V(r) = 0\)<a href="ikm-003Z.html" title=" [ikm-003Z]"> except at finitely many </a>\(V\)</span>, this is a well-defined \(k\)-cycle. We call such a \(k\)-cycle a <em>rational \(k\)-cycle</em>, and we say that some other \(k\)-cycle \(\alpha \in  Z_kX\) is <em>rationally equivalent to \(0\)</em> if there exist finitely many dimension \((k+1)\)-subvarieties \(W_i\) and rational functions \(r_i  \in  K(W_i)^*\) such that
+    \[\alpha  =  \sum  [ \operatorname {div}  (r_i)].\]
+    Since \([ \operatorname {div} (r^-1)] = -[ \operatorname {div} (r)]\), the set \(\operatorname {Rat} _k X\)of \(k\)-cycles rationally equivalent to \(0\) form a subgroup of \(Z_k X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Note that there is <span class="link local"><a href="ikm-003Y.html" title=" [ikm-003Y]">another definition of rational equivalence</a></span> which makes use of proper pushforwards.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>\(k\)-th Chow group</em>, or alternatively, the <em>group of \(k\)-cycles modulo rational equivalence on \(X\)</em> is defined to be
+    \(A_k X = Z_k X /  \operatorname {Rat} _k X.\)
+    We also define
+    \[Z_*X =  \bigoplus _{k=1}^{ \operatorname {dim}  X}Z_k X , \hspace {1cm} A_*X =  \bigoplus _{k=1}^{ \operatorname {dim}  X}A_k X,\]and we call an element \(\alpha   \in  A_* X\) a <em>Chow cycle</em> or simply a <em>cycle</em> on \(X\).
+</p>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Conventions of intersection theory in Fulton <a class="slug" href="ikm-003U.html">[ikm-003U]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We adopt the following conventions in intersection theory:
+    <ul>
+<li>
+            A <em>scheme</em> is an algebraic scheme over a field.
+        </li>
+        <li>
+            A <em>variety</em> is a reduced and irreducible scheme.
+        </li>
+        <li>
+            A <em>point</em> in a scheme is always a closed point unless otherwise specified.
+        </li>
+        <li>
+            A <em>subvariety</em> of a scheme is a closed subscheme which is a variety.
+        </li>
+        <li>
+            The <em>local ring</em> of a scheme \(X\) along a subvariety \(V\) is denoted \(\mathcal  O_{X,V}\) or \(\mathcal  O_{V,X}\) (authors flip the notation). It is the local ring of the generic point of \(V\). The maximal ideal of this ring is denoted \(\mathfrak  m_{V,X}\).
+        </li>
+        <li>
+            A <em>flat morphism</em> \(f:X \to  Y\) of schemes is always assumed to have relative dimension \(n\) for some integer \(n\) (i.e. for each \(y  \in  Y\) the scheme theoretic fiber \(X_y\) has dimension \(n\)).
+        </li>
+</ul></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Important notes:
+    <ul>
+<li>
+            It is important that we allow ambient varieties to have singularities; the construction of intersection cycles will involve blowing up at singularities of subschemes, even on nonsingular varieties.
+        </li>
+        <li>
+            Although little is lost if all schemes are assumed to be varieties over algebraically closed fields, we must consider arbitrary closed subschemes; in other words, the defining ideals must be remembered and not only up to radical.
+        </li>
+        <li>
+            An algebraic scheme over a field \(k\) is a scheme \(X\) over \(\operatorname {Spec}  k\) so that the structure morphism is of finite type. In particular, this means that an algebraic scheme is noetherian.
+        </li>
+</ul></p>
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Order of vanishing along a variety <a class="slug" href="ikm-003W.html">[ikm-003W]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a variety and \(V\) a codimension 1 subvarity of \(X\) in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">intersection thoery</a></span>. Set \(A =  \mathcal  O_{V,X}\) and let \(r  \in  A\) be a rational function which is regular on \(V\). We define the <em>order of \(r\) along \(V\)</em> to be the length of the \(A\)-module \(A/(r)\):
+    \[\operatorname {ord} _V(r) = l_A(A/(r)).\]
+    For an arbitrary rational function \(f =  \frac {r}{s}  \in  ( \operatorname {Frac}  A)^* = K(X^*)\) we then have
+    \[\operatorname {ord} _V(f) =  \operatorname {ord} _V(r) -  \operatorname {ord} _V(s).\]</p></div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Noetherian topological spaces have finitely many irreducible components <a class="slug" href="ikm-0034.html">[ikm-0034]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a Noetherian topological space, that is, suppose that every descending chain \(Z_0 \supset  Z_1  \supset  Z_2  \supset ...\) of closed subsets in \(X\) eventually stabilizes. Then \(X\) has finitely many irreducible components.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-2322" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-332.html">[#332]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 17, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    See <a class="link local" href="ikm-0033.html">Lemma [ikm-0033]</a>.
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>

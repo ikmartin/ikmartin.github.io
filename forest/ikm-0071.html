@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>The functor of points of affine space</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-446" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>The functor of points of affine space <a class="slug" href="ikm-0071.html">[ikm-0071]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">September 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  Let \(n \geq  0\) and consider the <span class="link local"><a href="ikm-002N.html" title=" [ikm-002N]">functor of points</a></span> determined by \(\mathbb  A^n =  \mathbb  Z[T_1,...,T_n]\). Any map \(T \to   \mathbb  A^n\) is <span class="link local"><a href="ikm-0076.html" title=" [ikm-0076]">uniquely determined by the induced map on global sections</a></span>, hence
+  \[\mathbb  A^n(T) =  \operatorname {Hom} _{ \mathsf { Sch } }(T,  \mathbb  A^n) =  \operatorname {Hom} _{ \mathsf { Ring } }( \mathbb  Z[T_1,...,T_n],  \Gamma (T,  \mathcal  O_T)) =  \Gamma (T,  \mathcal  O_T)^n,\]
+  where the last identification sends a homomorphism \(\varphi : \mathbb  Z[T_1,...,T_n] \to   \Gamma (T,  \mathcal  O_T)\) to \(( \varphi (T_1), ..., \varphi (T_n)).\)</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">In particular, if \(T =  \operatorname {Spec}  R\), then \(\mathbb  A^n(T) = R^n\).</p>
+</div></details></section><footer><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Morphisms into affine schemes <a class="slug" href="ikm-0076.html">[ikm-0076]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">September 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  [<span class="link local"><a href="gortzwedhorn-0001.html" title=" [gortzwedhorn-0001]">Görtz and Wedhorn I</a></span>, pg 69] Let \((X, \mathcal  O_X)\) be a locally ringed space, \(Y =  \operatorname {Spec}  A\) an affine scheme. Then the natural map
+  \[\operatorname {Hom} _{ \mathsf { Sch } }(X,Y) \to   \operatorname {Hom} _{ \mathsf { Ring } }(A, \Gamma (X, \mathcal  O_X)), (f,f^ \sharp )  \mapsto  f^ \sharp _Y\]
+  is a functorial bijection.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-432" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-246.html">[#246]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">September 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+  In the case that \(X\) is a scheme, there exists an affine cover \(U_i\) of \(X\), and by basic properties of \(\operatorname {Spec}\) we know that 
+  \[\operatorname {Hom} _{ \mathsf { Sch } }(U_i, Y) =  \operatorname {Hom} _{ \mathsf { Ring } }(A,  \Gamma (U_i,  \mathcal  O_X)).\]
+  For any open \(V \subset  U_i\) the diagram
+  <center xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><img src="resources/0f116dd0ae3ec03980af52ffa2d55dca.svg"></center>
+  commutes by the functoriality of \(\Gamma (-)\). Hence the local bijections \(\operatorname {Hom} _{ \mathsf { Sch } }(U_i, Y) =  \operatorname {Hom} _{ \mathsf { Ring } }(A,  \Gamma (U_i,  \mathcal  O_X))\) glue <a class="link local" href="ikm-0073.html">Definition [ikm-0073]</a>, giving us the result.
+</div></details></section>
+ 
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  We refer to Görtz and Wedhorn for the general proof on locally ringed spaces.
+</p>
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>The functor of points determined by a scheme <a class="slug" href="ikm-002N.html">[ikm-002N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme. If \(R\) is a ring and \(A\) is an \(R\)-algebra, then <span class="link local"><a href="ikm-002M.html" title=" [ikm-002M]">morphisms from </a>\(R[x_1,...,x_n] \to  A\)<a href="ikm-002M.html" title=" [ikm-002M]"> correspond precisely to points of </a>\(A\)</span>. This motivates the definition of the functor of points:
+    \[      \begin {align*}         h_X: \mathsf {Sch} ^{op} &amp; \to   \mathsf {Set}  &amp; \\          T&amp; \mapsto  h_X(T) :=  \operatorname {Hom} _{ \mathsf {Sch} }(T,X) &amp; \text {(objects)} \\          (f:T' \to  T) &amp; \mapsto   \operatorname {Hom} (T,X) \to   \operatorname {Hom} (T', X), ~g \mapsto  g \circ  f &amp; ~ \text {(morphisms)}      \end {align*}     \]
+    We often denote \(h_X(T)\) simply by \(X(T)\).
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

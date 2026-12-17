@@ -1,0 +1,58 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Étale morphism</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-784" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Étale morphism <a class="slug" href="ikm-006J.html">[ikm-006J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a flat morphism of schemes locally of finite presentation. Then \(f\) is said to be <em>étale</em> if for every \(y \in  Y\), the scheme theoretic fiber \(f^{-1}(q)\) can be written as the disjoint union of points
+    \[f^{-1}(q) =  \bigsqcup   \operatorname {Spec}  K_i\]
+    where each \(K_i\) is a finite separable extension of the residue field \(k(q)\).
+</p></div></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Sketch"><details><summary><header><h1>
+<span class="taxon">Sketch. </span>Crash course on étale topology <a class="slug" href="ikm-006I.html">[ikm-006I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose that \(f:X \to  Y\) is a flat finite-type morphism of schemes. We say that it is <em>étale</em> if for every \(q \in  Y\) the fiber \(f^{-1}(q)\) can be written as a disjoint union of points 
+    \[f^{-1}(q) =  \bigsqcup   \operatorname {Spec}  K_i\]
+    where each \(K_i\) is a finite separable field extension of \(k(q)\). In fully generality we replace <span class="link local"><a href="ikm-006J.html" title=" [ikm-006J]">"finite type" with "locally of finite presentation"</a></span>.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For a fixed scheme \(X\), the étale topology roughly corresponds to adding an open subscheme to \(X\) for each étale morphism \(U \to  X\). A sheaf \(\mathcal  F\) on the étale topology of \(X\) assigns to each étale morphism \(U \to  X\) a set (or group or ring or module etc.) and to every commuting diagram
+    
+ 
+  
+  <center><img src="resources/da002201d134e7270b4b09fb5b8c1988.svg"></center>
+ 
+
+    a restriction homomorphism \(\mathcal  F( \phi ): \mathcal  F(U) \to   \mathcal  F(V)\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Stalks of sheaves on the étale topology are taken at geometric points. A <em>geometric point</em> \(\overline  x  \to  X\) of \(X\) is a map \(\operatorname {Spec}  k \to  X\) where \(k\) is algebraically closed (sometimes this is weakened to require only <em>separably closed</em>). That is, a geometric point consists of choosing a point \(x \in  X\) and a field extension \(k(x)  \hookrightarrow  k\) where \(k\) is algebraically closed. In this way, for each \(x \in  X\) there are lots of geometric points we can associate to \(x\). The stalk of \(\mathcal  F_{ \overline  x}\) at a geometric point \(\overline  x \to  X\) is the colimit
+    \[\mathcal  F_{ \overline  x} :=  \varinjlim   \mathcal  F(U)\]
+    taken over diagrams
+    
+ 
+  
+  <center><img src="resources/c9061483f868f933d9603ba3e96b5c83.svg"></center>
+ 
+
+    where the vertical arrow is a pointed étale morphism.
+</p>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Equivariant chern classes</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-4192" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant chern classes <a class="slug" href="ikm-0004.html">[ikm-0004]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>equivariant Chern classes</em> of a \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> \(E \to  X\) are the characteritic classes
+    \[c_i^G(E) = c_i( \mathbb  E \times ^G E) \in  H^{2i}_G(X) = H^{2i}( \mathbb  E \times ^G X)\]
+    where \(\mathbb  E\) is an appropriately chosen approximation space.
+</p></div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Chern classes and fundamental classes <a class="slug" href="ikm-001A.html">[ikm-001A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3682" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant vector bundle <a class="slug" href="ikm-0006.html">[ikm-0006]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A \(G\)-<em>equivariant vector bundle</em> \(\pi :E \to  X\) is a geometric vector bundle together with a \(G\)-action which is compatible with the action of \(G\) on \(X\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3684" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant chern classes <a class="slug" href="ikm-0004.html">[ikm-0004]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>equivariant Chern classes</em> of a \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> \(E \to  X\) are the characteritic classes
+    \[c_i^G(E) = c_i( \mathbb  E \times ^G E) \in  H^{2i}_G(X) = H^{2i}( \mathbb  E \times ^G X)\]
+    where \(\mathbb  E\) is an appropriately chosen approximation space.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3686" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Basic properties of equivariant chern classes <a class="slug" href="ikm-001F.html">[ikm-001F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The basic properties of Chern classes hold for equivariant Chern classes. In particular we have:
+    <ul>
+<li>
+            Equivariant Chern classes are additive for equivariant line bundles \(L\) and \(M\): \(c_1^G(L \otimes  M) = c_1^G(L) + c_1^G(M)\)</li>
+        <li>
+            When \(0 \to  E' \to  E  \to  E''  \to  0\) is an equivariant short exact sequence, there is a Whitney formula \(c^G(E) = c^G(E') \cdot  C^G(E'')\)</li>
+</ul></p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3688" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant chern class of a point <a class="slug" href="ikm-0008.html">[ikm-0008]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider \(X =  \textrm {pt}\) together with the trivial group action of a complex algebraic group \(G\). A \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> over \(\textrm {pt}\) is simply a map \(\pi :V  \to   \textrm {pt}\) where \(V\) is a complex vector space together with an action \(G\) on \(V\); it is a representation of \(G\). This means each representation \(V\) of \(G\) has <span class="link local"><a href="ikm-0004.html" title=" [ikm-0004]">equivariant Chern classes</a></span> \(c^G_i(V)  \in  H^{2i}_G( \textrm {pt}) =  \Lambda ^{2i}_G\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3690" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>First Chern classes for \(\mathbb  C^*\) <a class="slug" href="ikm-001D.html">[ikm-001D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 12, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For each integer \(a\), \(\mathbb  C^*\) has the 1-dimensional representation \(\mathbb  C_a\) where \(\mathbb  C^*\) acts on \(\mathbb  C\) by \(z \cdot  v = z^av\). Let's calculate its equivariant Chern class. 
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We first fix the following data: let \(\pi : \mathbb  C^{m+1} \setminus   \{ 0 \}   \to   \mathbb  P^m\) be the usual projection, denote by \(l_x =  \pi ^{-1}(x)  \cup   \{ 0 \}\) for \(x \in   \mathbb  P^m\) and recall that the tautological line bundle \(\mathcal  O(-1)\) is the set of pairs \((x,v)\) where \(x \in   \mathbb  P^m\) and \(v  \in  l_x\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now consider the standard representation \(\mathbb  C_1\). To calculate its Chern class we form a \(\mathbb  C^*\)-equivariant vector bundle by taking the balanced product with an approximation space: \(E_1 = ( \mathbb  C^{m+1} \times ^{ \mathbb  C^*}  \mathbb  C_1)\), which fits into the following diagram:
+    <center><img src="resources/310adccfb2accc413e34edf55569341d.svg"></center>
+    Here, \(f\) is induced by the map \(\mathbb  C_1  \to   \mathsf {pt}\), \(p\) is the typical projection map and the bottom map is simply the identification
+    \[( \mathbb  C^{m+1} \setminus   \{ 0 \} )  \times ^{ \mathbb  C^*}  \mathsf {pt}  = ( \mathbb  C^{m+1} \setminus   \{ 0 \} )/ \mathbb  C^* =  \mathbb  P^m.\]
+    The map \(\varphi\) is the only initially non-obvious map. It's defined
+    \[         [v,z]  \mapsto  [z \cdot  v,  \pi (v)].     \]
+    In particular, this diagram shows that
+    \[c_1^{ \mathbb  C^*}( \mathbb  C_1) = c_1(( \mathbb  C^{m+1} \setminus   \{ 0 \} )  \times ^{ \mathbb  C^*}  \mathbb  C_1) = c_1( \mathcal  O(-1)),\]
+    so \(\hbar  = c_1^{ \mathbb  C^*}( \mathbb  C_1)\) generates the cohomology ring \(\Lambda _{ \mathbb  C^*} =  \mathbb  Z[ \hbar ]\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    More generally, since \(\mathbb  C_a  \otimes   \mathbb  C_b\), we get
+    \[c_1^{ \mathbb  C^*}( \mathbb  C_a) = c_1^{ \mathbb  C^*} \left ( \bigotimes _{i=1}^a  \mathbb  C_1 \right ) =  \sum _{i=1}^a c_1^{ \mathbb  C^*}( \mathbb  C_1) = a \hbar .\]</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3692" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant chern classes for the torus action <a class="slug" href="ikm-001E.html">[ikm-001E]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now consider \(T = ( \mathbb  C^*)^n\) acting on \(\mathbb  C^n = V\) by the standard coordinate scaling action. This decomposes as a sum of one-dimensional representations \(\mathbb  C_{t_i}\) where \(z  \cdot  v = z_i v\) for \(1 \leq  i \leq  n\). Thus, by the <span class="link local"><a href="ikm-001C.html" title=" [ikm-001C]">calculation of Chern classes for </a>\(n = 1\)</span>, we get that
+    \[c_i^T(V) = e_i( \hbar _1,..., \hbar _n) ~ \in ~ \Lambda _T =  \mathbb  Z[ \hbar _1,..., \hbar _n]\]
+    from the Whitney sum formula, where \(e_i\) is the \(i\)th symmetric polynomial in \(\hbar _1,..., \hbar _n\).
+</p></div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Example"><details><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant chern class of a point <a class="slug" href="ikm-0008.html">[ikm-0008]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider \(X =  \textrm {pt}\) together with the trivial group action of a complex algebraic group \(G\). A \(G\)-<span class="link local"><a href="ikm-0006.html" title=" [ikm-0006]">equivariant vector bundle</a></span> over \(\textrm {pt}\) is simply a map \(\pi :V  \to   \textrm {pt}\) where \(V\) is a complex vector space together with an action \(G\) on \(V\); it is a representation of \(G\). This means each representation \(V\) of \(G\) has <span class="link local"><a href="ikm-0004.html" title=" [ikm-0004]">equivariant Chern classes</a></span> \(c^G_i(V)  \in  H^{2i}_G( \textrm {pt}) =  \Lambda ^{2i}_G\).
+</p></div></details></section><section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Equivariant cohomology of projective space <a class="slug" href="ikm-0009.html">[ikm-0009]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(G\) be a group acting linearly on an \(n\)-dimensional vector space \(V\) (in other words \(V\) is a representation of \(G\)). Then \(G\) preserves the \(\mathbb  C^*\) orbits of elements in \(V\) and hence acts on \(\mathbb  P(V)\), on \(\mathcal  O(-1)\) and its dual \(\mathcal  O(-1)\). Let \(\hbar  = c_1^G( \mathcal  O(1))\) be the first <span class="link local"><a href="ikm-0004.html" title=" [ikm-0004]">equivariant Chern class</a></span> of \(\mathcal  O(1)\) in \(H^2_G( \mathbb  P(V))\). Then
+    \[H^*_G( \mathbb  P(V)) =  \Lambda _G[ \hbar ]/( \hbar ^n + c_1 \hbar ^{n-1} + ... + c_n)\]
+    where \(c_i = c_i^G(V)\) are the Chern classes of the given representation.
+</p></div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant vector bundle <a class="slug" href="ikm-0006.html">[ikm-0006]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 7, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A \(G\)-<em>equivariant vector bundle</em> \(\pi :E \to  X\) is a geometric vector bundle together with a \(G\)-action which is compatible with the action of \(G\) on \(X\).
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

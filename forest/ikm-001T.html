@@ -1,0 +1,120 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Equivalence of constructions of affine toric varieties</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3670" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Equivalence of constructions of affine toric varieties <a class="slug" href="ikm-001T.html">[ikm-001T]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(V\) be an affine toric variety. The following are equivalent:
+    <ol>
+<li>\(V\) is an affine toric variety according to <a class="link local" href="ikm-001O.html">Definition [ikm-001O]</a>
+</li>
+        <li>\(V = Y_A\) for a finite subsetset \(A\) of some lattice (see <a class="link local" href="ikm-001Q.html">Construction [ikm-001Q]</a>)</li>
+        <li>\(V = V(I)\) for some toric ideal \(I \subseteq   \mathbb  C[x_1,...,x_s]\) (see <a class="link local" href="ikm-001R.html">Definition [ikm-001R]</a>)</li>
+        <li>\(V =  \operatorname {Spec}   \mathbb  C[S]\) for an affine semigroup \(S\) (see <a class="link local" href="ikm-000C.html">Definition [ikm-000C]</a>)</li>
+</ol></p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3504" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-341.html">[#341]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">proof not yet written</a></span>
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Construction"><details><summary><header><h1>
+<span class="taxon">Construction. </span>Affine toric variety from finite subset of the character lattice <a class="slug" href="ikm-001Q.html">[ikm-001Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(T\) be an algebraic torus with character lattice \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)\) and let \(A= \{ \chi _1,..., \chi _s \}   \subset  M\) be a finite subset of \(M\). Consider the map
+    \[\Phi _A:T \to   \mathbb  C^s,  \hspace {1cm}  \Phi _A(t) =  \left ( \chi _1(t), ... , \chi _s(t) \right ).\]Define \(Y_A\) to be the Zariski closure of \(\Phi _A(T)\) in \(\mathbb  C^s\). Then \(Y_A\) is an affine toric variety whose torus has character lattice \(\mathbb  Z A\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1109" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-343.html">[#343]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The map \(\Phi _A\) can be regarded as a map \(\Phi _A:T \to  ( \mathbb  C^*)^s = T'\) and thus its image \(T' =  \operatorname {img} (T)\) is an algebraic torus and a closed subset of \(( \mathbb  C^*)^s\). The latter implies that \(Y_A  \cap  ( \mathbb  C^*)^s = T' =  \operatorname {img} \Phi _A\) since \(Y_A\) is the Zariski closure of \(\operatorname {img} \Phi _A\) in \(\mathbb  C^s\), and thus \(\operatorname {img} \Phi _A\) is Zariski open in \(Y_A\). Since \(T'\) is a torus, it is irreducible and hence so is its closure \(Y_A\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We now prove that the action of \(T'\) extends to an action on \(Y_A\). Since \(T'  \subset  ( \mathbb  C^*)^s\), any element \(t \in  T'\) acts on \(\mathbb  C^s\) and takes varieties to varieties. Hence
+        \[T' = t \cdot  T'  \subseteq  t \cdot  Y_A,\]
+        and since \(t \cdot  Y_A\) is Zariski closed, \(Y_A  \subseteq  t \cdot  Y_A\). Replacing \(t\) with \(t^{-1}\) yields equality \(Y_A = t \cdot  Y_A\), so the action of \(T'\) on \(Y_A\) thought of as a subset of \(\mathbb  C^s\) fixes \(Y_A\). This implies that \(Y_A\) is an affine toric variety.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        To see that \(\mathbb  ZA\) is the character lattice of \(T'\) we simply apply \(\operatorname {Hom} (-, \mathbb  C^*)\) to the diagram
+        <center><img src="resources/277c069799cab11e02963174153db46a.svg"></center>
+        to get
+        <center><img src="resources/59d191bfe5196fdd947359ab920569dc.svg"></center>
+        Since \(\widehat { \Phi }_A\) takes the standard bases of \(\mathbb  Z^s\) to \(m_1,...,m_s\), its image is \(A\), and then the diagram gives us an isomorphism \(M'  \cong   \mathbb  ZA\).
+    </p>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Affine toric variety <a class="slug" href="ikm-001O.html">[ikm-001O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An <em>affine toric variety</em> is an irreducible affine variety \(V\) containing a torus \(T \cong  ( \mathbb  C^*)^n\) as a Zariski open subset such that the action of \(T\) on itself extends to an algebraic action of \(T\) on \(V\). (That is, the map \(T \times  V  \to  V\) is regular.) Note that we do not require toric varieties to be normal.
+</p></div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Toric ideals and lattice ideals <a class="slug" href="ikm-001R.html">[ikm-001R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 14, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(L \subseteq   \mathbb  Z^s\) be a sublattice (i.e. a free abelian group).
+    <ol>
+<li>
+            The ideal \[I_L =  \left \langle  x^ \alpha-  x^ \beta  ~ \mid ~  \alpha , \beta \in   \mathbb  N^s  \text {~ and ~}  \alpha  -  \beta   \in  L \right \rangle   \subseteq   \mathbb  C[x_1,...,x_s]\] is called a <strong>lattice ideal</strong>.
+        </li>
+        <li>
+            A prime lattice ideal is called a <strong>toric ideal</strong>.
+        </li>
+</ol></p></div></details></section><section class="block"><details><summary><header><h1>
+<span class="taxon"></span>More justification required <a class="slug" href="justification.html">[justification]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    See backlinks for list of trees requiring more justification.
+</p></div></details></section><section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Semigroup algebra <a class="slug" href="ikm-000C.html">[ikm-000C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(R\) is a ring and \(S\) a semigroup, then the <em>semigroup \(R\)-algebra</em> is the free module with basis \(S\) and multiplication induced by the semigroup structure of \(S\):
+    \[R[S] =  \left \{ \sum _{m \in  S}c_m \chi ^m ~ \middle |~ c_m \in   \mathbb  C \text {~ and ~} c_m = 0 \text {~for all but finitely many ~}m \right \}\]
+    Of particular note is the case when \(R =  \mathbb  C\) and \(S\) is an <span class="link local"><a href="ikm-000B.html" title=" [ikm-000B]">affine semigroup</a></span>.
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Divisorial log structure of a point in \mathbb  A^1</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-742" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Divisorial log structure of a point in \(\mathbb  A^1\) <a class="slug" href="ikm-006P.html">[ikm-006P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be a field, set \((X,D) = ( \mathbb  A^1_k,  \{ 0 \} )\) and let \(\mathcal  M\) be the divisorial log structure \(\mathcal  M_{(X,D)}\) induced by the origin on \(\mathcal  A^1_k\). Let \(i: \{ 0 \} \to   \mathbb  A^1_k\) be the inclusion of \(D\) and \(\alpha : \mathcal  M \to   \mathcal  O_X\) the log structure map.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let's look at the log structure <span class="link local"><a href="ikm-006Q.html" title=" [ikm-006Q]">induced on the point </a>\(\{ 0 \}\)<a href="ikm-006Q.html" title=" [ikm-006Q]"> via the scheme morphism </a>\(\{ 0 \} \to   \mathbb  A^1_k\)</span>. Let \(\beta\) be the composition
+    \[i^{-1}( \mathcal  M)  \xrightarrow { \alpha } i^{-1}( \mathcal  O_{ \mathbb  A^1_k}) \xrightarrow {i^*} \mathcal  O_{ \{ 0 \} }.\]
+    The sheaf \(i^{-1}( \mathcal  M)\) is the restriction of \(\mathcal  M\) to the origin, i.e. the stalk of \(\mathcal  M\) at \(D\). It consists of all regular functions on \(\mathbb  A^1_k\) which are invertible away from \(0\), so
+    \[i^{-1} \mathcal  M =  \{ \phi   \cdot  x^n ~ \mid ~ n \in   \mathbb  N,  \varphi   \in   \mathcal  O(U)^ \times   \text { for some étale open neighborhood of } 0 \} .\]
+    The sheaf \(\alpha ^{-1}( \mathcal  O_X)\) is simply \(\mathcal  O_X^ \times\), and the map
+    \[i^*: \alpha ^{-1} \mathcal  O_X \to   \mathcal  O_{X,0}\]
+    is simply the restriction of the natural map \(\mathcal  O_X \to   \mathcal  O_{X,0}\); its evaluation at \(0\). Putting this altogether, \(\beta\) simply evaluates \(\phi \cdot  x^n\) at \(0\), and thus
+    \[\beta ( \phi \cdot  x^n) =       \begin {cases}          \phi (0) &amp;  \text {if } n = 0  \\          0 &amp;  \text {otherwise}      \end {cases}.\]
+    This determines the pre-log structure on \(\{ 0 \}\) induces by pullback.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    To find the associated log structure, we need to understand the collection
+    \[\{ ( \phi \cdot  x^n, b)  \in  i^{-1} \mathcal  M  \oplus  k^ \times  ~ \mid ~  \beta ( \phi  x^n) = b^{-1}. \}\]
+    This happens only if \(n = 0\) and \(\phi (0) \neq  0\). The latter condition is always satisfied since \(\phi\) is an element of \(\mathcal  O(U)^ \times\) for some étale neighborhood of \(0\), and is hence nowhere \(0\) on \(U\). Thus
+    \[\mathcal  M_{ \{ 0 \} } = i^* \mathcal  M =  \frac {i^{-1} \mathcal  M \oplus  k^ \times }{ \{ ( \phi ,  \phi ^{-1}(0)) \} } =  \frac { \{ \phi \cdot  x^n \}   \oplus  k^ \times }{( \phi ,  \phi ^{-1}(0))}.\]
+    From this it is clear that an equivalence class in \(\mathcal  M_{ \{ 0 \} }\) is entirely determined by a choice of \(n\) and an element in \(k^ \times\), hence
+    \[\mathcal  M_{ \{ 0 \} } =  \mathbb  N \oplus  k^ \times .\]
+    Written this way, \(\beta\) is defined
+    \[\beta (x^n, b) =  \begin {cases}         b &amp; n = 0  \\          0 &amp;  \text {otherwise}      \end {cases},\]
+    so <strong>the pullback of the divisorial log structure \(( \mathbb  A^1_k,  \{ 0 \} )\) on \(\{ 0 \}\) induces the standard log structure of a point.</strong></p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Entry"><details><summary><header><h1>
+<span class="taxon">Entry. </span>2024-07-29: Review of log geometry ahead of Logs in Camb Conference <a class="slug" href="entry-000D.html">[entry-000D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Working through parts of <a class="link local" href="ref-0002.html">Reference [ref-0002]</a>. Wanted to write out the details of obtaining a cone-complex from a SNC pair \((X|D)\). The main reference I'm using here is <a class="link local" href="ref-0003.html">Reference [ref-0003]</a>. We start with a quick summary of the étale topology.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-688" open="open"><summary><header><h1>
+<span class="taxon">Sketch. </span>Crash course on étale topology <a class="slug" href="ikm-006I.html">[ikm-006I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose that \(f:X \to  Y\) is a flat finite-type morphism of schemes. We say that it is <em>étale</em> if for every \(q \in  Y\) the fiber \(f^{-1}(q)\) can be written as a disjoint union of points 
+    \[f^{-1}(q) =  \bigsqcup   \operatorname {Spec}  K_i\]
+    where each \(K_i\) is a finite separable field extension of \(k(q)\). In fully generality we replace <span class="link local"><a href="ikm-006J.html" title=" [ikm-006J]">"finite type" with "locally of finite presentation"</a></span>.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For a fixed scheme \(X\), the étale topology roughly corresponds to adding an open subscheme to \(X\) for each étale morphism \(U \to  X\). A sheaf \(\mathcal  F\) on the étale topology of \(X\) assigns to each étale morphism \(U \to  X\) a set (or group or ring or module etc.) and to every commuting diagram
+    
+ 
+  
+  <center><img src="resources/da002201d134e7270b4b09fb5b8c1988.svg"></center>
+ 
+
+    a restriction homomorphism \(\mathcal  F( \phi ): \mathcal  F(U) \to   \mathcal  F(V)\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Stalks of sheaves on the étale topology are taken at geometric points. A <em>geometric point</em> \(\overline  x  \to  X\) of \(X\) is a map \(\operatorname {Spec}  k \to  X\) where \(k\) is algebraically closed (sometimes this is weakened to require only <em>separably closed</em>). That is, a geometric point consists of choosing a point \(x \in  X\) and a field extension \(k(x)  \hookrightarrow  k\) where \(k\) is algebraically closed. In this way, for each \(x \in  X\) there are lots of geometric points we can associate to \(x\). The stalk of \(\mathcal  F_{ \overline  x}\) at a geometric point \(\overline  x \to  X\) is the colimit
+    \[\mathcal  F_{ \overline  x} :=  \varinjlim   \mathcal  F(U)\]
+    taken over diagrams
+    
+ 
+  
+  <center><img src="resources/c9061483f868f933d9603ba3e96b5c83.svg"></center>
+ 
+
+    where the vertical arrow is a pointed étale morphism.
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Now we define log structures.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-690" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Logarithmic structure <a class="slug" href="ikm-006K.html">[ikm-006K]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme considered with the étale topology. All sheaves are sheaves on the étale topology. We always abbreviate "logarithmic" to "log".
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>pre-log structure</em> on \(X\) is a sheaf of monoids \(\mathcal  M_X\) together with a sheaf of monoids morphism
+    \[\alpha _X: \mathcal  M_X \to   \mathcal  O_X.\]
+    Here, \(\mathcal  O_X\) is considered to be a monoid with respect to multiplication.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>log structure</em> on \(X\) is a pre-log structure for which the restriction
+    \[\alpha _X|_{ \alpha ^{-1}_X( \mathcal  O_X^ \times )}: \alpha ^{-1}_X( \mathcal  O_X^ \times )  \to   \mathcal  O_X\]
+    is an isomorphism. In this case we can identify \(\mathcal  O_X^ \times\) with its preimage in \(\mathcal  M_X\). We denote by \(X^ \dagger\) the log structure \((X, \mathcal  M_X)\) when \(\mathcal  M_X\) is understood, and refer to \(X^ \dagger\) as a <em>log scheme</em>.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>morphism of log schemes</em> is a map \(f:X^ \dagger   \to  Y^ \dagger\) which is a morphism \(f:X \to  Y\) of schemes and a morphism of monoid sheaves \(f^ \sharp :f^{-1} \mathcal  M_Y \to   \mathcal  M_X\) which makes the diagram
+    
+ 
+  
+  <center><img src="resources/02d5acc423004fa9c2f9809da68de4b0.svg"></center>
+ 
+
+    commute.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-692" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Ghost sheaf <a class="slug" href="ikm-006L.html">[ikm-006L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \((X,  \mathcal  M_X)\) be a log scheme. The <em>ghost sheaf</em> (or, if you're Dan Abramovich, the <em>characteristic sheaf</em>) is the sheaf of monoids 
+    \[\overline { \mathcal  M}_X :=  \mathcal  M_X/ \mathcal  O_X^ \times .\]
+    That is, its the cokernel of the map \(\mathcal  O_X^ \times \xrightarrow { \alpha ^{-1}_X}  \mathcal  M_X\) and thus fits into the exact sequence
+    \[1  \to   \mathcal  O_X^ \times   \to   \mathcal  M_X \to   \overline { \mathcal  M}_X  \to  0.\]
+    Note that while the monoid \(\mathcal  M_X\) is typically written multiplicatively, \(\overline { \mathcal  M}_X\) is written additively. This is justified in the case of the divisorial log structure, where the ghost sheaf tracks the order of vanishing of functions on the divisor.
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    It's also important to note that pre-log structures induce log structures and that pullbacks along scheme morphisms yield log structures:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-694" open="open"><summary><header><h1>
+<span class="taxon">Definition-proposition. </span>Log structure associated to a pre-log structure <a class="slug" href="ikm-006R.html">[ikm-006R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(\alpha : \mathcal  P_X \to   \mathcal  O_X\) be a <span class="link local"><a href="ikm-006K.html" title=" [ikm-006K]">pre-log structure</a></span> on a scheme \(X\). The <em>log structure associated to \(P_X\)</em> is the sheaf of monoids
+    \[          \mathcal  M_X :=  \frac {P_X \oplus   \mathcal  O_X^ \times }{ \{ (p, \alpha (p)^{-1}) ~ \mid ~ p \in   \alpha ^{-1}( \mathcal  O_X^ \times ) \} }     \]
+    and the morphism of sheaves of monoids \(\alpha _X: \mathcal  M_X \to   \mathcal  O_X\) defined by
+    \[\alpha _X(p, f) =  \alpha (p) \cdot  f.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We prove that this is indeed a log structure on \(X\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-675" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-249.html">[#249]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        First note that the map \(\alpha _X\) is well defined. Indeed, if \((p,  \alpha (p)^{-1})\) is a point in \(P_X  \oplus   \mathcal  O_X^ \times\) where \(p \in   \alpha ^{-1}( \mathcal  O_X^{-1})\), then
+        \[\alpha _X(p,  \alpha (p)^{-1}) =  \alpha (p) \cdot   \alpha (p)^{-1} = 1,\]
+        so \(\alpha _X\) is independent of choice of representative in \(\mathcal  M_X\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        The only other thing to show is that the restriction of \(\alpha _X\) to \(\alpha ^{-1}( \mathcal  O_X^ \times )\) is an isomorphism. It is surjective since for any \(f \in   \mathcal  O_X^ \times\), \(\alpha _X(1,f) = f\). It is injective since 
+        \[\alpha _X(p, f) = 1  \implies   \alpha (p) = f^{-1}  \implies  (p, f) = (p, \alpha (p)^{-1}).\]</p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-696" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Pullback log structure <a class="slug" href="ikm-006Q.html">[ikm-006Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a scheme morphism and suppose that \((Y,  \mathcal  M_Y)\) is a log structure. We then obtain a pre-log structure on \(X\) via the composition
+    \[         f^{-1} \mathcal  M_Y \xrightarrow { \alpha _Y} f^{-1}( \mathcal  O_Y)  \xrightarrow {f^*} \mathcal  O_X.     \]
+    The <em>pullback log structure</em> is the log structure associated to this pre-log structure.
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Two easy (but important) examples:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-698" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Trivial log structure <a class="slug" href="ikm-006M.html">[ikm-006M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For any scheme \(X\), defining \(\mathcal  M_X :=  \mathcal  O_X^ \times\) yields the <em>trivial <span class="link local"><a href="ikm-006K.html" title=" [ikm-006K]">log structure</a></span></em> on \(X\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-700" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Standard log point <a class="slug" href="ikm-006N.html">[ikm-006N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be a field. The <em>standard log point</em> over \(k\) is defined
+    \[\operatorname {Spec}  k^ \dagger  := ( \operatorname {Spec}  k,  \mathcal  M := k^ \times   \oplus   \mathbb  N),\]
+    where \(\alpha :k^ \times   \oplus   \mathbb  N  \to  k\) is defined
+    \[          \alpha (y,n) =           \begin {cases}             y &amp;  \text {if } n = 0  \\              0 &amp;  \text {otherwise}          \end {cases}.     \]
+    Compare this to the morphism \(\gamma _ \sigma :S_ \sigma   \to   \mathbb  C\) given by the <span class="link local"><a href="ikm-005Z.html" title=" [ikm-005Z]">distinguished point of a toric variety</a></span>. Note that since \(\alpha ^{-1}( \mathcal  O_{ \operatorname {Spec}  k}^ \times ) = k^ \times \times   \{ 0 \}\) in \(\mathcal  M\), the ghost sheaf \(\overline { \mathcal  M} =  \mathbb  N\).
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We finally come to divisorial log structures.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-702" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Divisorial log structure <a class="slug" href="ikm-006O.html">[ikm-006O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme and \(D\) a pure codimension 1 subscheme. Denote by \(j:X \setminus  D \to  X\) the inclusion. Then the <em>divisorial log structure induced by \(D\)</em> is the log structure \(\mathcal  M_{(X,D)}\) on \(X\) defined by considering regular functions which are invertible away from \(D\):
+    \[\mathcal  M_{(X,D)} = j_*( \mathcal  O_{X \setminus  D}^ \times ) \cap   \mathcal  O_X\]
+    and by taking
+    \[\alpha : \mathcal  M_{(X,D)} \hookrightarrow   \mathcal  O_X\]
+    to be the inclusion. The inverse image of \(\mathcal  O_X^ \times\) in \(\mathcal  M\) is then simply \(\mathcal  O_X^ \times\) itself, since \(\mathcal  M\) is a subsheaf of \(\mathcal  O_X\). This means the ghost sheaf \(\overline { \mathcal  M}\) should consist precisely of those functions which are invertible outside of \(D\) but still vanish somewhere; thus, \(\overline { \mathcal  M}_{(X,D)}\) is precisely the functions which vanish only on \(D\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-704" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Divisorial log structure of a point in \(\mathbb  A^1\) <a class="slug" href="ikm-006P.html">[ikm-006P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(k\) be a field, set \((X,D) = ( \mathbb  A^1_k,  \{ 0 \} )\) and let \(\mathcal  M\) be the divisorial log structure \(\mathcal  M_{(X,D)}\) induced by the origin on \(\mathcal  A^1_k\). Let \(i: \{ 0 \} \to   \mathbb  A^1_k\) be the inclusion of \(D\) and \(\alpha : \mathcal  M \to   \mathcal  O_X\) the log structure map.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let's look at the log structure <span class="link local"><a href="ikm-006Q.html" title=" [ikm-006Q]">induced on the point </a>\(\{ 0 \}\)<a href="ikm-006Q.html" title=" [ikm-006Q]"> via the scheme morphism </a>\(\{ 0 \} \to   \mathbb  A^1_k\)</span>. Let \(\beta\) be the composition
+    \[i^{-1}( \mathcal  M)  \xrightarrow { \alpha } i^{-1}( \mathcal  O_{ \mathbb  A^1_k}) \xrightarrow {i^*} \mathcal  O_{ \{ 0 \} }.\]
+    The sheaf \(i^{-1}( \mathcal  M)\) is the restriction of \(\mathcal  M\) to the origin, i.e. the stalk of \(\mathcal  M\) at \(D\). It consists of all regular functions on \(\mathbb  A^1_k\) which are invertible away from \(0\), so
+    \[i^{-1} \mathcal  M =  \{ \phi   \cdot  x^n ~ \mid ~ n \in   \mathbb  N,  \varphi   \in   \mathcal  O(U)^ \times   \text { for some étale open neighborhood of } 0 \} .\]
+    The sheaf \(\alpha ^{-1}( \mathcal  O_X)\) is simply \(\mathcal  O_X^ \times\), and the map
+    \[i^*: \alpha ^{-1} \mathcal  O_X \to   \mathcal  O_{X,0}\]
+    is simply the restriction of the natural map \(\mathcal  O_X \to   \mathcal  O_{X,0}\); its evaluation at \(0\). Putting this altogether, \(\beta\) simply evaluates \(\phi \cdot  x^n\) at \(0\), and thus
+    \[\beta ( \phi \cdot  x^n) =       \begin {cases}          \phi (0) &amp;  \text {if } n = 0  \\          0 &amp;  \text {otherwise}      \end {cases}.\]
+    This determines the pre-log structure on \(\{ 0 \}\) induces by pullback.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    To find the associated log structure, we need to understand the collection
+    \[\{ ( \phi \cdot  x^n, b)  \in  i^{-1} \mathcal  M  \oplus  k^ \times  ~ \mid ~  \beta ( \phi  x^n) = b^{-1}. \}\]
+    This happens only if \(n = 0\) and \(\phi (0) \neq  0\). The latter condition is always satisfied since \(\phi\) is an element of \(\mathcal  O(U)^ \times\) for some étale neighborhood of \(0\), and is hence nowhere \(0\) on \(U\). Thus
+    \[\mathcal  M_{ \{ 0 \} } = i^* \mathcal  M =  \frac {i^{-1} \mathcal  M \oplus  k^ \times }{ \{ ( \phi ,  \phi ^{-1}(0)) \} } =  \frac { \{ \phi \cdot  x^n \}   \oplus  k^ \times }{( \phi ,  \phi ^{-1}(0))}.\]
+    From this it is clear that an equivalence class in \(\mathcal  M_{ \{ 0 \} }\) is entirely determined by a choice of \(n\) and an element in \(k^ \times\), hence
+    \[\mathcal  M_{ \{ 0 \} } =  \mathbb  N \oplus  k^ \times .\]
+    Written this way, \(\beta\) is defined
+    \[\beta (x^n, b) =  \begin {cases}         b &amp; n = 0  \\          0 &amp;  \text {otherwise}      \end {cases},\]
+    so <strong>the pullback of the divisorial log structure \(( \mathbb  A^1_k,  \{ 0 \} )\) on \(\{ 0 \}\) induces the standard log structure of a point.</strong></p>
+</div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Pullback log structure <a class="slug" href="ikm-006Q.html">[ikm-006Q]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a scheme morphism and suppose that \((Y,  \mathcal  M_Y)\) is a log structure. We then obtain a pre-log structure on \(X\) via the composition
+    \[         f^{-1} \mathcal  M_Y \xrightarrow { \alpha _Y} f^{-1}( \mathcal  O_Y)  \xrightarrow {f^*} \mathcal  O_X.     \]
+    The <em>pullback log structure</em> is the log structure associated to this pre-log structure.
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

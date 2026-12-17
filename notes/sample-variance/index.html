@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Variance And Standard Deviation — Isaac Martin</title>
+  <!-- Tab icon. Every href is base_url-relative like the stylesheets below, because
+       pages sit at varying depths and the site has to work at any serving root. The
+       16px render is not a plain downscale of the 32 -- see docs/icons.md. -->
+  <link rel="icon" href="../../assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <!-- Stylesheets, in cascade order. The order is load-bearing, not cosmetic:
+       content.css must precede components.css, since their heading rules tie on
+       specificity. See the note at the top of tokens.css. -->
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/rail.css">
+  <link rel="stylesheet" href="../../assets/css/content.css">
+  <link rel="stylesheet" href="../../assets/css/table.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/environments.css">
+  <script src="../../assets/js/mathjax-config.js"></script>
+  <script id="MathJax-script" async
+          src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body class="is-note"
+      data-base="../../"
+      data-note-url="notes/sample-variance/"
+      data-note-title="Sample Variance And Standard Deviation">
+  <!-- Left rail: permanent nav, then the two page-scoped blocks. Contents sits above Visited on purpose -- the visited path grows as you read, so putting the growing block last keeps the reading aid at a stable position. Visited stays hidden until there is something in it. -->
+  <aside class="rail">
+    <a class="rail-title" href="../../index.html">Isaac Martin</a>
+    <nav class="rail-nav" aria-label="Main">
+      <a href="../../research/">Research</a>
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/" class="active">Notes</a>
+        <a href="../../forest/">Forest</a>
+    </nav>
+
+    
+
+    <nav class="rail-block rail-visited" id="visited" aria-label="Notes visited this session" hidden>
+      <p class="rail-label">Visited Notes</p>
+      <ul class="visited-list" id="visited-list"></ul>
+    </nav>
+  </aside>
+
+  <div class="column">
+    <main class="content" id="main">
+      <a class="back-link" id="back-link" hidden>← last note</a>
+      <h1 class="page-title">Sample Variance And Standard Deviation</h1>
+      <p class="note-meta"><span class="taxon">definition</span></p>
+
+      <article class="note">
+<div class="env env-definition">
+<p class="env-label">Definition</p>
+<p>
+Let \(X_1,...,X_n\) be a <a class="idlink" data-note="random-sample" href="../../notes/random-sample/">random sample</a>. The <b>sample variance</b> is defined to be
+</p>
+\begin{align*}
+  S^2 := \frac{1}{n-1}\sum^{n}_{i=1} (X_i - \overline X)^2
+\end{align*}
+<p>
+where \(\overline X\) is the <a class="idlink" data-note="sample-mean" href="../../notes/sample-mean/">sample mean</a>. The <b>sample standard deviation</b> is
+</p>
+\begin{align*}
+  S = \sqrt{S^2}.
+\end{align*}
+<p>
+Both the sample variance and the sample standard deviation are consistent estimators of the variance \(\Var(X)\) and standard deviation \(\sqrt{\Var(X)}^2\) respectively. While the sample variance as defined above is <a class="idlink" data-note="bias-of-an-estimator-definition" href="../../notes/bias-of-an-estimator-definition/">unbiased</a>, the sample standard deviation is biased.
+</p>
+</div>
+
+<p>
+<b>Intuition:</b> Paralleling the definition of the sample mean, we might define the sample variance to be
+</p>
+\begin{align*}
+  \hat\sigma^2 = \frac1n \sum_{i=1}^n (X_i - \mu^2),
+\end{align*}
+<p>
+where \(\mu\)  is the expected value of \(X\). However we typically have no idea what \(\mu\) is, in which case we might replace \(\mu\) by the sample mean \(\overline X\):
+</p>
+\begin{align*}
+  \overline S^2 = \frac1n \sum_{i=1}^n (X_i - \overline X)^2.
+\end{align*}
+<p>
+This is the uncorrected sample variance, or the population variance. While this is a consistent estimator of the variance, it is biased. With a bit of algebra one can see that
+</p>
+\begin{align*}
+  B(\overline S^2) = E[\overline S^2] - \sigma^2 = -\frac{\sigma^2}{n}.
+\end{align*}
+<p>
+To fix it, we note that \(E[\overline S^2] = \frac{n - 1}{n}\sigma^2\) by the above bias equation, and hence multiplying \(\overline S\) by \(\frac{n}{n-1}\) yields an unbiased estimator which is still consistent. This is called the <i>Bessel correction</i>, and it yields the above definition.
+</p>
+
+<p>
+The sample standard deviation, as defined above, still has non-zero bias however. Since \(S\) is a random variable, \(\Var(S) > 0\), and hence
+</p>
+\begin{align*}
+0 < \Var(S) = E[S^2] - (E[S]^2) = \sigma^2 - E[S]^2.
+\end{align*}
+<p>
+Hence \(E[S] < \sigma\) and so
+</p>
+\begin{align*}
+  B(S) = E[S] - \sigma < 0.
+\end{align*}
+
+<section class="backlinks">
+  <h2>Backlinks <span class="count">4</span></h2>
+  <ul>
+    <li><a data-note="bias-of-an-estimator-definition" href="../../notes/bias-of-an-estimator-definition/">Bias Of An Estimator Definition</a></li>
+    <li><a data-note="hypothesis-testing-statistics" href="../../notes/hypothesis-testing-statistics/">Hypothesis Testing And Statistics</a></li>
+    <li><a data-note="random-sample" href="../../notes/random-sample/">Random Sample</a></li>
+    <li><a data-note="sample-mean" href="../../notes/sample-mean/">Sample Mean</a></li>
+  </ul>
+</section>
+</article>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© Isaac Martin</span>
+      <span>Built from Org</span>
+    </footer>
+  </div>
+
+  <script src="../../assets/js/trail.js"></script>
+  <script src="../../assets/js/notes-table.js"></script>
+  <script src="../../assets/js/preview.js"></script>
+
+  <!-- ⌘K command palette (ninja-keys): jumps to any PUBLISHED note. No visible
+       nav trigger — ninja-keys binds Cmd/Ctrl+K itself. The item list
+       (notes-index.json) is published-only in every build, so private note
+       titles never ship. -->
+  <ninja-keys placeholder="Search published notes…" hideBreadcrumbs></ninja-keys>
+  <!-- +esm bundle: bare imports (lit, hotkeys-js) resolved so the module loads in
+       the browser and registers <ninja-keys>. The plain dist/ build does NOT. -->
+  <script type="module"
+          src="https://cdn.jsdelivr.net/npm/ninja-keys@1.2.2/+esm"></script>
+  <script>
+    (function () {
+      var BASE = "../../";
+      Promise.all([
+        fetch(BASE + "notes-index.json").then(function (r) { return r.ok ? r.json() : []; }),
+        customElements.whenDefined("ninja-keys")
+      ]).then(function (res) {
+        var ninja = document.querySelector("ninja-keys");
+        ninja.data = res[0].map(function (it, i) {
+          return {
+            id: "n" + i,
+            title: it.title,
+            section: it.taxon || "Notes",
+            keywords: it.taxon || "",
+            handler: function () { window.location.href = BASE + it.url; }
+          };
+        });
+      }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>

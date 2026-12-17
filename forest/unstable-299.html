@@ -1,0 +1,1311 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Some notes on degree at the end of algebraic curves › Inspecting a corollary of the adjunction formula</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper">
+<article><section lang="en" class="block"><details id="tree-2492" open="open"><summary><header><h1>
+<span class="taxon"></span><span class="link local"><a href="ikm-003R.html" title=" [ikm-003R]">Some notes on degree at the end of algebraic curves</a></span> › Inspecting a corollary of the adjunction formula <a class="slug" href="unstable-299.html">[#299]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Near the beginning of the course we saw the adjunction formula:
+    </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1438"><summary><header><h1>
+<span class="taxon">Theorem 1. </span>Adjunction formula <a class="slug" href="ikm-0041.html">[ikm-0041]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(Y\) be a nonsingular subvariety of codimension \(r\) and ideal sheaf \(\mathcal  I\) in a non-singular variety \(X\) over \(k\). Then \(\omega _Y  \cong   \omega _X  \otimes   \bigwedge ^r  \mathcal  N_{Y/X}\). In the case \(r=1\), consider \(Y\) as a divisor, and let \(\mathcal  L\) be the associated inverible sheaf on \(X\). Then \(\omega _Y  \cong   \omega _X  \otimes   \mathcal  L \otimes   \mathcal  O_Y\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1436" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-290.html">[#290]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"> 
+    According to <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Exercise II.5.16 in Hartshorne</a></span>, we take the highest exterior powers of the exact sequence of \(\mathcal  O_Y\)-modules
+    \[0 \to   \mathcal  I/ \mathcal  I^2  \to   \Omega _{X/k}  \otimes   \mathcal  O_Y  \to   \Omega _{Y/k}  \to  0\]
+    to get \(\omega _X \otimes   \mathcal  O_Y  \cong   \omega _Y  \otimes   \bigwedge ^r( \mathcal  I/ \mathcal  I^2).\) Taking exterior powers commutes with taking the the dual sheaf, so
+    \[\left ( \bigwedge ^r( \mathcal  I/ \mathcal  I^2) \right )^{ \vee }  \cong   \bigwedge ^r( \mathcal  I/ \mathcal  I^2)^{ \vee }  \cong   \bigwedge ^r  \mathcal  N_{Y/X}.\]
+    The top exterior power \(\bigwedge ^r  \mathcal  N_{Y/X}\) is a line bundle; thus by tensoring both sides of \(\omega _X \otimes   \mathcal  O_Y  \cong   \omega _Y  \otimes   \bigwedge ^r( \mathcal  I/ \mathcal  I^2)\) with \(\bigwedge ^r  \mathcal  N_{Y/X}\) and recalling that dual line bundles are inverses under tensor product, we obtain
+    \[\omega _Y  \cong   \omega _X \otimes   \left ( \mathcal  O_Y  \otimes   \bigwedge ^r  \mathcal  N_{Y/X} \right )  \cong   \omega _X \otimes \bigwedge ^r  \mathcal  N_{Y/X}.\]
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We then used the adjunction formula to compute genus/degree formulas for curves in various cases. One such formula was proven for curves arising as the complete intersection of two hypersurfaces in \(\mathbb  P^3\). We prove it below as <a class="link local" href="#tree-1446">Corollary 3</a>, and include <a class="link local" href="#tree-1442">Lemma 2</a> for completion.
+    </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1442"><summary><header><h1>
+<span class="taxon">Lemma 2. </span>Normal sheaf of a hypersurface in \(\mathbb  P^n\) <a class="slug" href="ikm-0043.html">[ikm-0043]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a hypersurface in \(\mathbb  P^n\) of degree \(d\) with ideal sheaf \(\mathcal  I\) and let \(\mathcal  L\) be the line bundle associated to \(X\) considered as a divisor. Then \(\mathcal  N_{Y/X}  \cong   \mathcal  L \otimes   \mathcal  O_Y  \cong   \mathcal  O_{ \mathbb  P^n}(d) \otimes   \mathcal  O_X.\)</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1440" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-289.html">[#289]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that the ideal sheaf of a hypersurface is dual to its associated line bundle, so \(\mathcal  I  \cong   \mathcal  L^{-1}\). Thus
+        \[\mathcal  I/ \mathcal  I^2  \cong   \mathcal  L^{-1}  \otimes   \mathcal  (O_{P^n}/ \mathcal  I)  \cong   \mathcal  L^{-1} \otimes   \mathcal  O_X,\]
+        using the global version of the fact that for an ideal \(I\) in a ring \(A\), \(I/I^2  \cong  I \otimes _A A/I\). The <span class="link local"><a href="ikm-0042.html" title=" [ikm-0042]">normal sheaf</a></span> of \(X\) in \(\mathbb  P^n\) is therefore given by
+        \[          \begin {align*}              \mathcal  N_{X/ \mathbb  P^n} =  \mathscr {H \hspace {-2pt}om} _{ \mathcal  O_X}( \mathcal  L^{-1}  \otimes   \mathcal  O_X,  \mathcal  O_X) =  \mathcal  L  \otimes   \mathcal  O_X.          \end {align*}         \]</p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1446"><summary><header><h1>
+<span class="taxon">Corollary 3. </span>Degree/genus formula for a complete intersection in \(\mathbb  P^3\) <a class="slug" href="ikm-0040.html">[ikm-0040]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(C\) be the complete intersection of hypersurfaces \(S_1\) and \(S_2\) of degrees \(d_1\) and \(d_2\) respectively in \(\mathbb  P^3\). Then
+    \[g(C) =  \frac12 (d_1d_2(d_1 + d_2 - 4) + 2).\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1444" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-291.html">[#291]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We first show that the normal bundle of \(C\) in \(\mathbb  P^3\) is \(\mathcal  O(d_1)  \oplus   \mathcal  O(d_2)\) restricted to \(C\). 
+
+        Due to <a class="link local" href="#tree-1442">Lemma 2</a>, \(N_{S_i/ \mathbb  P^3} =  \mathcal  O_{ \mathbb  P^3}(d_i)  \otimes   \mathcal  O_Y\). By definition, \(\mathcal  N_{C/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{C}\) and \(\mathcal  N_{S_i/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{S_i}\), so there is a canonical quotient map
+        \[\mathcal  N_{C/ \mathbb  P^3} \to   \mathcal  N_{S_i/ \mathbb  P^3}|_C\]
+        since \(\mathcal  T_C\) is a subsheaf of \(\mathcal  T_{S_i}\). This gives us a morphism
+        \[\varphi : \mathcal  N_{C/ \mathbb  P}  \to   \mathcal  N_{S_1/ \mathbb  P^3}|_C \oplus   \mathcal  N_{S_1/ \mathbb  P^3}|_C =  \mathcal  T_X/( \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}).\]
+        Both of these bundles have the same rank at each point. Furthermore, since \(C\) is smooth, \(S_1\) and \(S_2\) intersect transversally at each point of \(C\) and thus \(\mathcal  T_C =  \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}\). Together, these two observations imply that \(\varphi\) is an isomorphism. Thus,
+        \[\mathcal  N_{C/ \mathbb  P^3}  \cong   \mathcal  O_{ \mathbb  P^3}(d_1)|_C  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1)|_C\]</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We now wish to apply adjunction (<a class="link local" href="#tree-1438">Theorem 1</a>). Before doing so, we note that
+        \[\bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) =  \mathcal  O_{ \mathbb  P^3}(d_1 + d_2)\]
+        by general properties of exterior powers. <span class="link local"><a href="ikm-0044.html" title=" [ikm-0044]">Remembering that the canonical sheaf of </a>\(\mathbb  P^3\)<a href="ikm-0044.html" title=" [ikm-0044]"> is</a></span> \(\mathcal  O_{ \mathbb  P^3} (-4)\), applying adjunction gives us
+        \[\begin {aligned}K_C              &amp; \cong   \left (K_{ \mathbb  P^3} \otimes   \left ( \bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) \right ) \right )|_C  \\              &amp; \cong   \left ( \mathcal  O_{ \mathbb  P^3}(-4) \otimes   \mathcal  O_{ \mathbb  P^3}(d_1 + d_2) \right )|_C  \\              &amp; \cong   \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_2)|_C.          \end {aligned}\]
+        <span class="link local"><a href="ikm-003Q.html" title=" [ikm-003Q]">Using the fact that </a>\(\operatorname {deg} (K_C) = 2g(C) - 2\)</span> and <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne exercise II.6.2</a></span>, we obtain
+        \[2g(C) - 2 =  \operatorname {deg} (C) \cdot   \operatorname {deg} ( \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_1)),\]
+        and rearranging gives us the desired genus/degree formula.
+    </p>
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        There are two facts used in the last line of <a class="link local" href="#tree-1446">Corollary 3</a>:
+        <ol>
+<li>
+<strong>(Pullback formula.)</strong> If \(C \hookrightarrow   \mathbb  P^r\) is a curve and \(L\) is a line bundle on \(\mathbb  P^r\), then
+            \[( \text {degree of } L|_C) = ( \text { degree of } C)  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]</li>
+            <li>
+<strong>(Intersection formula.)</strong> If \(C = S_1  \cap  ...  \cap  S_{n-1}\) is a complete intersection of hypersurfaces in \(\mathbb  P^n\), then
+            \[\operatorname {deg} (C) =  \prod _{i=1}^{n-1} \operatorname {deg} (S_i).\]</li>
+</ol>
+        We will later see that both of these formulas follow from the properties of the intersection of Chow cycles with divisors. Before doing this, however, we make two observations.
+    </p>
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1450" open="open"><summary><header><h1>
+<span class="taxon">Observation. </span>Degree of a finite locally free morphism <a class="slug" href="unstable-300.html">[#300]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                Compare the pullback formula above to the pullback formula for a morphism of curves \(f:X \to  Y\); the restriction \(L|_C\) is a pullback over the inclusion \(\iota :C \to   \mathbb  P^r\), and this inclusion additionally determines the degree of \(C\). It seems reasonable to suspect that the formula
+                \[( \text {degree of } L|_C) = ( \text { degree of } C)  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]
+                can be instead written
+                \[( \text {degree of } L|_C) = ( \text { degree of }  \iota )  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]
+                once one has properly made sense of \(\operatorname {deg} ( \iota )\). However, this is not the case. The most general notion of degree for a morphism \(f:X \to  Y\) of which I am aware is the following:
+            </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1448" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Finite locally free morphism of schemes <a class="slug" href="ikm-004F.html">[ikm-004F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  S\) be a morphism of schemes. We say that \(f\) is <em>finite locally free</em> if \(f\) is affine and \(f_* \mathcal  O_X\) is a finite locally free \(\mathcal  O_X\)-module. In this case we say that \(f\) has <em>rank</em> or <em>degree</em> \(d\) if the sheaf \(f_* \mathcal  O_X\) is finite locally free of degree \(d\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Note:</strong> If \(S\) is locally Noetherian, then \(f:X \to  S\) is finite locally free if and only if \(f\) is finite and flat. See <span class="link external"><a href="https://stacks.math.columbia.edu/tag/02K9" title="">Stacks 29.48</a></span>.
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                A morphism \(f:X \to  Y\) of curves over an algebraically closed field is finite and flat, and that \([K(X):K(Y)]\) is the degree as in the sense of <a class="link local" href="#tree-1448">Definition [ikm-004F]</a>.However, using this definition, it is clear that the only reasonable degree one can assign to an inclusion \(\iota :C \to   \mathbb  P^r\) for \(r  \geq  2\) is 0. It is clear that a finite locally free morphism \(f:X \to  Y\) has degree \(d\) if and only if the topological fiber of a point in \(Y\) is generically a finite set with \(d\) elements; and generically, such an inclusion \(\iota\) has empty fiber.
+            </p>
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1456" open="open"><summary><header><h1>
+<span class="taxon">Observation. </span>Intersection with a divisor <a class="slug" href="unstable-301.html">[#301]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                The intersection formula above is a special case of the slightly more general fact: if \(V = X_1  \cap  ... \cap  X_s\) is a complete intersection in \(\mathbb  P^r\), then \(\operatorname {deg} (V) =  \prod   \operatorname {deg}  (X_i)\). This makes sense since "degree" is defined for arbitrary projective subvarieties in \(\mathbb  P^r\). However, notice that \(V\) is a prime divisor in \(W = X_1  \cap  ...  \cap  X_{s-1}\). Degree is defined for divisors in \(\mathbb  P^n\) and on a curve, so can \(\operatorname {deg} (V)\) be made sense of when \(V\) is thought of not as a projective variety, but as a divisor of \(W\)?
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                This seems nonsensical on the nose; the reason degree is defined for divisors on a curve and on \(\mathbb  P^n\) is that, in both of these cases, principal divisors have degree \(0\). In general, the coefficients of principal divisors need not sum to zero (take two copies of \(\mathbb  P^1\) glued away from \((1:0)\) for instance, then \(\operatorname {div} (x_0/x_1)\) has "degree" equal to \(-1\)). However, it turns out to always be true of projective varieties.
+            </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1454" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Degree of divisors is well-defined for projective varieties <a class="slug" href="ikm-004H.html">[ikm-004H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X  \subseteq   \mathbb  P^r_k\) be a closed projective variety over \(k\) an algebraically closed field. If \(D =  \sum  n_i [Y_i]\) is linearly equivalent to a principal divisor on \(X\), then
+    \[\operatorname {deg} (D) =  \sum  n_i  \operatorname {deg}  (Y_i) = 0,\]
+    where \(\operatorname {deg} (Y_i)\) is the degree of \(Y_i\) thought of as a dimension \(\operatorname {dim}  X - 1\) projective variety in \(\mathbb  P^r_k\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1452" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-276.html">[#276]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Consequence of <span class="link local"><a href="ikm-004G.html" title=" [ikm-004G]">Hartshorne exercise II.6.2</a></span>.
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                This allows us to define the degree of an arbitrary divisor on a projective variety. Furthermore, just as \(V\) above is a divisor on \(W\), for a projective variety \(X \subseteq   \mathbb  P^n\) and a divisor \(D\) on \(\mathbb  P^n\), we can define a divisor \([X \cdot  D]\) on \(X\) by accounting for multiplicities. Intersection with \(X\) therefore gives us a map \(\operatorname {Cl} ( \mathbb  P^n)  \to   \operatorname {Cl}  X\) which fits into the following commutative diagram:
+                <center><img src="resources/7c9d2a7db4542e6f3b99536f0f3c9190.svg"></center>
+                where the bottom horizontal map is multiplication by \(d =  \operatorname {deg} (X)\).
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                A full proof of the claims made in this observation can be done using the methods of <span class="link local"><a href="ikm-004G.html" title=" [ikm-004G]">Hartshorne Exercise II.6.2</a></span>, but we will instead see that this follows from the more general properties of Chow cycles.
+            </p>
+</div></details></section>
+    
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1458" open="open"><summary><header><h1>
+<span class="taxon">4. </span>Motivation for intersection theory <a class="slug" href="unstable-302.html">[#302]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                To further motivate the need for intersection theory, let's consider an alternate approach to <a class="link local" href="#tree-1446">Corollary 3</a> in which we first compute \(K_{S_1}\) by adjunction. We get that
+                \[K_{S_1} = (K_{ \mathbb  P^3} + S_1)|_{S_1} = ( \mathcal  O_{ \mathbb  P^3}(-4) +  \mathcal  O_{ \mathbb  P^3}(d_1))|_{S_1} =  \mathcal  O_{ \mathbb  P^3}(-4 + d_1)|_{S_1},\]
+                and after applying adjunction again, find
+                \[K_C = (K_{S_1} + C)|_{C} =  \big ( \mathcal  O_{ \mathbb  P^3}(-4 + d_1) +  \mathcal  O_{S_1}(C) \big )|_C.\]
+                Morally, we should then be able to compute \(\operatorname {deg} (K_C)\) using only the embedding of \(C\) into \(S_1\), forgetting that we were ever in \(\mathbb  P^3\) in the first place. However, we cannot accomplish this directly using the methods above, for the intersection pairing \(\operatorname {Cl} ( \mathbb  P^r_k)  \xrightarrow {(-) \cdot  X}  \operatorname {Cl} (X)\) is <em>not functorial</em>. More precisely, the restriction \((K_{S_1} + C)|_{C}\) is a pairing between a divisor of \(S_1\) and a subvariety of \(S_1\), and thus doesn't fit into the pairing diagram above pulled from <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Exercise II.6.2</a></span>.
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                The functoriality of Chow groups provides a systematic way to approach problems like <a class="link local" href="#tree-1446">Corollary 3</a>.
+            </p>
+</div></details></section>
+    </div></details></section><footer><section class="block link-list"><h2>References</h2>
+<section class="block" data-taxon="Reference"><details><summary><header><h1>
+<span class="taxon">Reference. </span>Algebraic Geometry <a class="slug" href="hartshorne-0001.html">[hartshorne-0001]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 23, 2024</li>
+<li class="meta-item"><address class="author">Robin Hartshorne</address></li>
+</ul></div></header></summary><div class="tree-content"></div></details></section></section><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Notes"><details><summary><header><h1>
+<span class="taxon">Notes. </span>Some notes on degree at the end of algebraic curves <a class="slug" href="ikm-003R.html">[ikm-003R]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-1430" open="open"><summary><header><h1>
+<span class="taxon"></span>Summary <a class="slug" href="unstable-297.html">[#297]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            There are several related notions of degree used as standard tools in the study of algebraic curves. In these notes I attempt to illustrate some ways in which "degree" is actually somewhat subtler than it first appears, and will argue that all these separate notions can be neatly viewed as specializations of a single definition of appearing in intersection theory.
+        </p></div></details></section>
+<section lang="en" class="block hide-metadata"><details id="tree-1434" open="open"><summary><header><h1>
+<span class="taxon"></span>Introduction <a class="slug" href="unstable-298.html">[#298]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        One of the main ideas preached by our <span class="link external"><a href="https://sites.google.com/view/karlchrist" title="">lord and savior Karl Christ</a></span> is that one ought to study an abstract curve \(X\) together with an embedding \(X \hookrightarrow   \mathbb  P^r\). A basic justification for this viewpoint is as follows: while it makes sense to talk about the <em>genus</em> of an abstract curve, an embedding provides two additional invariants one can exploit, <em>rank</em> and <em>degree</em>. The rank of \(X\) is already visible in the embedding \(\varphi : X \hookrightarrow   \mathbb  P^r\), it is simply \(r\). The degree of \(X\) doesn't appear in the expression directly, instead, it is defined to be the integer \(\#   \varphi (X)  \cap  H\), the number of points in the intersection of \(\varphi (X)\) and a general hyperplane \(H \subset   \mathbb  P^r\).
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Unlike genus and rank, there are many additional notions of degree which appear in the study of algebraic curves; the degree of a morphism of curves, the degree of a line bundle/divisor on a curve and the degree of a line bundle/divisor on \(\mathbb  P^r\). Here are their precise definitions.
+    </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1432" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Notions of degree in the study of curves <a class="slug" href="ikm-003S.html">[ikm-003S]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    All curves here are integral, nonsingular schemes of dimension 1 proper over an algebraically closed field \(k\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol>
+<li>
+<strong>The degree of a morphism:</strong> When \(f:X \to  Y\) is a finite morphism of curves over \(k\), there is an induced field extension \(f^ \sharp :K(Y)  \hookrightarrow  K(X)\). The <em>degree of the morphism \(f\)</em> is the degree of this field extension: \(\operatorname {deg} (f) = [K(X):K(Y)]\).</li>
+        <li>
+<strong>The degree of a curve</strong>: When \(f:X \hookrightarrow   \mathbb  P^n\) is a closed embedding of a curve, we say that the <em>degree of \(X\)</em> is the number of points in the intersection of \(f(X)\) with a general hyperplane in \(\mathbb  P^n\).</li>
+        <li>
+<strong>The degree of a line bundle/divisor on a curve:</strong> If \(X\) is a curve, then the <em>degree of a line bundle \(\mathcal  O_X(D)\)/divisor \(D\)</em> in \(X\) is defined \(\operatorname {deg} (D) =  \sum _{P \in  X} n_P,\) where \(D =  \sum _{P \in  X} n_PP\).</li>
+        <li>
+<strong>The degree of a line bundle/divisor in projective space:</strong> If \(L\) is a line bundle/divisor on \(\mathbb  P^n\) then the <em>degree of \(L\)</em> is the integer \(d\) such that \(L \cong   \mathcal  O_{ \mathbb  P^n} (d)\). In the case of a divisor \(D = n_1V_1 + ... + n_rV_r\), \(\operatorname {deg} (D)\) as defined coincides with the sum \(n_1 + ... + n_r\).</li>
+        <li>
+<strong>The degree of a proper closed nonsingular subvariety \(X \subset   \mathbb  P^r\)</strong> of dimension \(n\) is the leading coefficient of the Hilbert polynomial of \(X\) times \(n!\).</li>
+</ol></p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Notice that you can recover the degree of a curve from the degree of the line bundle corresponding to its embedding: if \(\varphi :X \hookrightarrow   \mathbb  P^r\) is an embedding of a curve into \(\mathbb  P^r\), then \(\operatorname {deg} ( \varphi ^* \mathcal  O_{ \mathbb  P^r}(1)) =  \operatorname {deg}  (X)\). Additionally, we can define the degree of a projective variety \(X \subset   \mathbb  P^r\) recursively in the following way: \(\operatorname {deg} (X)\) is the degree of \(\operatorname {deg} (X \cap  H)\) where \(H \cong   \mathbb  P^{r-1}\) is a general hyperplane. The intersection \(\operatorname {deg} (X \cap  H)\) can be identified with a regular variety of dimension \(\operatorname {dim} (X) - 1\) by <span class="link local"><a href="ikm-004E.html" title=" [ikm-004E]">Bertini's Theorem</a></span>.
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        These notions of degree are standard tools in the study of curves, and their role in arguments can be quite subtle. As an example of this, let's examine a degree/genus formula for a curve given by the complete intersection of two hypersurfaces in \(\mathbb  P^3\).
+    </p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1460" open="open"><summary><header><h1>
+<span class="taxon"></span>Inspecting a corollary of the adjunction formula <a class="slug" href="unstable-299.html">[#299]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Near the beginning of the course we saw the adjunction formula:
+    </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1438"><summary><header><h1>
+<span class="taxon">Theorem. </span>Adjunction formula <a class="slug" href="ikm-0041.html">[ikm-0041]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(Y\) be a nonsingular subvariety of codimension \(r\) and ideal sheaf \(\mathcal  I\) in a non-singular variety \(X\) over \(k\). Then \(\omega _Y  \cong   \omega _X  \otimes   \bigwedge ^r  \mathcal  N_{Y/X}\). In the case \(r=1\), consider \(Y\) as a divisor, and let \(\mathcal  L\) be the associated inverible sheaf on \(X\). Then \(\omega _Y  \cong   \omega _X  \otimes   \mathcal  L \otimes   \mathcal  O_Y\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1436" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-290.html">[#290]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"> 
+    According to <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Exercise II.5.16 in Hartshorne</a></span>, we take the highest exterior powers of the exact sequence of \(\mathcal  O_Y\)-modules
+    \[0 \to   \mathcal  I/ \mathcal  I^2  \to   \Omega _{X/k}  \otimes   \mathcal  O_Y  \to   \Omega _{Y/k}  \to  0\]
+    to get \(\omega _X \otimes   \mathcal  O_Y  \cong   \omega _Y  \otimes   \bigwedge ^r( \mathcal  I/ \mathcal  I^2).\) Taking exterior powers commutes with taking the the dual sheaf, so
+    \[\left ( \bigwedge ^r( \mathcal  I/ \mathcal  I^2) \right )^{ \vee }  \cong   \bigwedge ^r( \mathcal  I/ \mathcal  I^2)^{ \vee }  \cong   \bigwedge ^r  \mathcal  N_{Y/X}.\]
+    The top exterior power \(\bigwedge ^r  \mathcal  N_{Y/X}\) is a line bundle; thus by tensoring both sides of \(\omega _X \otimes   \mathcal  O_Y  \cong   \omega _Y  \otimes   \bigwedge ^r( \mathcal  I/ \mathcal  I^2)\) with \(\bigwedge ^r  \mathcal  N_{Y/X}\) and recalling that dual line bundles are inverses under tensor product, we obtain
+    \[\omega _Y  \cong   \omega _X \otimes   \left ( \mathcal  O_Y  \otimes   \bigwedge ^r  \mathcal  N_{Y/X} \right )  \cong   \omega _X \otimes \bigwedge ^r  \mathcal  N_{Y/X}.\]
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We then used the adjunction formula to compute genus/degree formulas for curves in various cases. One such formula was proven for curves arising as the complete intersection of two hypersurfaces in \(\mathbb  P^3\). We prove it below as <a class="link local" href="#tree-1446">Corollary 3</a>, and include <a class="link local" href="#tree-1442">Lemma 2</a> for completion.
+    </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1442"><summary><header><h1>
+<span class="taxon">Lemma. </span>Normal sheaf of a hypersurface in \(\mathbb  P^n\) <a class="slug" href="ikm-0043.html">[ikm-0043]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a hypersurface in \(\mathbb  P^n\) of degree \(d\) with ideal sheaf \(\mathcal  I\) and let \(\mathcal  L\) be the line bundle associated to \(X\) considered as a divisor. Then \(\mathcal  N_{Y/X}  \cong   \mathcal  L \otimes   \mathcal  O_Y  \cong   \mathcal  O_{ \mathbb  P^n}(d) \otimes   \mathcal  O_X.\)</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1440" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-289.html">[#289]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that the ideal sheaf of a hypersurface is dual to its associated line bundle, so \(\mathcal  I  \cong   \mathcal  L^{-1}\). Thus
+        \[\mathcal  I/ \mathcal  I^2  \cong   \mathcal  L^{-1}  \otimes   \mathcal  (O_{P^n}/ \mathcal  I)  \cong   \mathcal  L^{-1} \otimes   \mathcal  O_X,\]
+        using the global version of the fact that for an ideal \(I\) in a ring \(A\), \(I/I^2  \cong  I \otimes _A A/I\). The <span class="link local"><a href="ikm-0042.html" title=" [ikm-0042]">normal sheaf</a></span> of \(X\) in \(\mathbb  P^n\) is therefore given by
+        \[          \begin {align*}              \mathcal  N_{X/ \mathbb  P^n} =  \mathscr {H \hspace {-2pt}om} _{ \mathcal  O_X}( \mathcal  L^{-1}  \otimes   \mathcal  O_X,  \mathcal  O_X) =  \mathcal  L  \otimes   \mathcal  O_X.          \end {align*}         \]</p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1446"><summary><header><h1>
+<span class="taxon">Corollary. </span>Degree/genus formula for a complete intersection in \(\mathbb  P^3\) <a class="slug" href="ikm-0040.html">[ikm-0040]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(C\) be the complete intersection of hypersurfaces \(S_1\) and \(S_2\) of degrees \(d_1\) and \(d_2\) respectively in \(\mathbb  P^3\). Then
+    \[g(C) =  \frac12 (d_1d_2(d_1 + d_2 - 4) + 2).\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1444" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-291.html">[#291]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We first show that the normal bundle of \(C\) in \(\mathbb  P^3\) is \(\mathcal  O(d_1)  \oplus   \mathcal  O(d_2)\) restricted to \(C\). 
+
+        Due to <a class="link local" href="#tree-1442">Lemma 2</a>, \(N_{S_i/ \mathbb  P^3} =  \mathcal  O_{ \mathbb  P^3}(d_i)  \otimes   \mathcal  O_Y\). By definition, \(\mathcal  N_{C/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{C}\) and \(\mathcal  N_{S_i/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{S_i}\), so there is a canonical quotient map
+        \[\mathcal  N_{C/ \mathbb  P^3} \to   \mathcal  N_{S_i/ \mathbb  P^3}|_C\]
+        since \(\mathcal  T_C\) is a subsheaf of \(\mathcal  T_{S_i}\). This gives us a morphism
+        \[\varphi : \mathcal  N_{C/ \mathbb  P}  \to   \mathcal  N_{S_1/ \mathbb  P^3}|_C \oplus   \mathcal  N_{S_1/ \mathbb  P^3}|_C =  \mathcal  T_X/( \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}).\]
+        Both of these bundles have the same rank at each point. Furthermore, since \(C\) is smooth, \(S_1\) and \(S_2\) intersect transversally at each point of \(C\) and thus \(\mathcal  T_C =  \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}\). Together, these two observations imply that \(\varphi\) is an isomorphism. Thus,
+        \[\mathcal  N_{C/ \mathbb  P^3}  \cong   \mathcal  O_{ \mathbb  P^3}(d_1)|_C  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1)|_C\]</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We now wish to apply adjunction (<a class="link local" href="#tree-1438">Theorem 1</a>). Before doing so, we note that
+        \[\bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) =  \mathcal  O_{ \mathbb  P^3}(d_1 + d_2)\]
+        by general properties of exterior powers. <span class="link local"><a href="ikm-0044.html" title=" [ikm-0044]">Remembering that the canonical sheaf of </a>\(\mathbb  P^3\)<a href="ikm-0044.html" title=" [ikm-0044]"> is</a></span> \(\mathcal  O_{ \mathbb  P^3} (-4)\), applying adjunction gives us
+        \[\begin {aligned}K_C              &amp; \cong   \left (K_{ \mathbb  P^3} \otimes   \left ( \bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) \right ) \right )|_C  \\              &amp; \cong   \left ( \mathcal  O_{ \mathbb  P^3}(-4) \otimes   \mathcal  O_{ \mathbb  P^3}(d_1 + d_2) \right )|_C  \\              &amp; \cong   \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_2)|_C.          \end {aligned}\]
+        <span class="link local"><a href="ikm-003Q.html" title=" [ikm-003Q]">Using the fact that </a>\(\operatorname {deg} (K_C) = 2g(C) - 2\)</span> and <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne exercise II.6.2</a></span>, we obtain
+        \[2g(C) - 2 =  \operatorname {deg} (C) \cdot   \operatorname {deg} ( \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_1)),\]
+        and rearranging gives us the desired genus/degree formula.
+    </p>
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        There are two facts used in the last line of <a class="link local" href="#tree-1446">Corollary 3</a>:
+        <ol>
+<li>
+<strong>(Pullback formula.)</strong> If \(C \hookrightarrow   \mathbb  P^r\) is a curve and \(L\) is a line bundle on \(\mathbb  P^r\), then
+            \[( \text {degree of } L|_C) = ( \text { degree of } C)  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]</li>
+            <li>
+<strong>(Intersection formula.)</strong> If \(C = S_1  \cap  ...  \cap  S_{n-1}\) is a complete intersection of hypersurfaces in \(\mathbb  P^n\), then
+            \[\operatorname {deg} (C) =  \prod _{i=1}^{n-1} \operatorname {deg} (S_i).\]</li>
+</ol>
+        We will later see that both of these formulas follow from the properties of the intersection of Chow cycles with divisors. Before doing this, however, we make two observations.
+    </p>
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1450" open="open"><summary><header><h1>
+<span class="taxon">Observation. </span>Degree of a finite locally free morphism <a class="slug" href="unstable-300.html">[#300]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                Compare the pullback formula above to the pullback formula for a morphism of curves \(f:X \to  Y\); the restriction \(L|_C\) is a pullback over the inclusion \(\iota :C \to   \mathbb  P^r\), and this inclusion additionally determines the degree of \(C\). It seems reasonable to suspect that the formula
+                \[( \text {degree of } L|_C) = ( \text { degree of } C)  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]
+                can be instead written
+                \[( \text {degree of } L|_C) = ( \text { degree of }  \iota )  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]
+                once one has properly made sense of \(\operatorname {deg} ( \iota )\). However, this is not the case. The most general notion of degree for a morphism \(f:X \to  Y\) of which I am aware is the following:
+            </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1448" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Finite locally free morphism of schemes <a class="slug" href="ikm-004F.html">[ikm-004F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  S\) be a morphism of schemes. We say that \(f\) is <em>finite locally free</em> if \(f\) is affine and \(f_* \mathcal  O_X\) is a finite locally free \(\mathcal  O_X\)-module. In this case we say that \(f\) has <em>rank</em> or <em>degree</em> \(d\) if the sheaf \(f_* \mathcal  O_X\) is finite locally free of degree \(d\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Note:</strong> If \(S\) is locally Noetherian, then \(f:X \to  S\) is finite locally free if and only if \(f\) is finite and flat. See <span class="link external"><a href="https://stacks.math.columbia.edu/tag/02K9" title="">Stacks 29.48</a></span>.
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                A morphism \(f:X \to  Y\) of curves over an algebraically closed field is finite and flat, and that \([K(X):K(Y)]\) is the degree as in the sense of <a class="link local" href="#tree-1448">Definition [ikm-004F]</a>.However, using this definition, it is clear that the only reasonable degree one can assign to an inclusion \(\iota :C \to   \mathbb  P^r\) for \(r  \geq  2\) is 0. It is clear that a finite locally free morphism \(f:X \to  Y\) has degree \(d\) if and only if the topological fiber of a point in \(Y\) is generically a finite set with \(d\) elements; and generically, such an inclusion \(\iota\) has empty fiber.
+            </p>
+</div></details></section>
+    
+        
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1456" open="open"><summary><header><h1>
+<span class="taxon">Observation. </span>Intersection with a divisor <a class="slug" href="unstable-301.html">[#301]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                The intersection formula above is a special case of the slightly more general fact: if \(V = X_1  \cap  ... \cap  X_s\) is a complete intersection in \(\mathbb  P^r\), then \(\operatorname {deg} (V) =  \prod   \operatorname {deg}  (X_i)\). This makes sense since "degree" is defined for arbitrary projective subvarieties in \(\mathbb  P^r\). However, notice that \(V\) is a prime divisor in \(W = X_1  \cap  ...  \cap  X_{s-1}\). Degree is defined for divisors in \(\mathbb  P^n\) and on a curve, so can \(\operatorname {deg} (V)\) be made sense of when \(V\) is thought of not as a projective variety, but as a divisor of \(W\)?
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                This seems nonsensical on the nose; the reason degree is defined for divisors on a curve and on \(\mathbb  P^n\) is that, in both of these cases, principal divisors have degree \(0\). In general, the coefficients of principal divisors need not sum to zero (take two copies of \(\mathbb  P^1\) glued away from \((1:0)\) for instance, then \(\operatorname {div} (x_0/x_1)\) has "degree" equal to \(-1\)). However, it turns out to always be true of projective varieties.
+            </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1454" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Degree of divisors is well-defined for projective varieties <a class="slug" href="ikm-004H.html">[ikm-004H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X  \subseteq   \mathbb  P^r_k\) be a closed projective variety over \(k\) an algebraically closed field. If \(D =  \sum  n_i [Y_i]\) is linearly equivalent to a principal divisor on \(X\), then
+    \[\operatorname {deg} (D) =  \sum  n_i  \operatorname {deg}  (Y_i) = 0,\]
+    where \(\operatorname {deg} (Y_i)\) is the degree of \(Y_i\) thought of as a dimension \(\operatorname {dim}  X - 1\) projective variety in \(\mathbb  P^r_k\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1452" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-276.html">[#276]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Consequence of <span class="link local"><a href="ikm-004G.html" title=" [ikm-004G]">Hartshorne exercise II.6.2</a></span>.
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                This allows us to define the degree of an arbitrary divisor on a projective variety. Furthermore, just as \(V\) above is a divisor on \(W\), for a projective variety \(X \subseteq   \mathbb  P^n\) and a divisor \(D\) on \(\mathbb  P^n\), we can define a divisor \([X \cdot  D]\) on \(X\) by accounting for multiplicities. Intersection with \(X\) therefore gives us a map \(\operatorname {Cl} ( \mathbb  P^n)  \to   \operatorname {Cl}  X\) which fits into the following commutative diagram:
+                <center><img src="resources/7c9d2a7db4542e6f3b99536f0f3c9190.svg"></center>
+                where the bottom horizontal map is multiplication by \(d =  \operatorname {deg} (X)\).
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                A full proof of the claims made in this observation can be done using the methods of <span class="link local"><a href="ikm-004G.html" title=" [ikm-004G]">Hartshorne Exercise II.6.2</a></span>, but we will instead see that this follows from the more general properties of Chow cycles.
+            </p>
+</div></details></section>
+    
+        
+        <section lang="en" class="block hide-metadata"><details id="tree-1458" open="open"><summary><header><h1>
+<span class="taxon"></span>Motivation for intersection theory <a class="slug" href="unstable-302.html">[#302]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                To further motivate the need for intersection theory, let's consider an alternate approach to <a class="link local" href="#tree-1446">Corollary 3</a> in which we first compute \(K_{S_1}\) by adjunction. We get that
+                \[K_{S_1} = (K_{ \mathbb  P^3} + S_1)|_{S_1} = ( \mathcal  O_{ \mathbb  P^3}(-4) +  \mathcal  O_{ \mathbb  P^3}(d_1))|_{S_1} =  \mathcal  O_{ \mathbb  P^3}(-4 + d_1)|_{S_1},\]
+                and after applying adjunction again, find
+                \[K_C = (K_{S_1} + C)|_{C} =  \big ( \mathcal  O_{ \mathbb  P^3}(-4 + d_1) +  \mathcal  O_{S_1}(C) \big )|_C.\]
+                Morally, we should then be able to compute \(\operatorname {deg} (K_C)\) using only the embedding of \(C\) into \(S_1\), forgetting that we were ever in \(\mathbb  P^3\) in the first place. However, we cannot accomplish this directly using the methods above, for the intersection pairing \(\operatorname {Cl} ( \mathbb  P^r_k)  \xrightarrow {(-) \cdot  X}  \operatorname {Cl} (X)\) is <em>not functorial</em>. More precisely, the restriction \((K_{S_1} + C)|_{C}\) is a pairing between a divisor of \(S_1\) and a subvariety of \(S_1\), and thus doesn't fit into the pairing diagram above pulled from <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Exercise II.6.2</a></span>.
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                The functoriality of Chow groups provides a systematic way to approach problems like <a class="link local" href="#tree-1446">Corollary 3</a>.
+            </p>
+</div></details></section>
+    </div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1492" open="open"><summary><header><h1>
+<span class="taxon"></span>Intersection theory encapsulates all previous notions of degree <a class="slug" href="unstable-303.html">[#303]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Tools from intersection theory generalize all notions of degree we've discussed up until this point. A "crash course" on the basic concepts and constructions of Chow groups is contained in the appendix; here, we focus on two main concepts: the degree map of an arbitrary variety proper over a field and the degree of a \(k\)-cycle on \(\mathbb  P^n\).
+    </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1472" open="open"><summary><header><h1>
+<span class="taxon"></span>The degree map on Chow <a class="slug" href="unstable-304.html">[#304]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1462" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>The degree map on Chow <a class="slug" href="ikm-0048.html">[ikm-0048]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(X\) is proper over \(S =  \operatorname {Spec}  K\) and \(\alpha  =  \sum _Pn_P [P]\) is a zero-cycle on \(X\), the <em>degree</em> of \(\alpha\), denoted by either \(\operatorname {deg} ( \alpha )\) or \(\int _X  \alpha\) is defined by
+    \[\operatorname {deg} ( \alpha ) =  \int _X  \alpha  =  \sum _P n_P[K(P):K] = p_* \alpha\]
+    where \(p:X \to  S\) is the structure morphism. This extends to a morphism
+    \[\int _X:A_*X \to  A_*S =  \mathbb  Z\]
+    by defining \(\int _X \alpha  =  \int _Y f_*( \alpha )\).
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+           The degree of a divisor (and therefore a line bundle) on a curve is simply the degree of the \(0\)-cycle it defines. 
+        </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1466" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Degree of divisors on curves agrees with the degree map <a class="slug" href="unstable-305.html">[#305]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">The degree of a divisor \(D\) on a curve \(X\) proper over a field \(K\) is precisely \(p_*D\), where \(p:X \to  K\) is the structure map.</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1464" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-306.html">[#306]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+                A Weil divisor on a curve is a \(0\)-cycle, the result then follows immediately.
+            </div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Similarly, the degree of a morphism between curves, or indeed a finite flat morphism between schemes, can be defined in terms of the degree map.
+        </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1470" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Pullback and pushforward of a finite flat morphism <a class="slug" href="ikm-004J.html">[ikm-004J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X  \to  Y\) be a <span class="link local"><a href="ikm-004F.html" title=" [ikm-004F]">finite flat</a></span> morphism of schemes proper over a field \(K\), with \(Y\) locally Noetherian, of degree \(d\). Then for all subvarieties \(V\) of \(Y\), \(f_*f^*[V] = d[V]\). The composite map
+    \[A_*Y  \xrightarrow {f^*} A_* X  \xrightarrow {f_*} A_*Y\]
+    is simply multiplication by \(d\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1468" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-275.html">[#275]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        If we show that \(f_*f^*[V] = d[V]\), then the result will follow. By definition,
+        \[f_*f^* [V] =  \sum _{W \subset  f^{-1}(V)}n_W \operatorname {deg} (W/V)[V],\]
+        so we need only show that \(\sum _{W \subset  f^{-1}(V)}n_W \operatorname {deg} (W/V) = d\). It is a general fact from commutative algebra (see <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">the Appendix of Fulton</a></span>) that if \(A\) is a local ring and \(B \cong  A^d\) is an \(A\)-algebra then
+        \(d= \sum _{ \mathfrak  n \in \textrm {Spm} \, B}[B_ \mathfrak  n/ \mathfrak  nB_ \mathfrak  n:A/ \mathfrak  m_A] \ell _{B_ \mathfrak  n}(B_ \mathfrak  n/ \mathfrak  m_AB_ \mathfrak  n)\).
+        Choosing \(A =  \mathcal  O_{Y, V}\) and \(B = A  \otimes _{ \mathcal  O_Y(U)}  \mathcal  O_X(f^{-1}(U))\) yields the result.
+    </p>
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            By functoriality, for a finite flat morphism \(f:X \to  Y\) with \(Y\) locally Noetherian, we obtain a commutative diagram
+            <center><img src="resources/1ec566460f2b88d3169d718f175059bf.svg"></center>
+            By <a class="link local" href="ikm-004J.html">Example [ikm-004J]</a> and commutativity of the diagram, the bottom row \(h \circ  g\) is multiplication by \(d\). If we apply \(f_*\) to a point \(P \in  X\), then by definition
+            \[                  \begin {aligned}                      \operatorname {deg} (f_*[P])                      &amp;=  \operatorname {deg} ([K(P):K(f(P))] [f(P)])  \\                      &amp;= [K(P):K(f(P))]  \operatorname {deg} ([f(P)])  \\                      &amp;= [K(P):K(f(P))] [K(f(P)):K]  \\                      &amp;= [K(P):K] =  \operatorname {deg} ([P]).                  \end {aligned}             \]
+            Extending by linearity, we see that \(\operatorname {deg} ( \alpha ) =  \operatorname {deg} (f_*( \alpha ))\), so \(h\) is the identity map on \(\mathbb  Z\). Thus \(g\) is multiplication by \(d\).
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            For a map of curves \(f:X \to  Y\), we can therefore define \(\operatorname {deg} (f)\) to be the integer \(d\) such that \(f_*f^*\) is multiplication by \(d\), and the left commutative square above gives us the pullback formula for curves: if \(D\) is a divisor on \(Y\) then
+            \[\operatorname {deg} (f^*D) =  \operatorname {deg} (f) \operatorname {deg} (D).\]</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1490" open="open"><summary><header><h1>
+<span class="taxon"></span>Degree of arbitrary classes in \(\mathbb  P^n\) <a class="slug" href="unstable-307.html">[#307]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            We now discuss the special case of \(\mathbb  P^n\) and prove the formulas used at the end of <a class="link local" href="#tree-1446">Corollary 3</a>. First prove that the Chow groups of \(\mathbb  P^n\) are equal to \(\mathbb  Z\) in each grade.
+        </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1476" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>An exact sequence of chow groups <a class="slug" href="ikm-004A.html">[ikm-004A]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(Y\) be a closed subscheme of a scheme \(X\) and let \(U = X - Y\). Let \(i:Y \to  X\), \(j:U \to  X\) be the inclusions. Then the sequence
+    \[A_kY \xrightarrow {i_*}A_kX \xrightarrow {j^*}A_kU  \to  0\]
+    is exact for all \(k\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1474" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-285.html">[#285]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Fulton Proposition 1.8</a></span>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1480" open="open"><summary><header><h1>
+<span class="taxon">Lemma. </span>Chow groups of \(\mathbb  P^n\) <a class="slug" href="ikm-0049.html">[ikm-0049]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(L^k\) be a \(k\)-dimensional linear subspace of \(\mathbb  P^n\), \(k=0,...,n\).
+    <ol>
+<li>\(A_k( \mathbb  P^n)\) is generated by \([L^k]\).</li>
+        <li>\(A_k( \mathbb  P^n) =  \mathbb  Z[L^k] =  \mathbb  Z.\)</li>
+</ol></p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1478" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-286.html">[#286]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    We get that \(A_n( \mathbb  P^n) =  \mathbb  Z [ \mathbb  P^n]\) for free, since the top Chow group is always generated by the irreducible components of top dimension. For \(k = n-1\), use the exact sequence from <a class="link local" href="ikm-004A.html">Proposition [ikm-004A]</a> with \(X =  \mathbb  P^n\), \(Y = L^{n-1} =  \mathbb  P^{n-1}\), and \(U = X - Y  \cong   \mathbb  A^n\). The exact sequence is then
+    \[A_{n-1}  \mathbb  P^{n-1}  \to  A_{n-1} \mathbb  P^n  \to  0\]
+    since all but the <span class="link local"><a href="ikm-004K.html" title=" [ikm-004K]">top Chow group of </a>\(\mathbb  A^n\)<a href="ikm-004K.html" title=" [ikm-004K]"> is trivial</a></span>.
+    We then recursively obtain the result for \(k &lt; n\).
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">We can now easily define the degree of a \(k\)-cycle on \(\mathbb  P^n\).</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1482" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Degree of a \(k\)-cycle in \(\mathbb  P^n\) <a class="slug" href="ikm-004L.html">[ikm-004L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(L^k\) be a \(k\)-dimensional linear subspace of \(\mathbb  P^n\), \(k = 0,...,n\). Then
+    \[c_1( \mathcal  O(1))  \cap  [L^k] = [L^{k-1}]\]
+    for \(k=1,...,n\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(L^k\) be a chosen generator for \(A_k \mathbb  P^n\) as in <a class="link local" href="ikm-004J.html">Example [ikm-004J]</a>. The <em>degree of a \(k\)-cycle</em> \(\alpha   \in  A_k \mathbb  P^n\) is defined to be the integer \(d\) such that \(\alpha   \sim  d[L^k]\). Equivalently,
+    \[\operatorname {deg} ( \alpha ) =  \int _{ \mathbb  P^n} c_1( \mathcal  O(1))^k  \cap   \alpha .\]
+    In particular, for a closed \(d\)-dimensional subvariety \(V\) of \(\mathbb  P^n\), \(\operatorname {deg} (V)\) is the number of points of intersection between \(V\) and a general \((n-d)\)-dimensional linear subspace \(L^{n-d}\) of \(\mathbb  P^n\).
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            We can now recover the remaining notions of degree and prove the formulas used at the end of the proof of <a class="link local" href="#tree-1446">Corollary 3</a>.
+        </p>
+<section lang="en" class="block hide-metadata"><details id="tree-1484" open="open"><summary><header><h1>
+<span class="taxon"></span>Recovering the remaining notions of degree <a class="slug" href="unstable-308.html">[#308]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 29, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                By <a class="link local" href="ikm-004L.html">Definition [ikm-004L]</a>, the degree of a curve \(C\) embedded in \(\mathbb  P^n\) is precisely the number of points of intersection with a general hyperplane {L^k} when \(k = n-1\). Such a general \(L^k\) always exists by <span class="link local"><a href="ikm-004E.html" title=" [ikm-004E]">Bertini's theorem</a></span>, and removes the need for keeping track of multiplicities.
+            </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+                Furthermore, any line bundle on \(\mathbb  P^n\) is rationally equivalent to \(\mathcal  O_{ \mathbb  P^n}(dL^k)\) for some \(d\) and \(k = n-1\). Then by <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">additivity</a></span>,
+                \[\operatorname {deg} (O_{ \mathbb  P^n}(dL^k)) =  \int _{ \mathbb  P^n} c_1( \mathcal  O(1))  \cap  O_{ \mathbb  P^n}(dL^k) = d  \int _{ \mathbb  P^n} c_1( \mathcal  O(1))  \cap  O_{ \mathbb  P^n}(L^k) = d.\]
+                Hence <a class="link local" href="ikm-004L.html">Definition [ikm-004L]</a> recovers the degree of a curve and the degree of a line bundle in \(\mathbb  P^n\).
+            </p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1488" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Proof of two degree formulas <a class="slug" href="ikm-004P.html">[ikm-004P]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">The following two formulas appear in the proof of <a class="link local" href="#tree-1446">Corollary 3</a>:</p>
+<ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+<strong>(Pullback formula.)</strong> If \(C \hookrightarrow   \mathbb  P^r\) is a curve and \(L\) is a line bundle on \(\mathbb  P^r\), then
+    \[( \text {degree of } L|_C) = ( \text { degree of } C)  \cdot  ( \text { degree of a line bundle } L  \text { on }  \mathbb  P^r)\]</li>
+    <li>
+<strong>(Intersection formula.)</strong> If \(C = S_1  \cap  ...  \cap  S_{n-1}\) is a complete intersection of hypersurfaces in \(\mathbb  P^n\), then
+    \[\operatorname {deg} (C) =  \prod _{i=1}^{n-1} \operatorname {deg} (S_i).\]</li>
+</ol>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">Intersection theory provides effortless proofs of both of these facts.</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1486" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-269.html">[#269]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <ol xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+<li>
+            The restriction \(L|_C = c_1(L)  \cap  C\) is simultaneously an element of \(A_0C\) and \(A_0 \mathbb  P^r\). We know that \(L  \cong   \mathcal  O(d)\) where \(d =  \operatorname {deg} (L)\), hence the degree of \(L|_C\) is therefore given by
+            \[                  \begin {aligned}                      \operatorname {deg} (L|_C)                        &amp;=  \int _{ \mathbb  P^n} L|_C  \\                        &amp;=  \int _{ \mathbb  P^n} c_1( \mathcal  O(d))  \cap  C  \\                        &amp;= d  \int _{ \mathbb  P^n} c_1( \mathcal  O(1))  \cap  C  \\                        &amp;=  \operatorname {deg}  (L)  \cdot   \operatorname {deg}  (C),                  \end {aligned}             \]
+            where in the second to last line we have used the <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">additivity property</a></span> of the first Chern class.
+        </li>
+        <li>
+            Recall that for any pseudo-divisor \(D\) on a scheme \(X\) and \(k\)-cycle \(\alpha\), \(c_1( \mathcal  O_X(D)) \cap   \alpha  = D \cdot   \alpha\). The class \([C]  \in  A_1( \mathbb  P^r)\) is given
+            \[[C] = [S_1] \cdot  ...  \cdot  [S_{n-1}].\]
+            Furthermore, since each class \([S_i]\) is a Weil divisor of degree \(d_i\),
+            \[[C] = c_1( \mathcal  O(d_1)) \cap  ...  \cap  c_1( \mathcal  O(d_{n-2}))  \cap  [S_{n-1}].\]
+            This implies by <span class="link local"><a href="ikm-004O.html" title=" [ikm-004O]">commutativity and additivity of Chern classes</a></span> that
+            \[                  \begin {aligned}                      \operatorname {deg} (C)                          &amp;=  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))  \cap  [C]  \\                          &amp;=  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))  \cap  c_1( \mathcal  O(d_1)) \cap  ...  \cap  c_1( \mathcal  O(d_{n-2}))  \cap  [S_{n-1}]  \\                          &amp;= d_1 \cdot  ... \cdot  d_{n-2}  \int _{ \mathbb  P^r} c_1( \mathcal  O(1))^{n-1}[S_{n-1}]  \\                          &amp;=  \operatorname {deg} (S_1) \cdot  ... \cdot   \operatorname {deg} (S_{n-1}).                  \end {aligned}             \]</li>
+</ol>
+</div></details></section>
+ 
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">This completes the proof of <a class="link local" href="#tree-1446">Corollary 3</a>.</p>
+</div></details></section>
+</div></details></section>
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-1550" open="open"><summary><header><h1>
+<span class="taxon"></span>Appendix: Crash course in intersection theory <a class="slug" href="ikm-003T.html">[ikm-003T]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1494" open="open"><summary><header><h1>
+<span class="taxon"></span>Conventions of intersection theory in Fulton <a class="slug" href="ikm-003U.html">[ikm-003U]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We adopt the following conventions in intersection theory:
+    <ul>
+<li>
+            A <em>scheme</em> is an algebraic scheme over a field.
+        </li>
+        <li>
+            A <em>variety</em> is a reduced and irreducible scheme.
+        </li>
+        <li>
+            A <em>point</em> in a scheme is always a closed point unless otherwise specified.
+        </li>
+        <li>
+            A <em>subvariety</em> of a scheme is a closed subscheme which is a variety.
+        </li>
+        <li>
+            The <em>local ring</em> of a scheme \(X\) along a subvariety \(V\) is denoted \(\mathcal  O_{X,V}\) or \(\mathcal  O_{V,X}\) (authors flip the notation). It is the local ring of the generic point of \(V\). The maximal ideal of this ring is denoted \(\mathfrak  m_{V,X}\).
+        </li>
+        <li>
+            A <em>flat morphism</em> \(f:X \to  Y\) of schemes is always assumed to have relative dimension \(n\) for some integer \(n\) (i.e. for each \(y  \in  Y\) the scheme theoretic fiber \(X_y\) has dimension \(n\)).
+        </li>
+</ul></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Important notes:
+    <ul>
+<li>
+            It is important that we allow ambient varieties to have singularities; the construction of intersection cycles will involve blowing up at singularities of subschemes, even on nonsingular varieties.
+        </li>
+        <li>
+            Although little is lost if all schemes are assumed to be varieties over algebraically closed fields, we must consider arbitrary closed subschemes; in other words, the defining ideals must be remembered and not only up to radical.
+        </li>
+        <li>
+            An algebraic scheme over a field \(k\) is a scheme \(X\) over \(\operatorname {Spec}  k\) so that the structure morphism is of finite type. In particular, this means that an algebraic scheme is noetherian.
+        </li>
+</ul></p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1498" open="open"><summary><header><h1>
+<span class="taxon"></span>Orders of zeros and poles <a class="slug" href="ikm-003V.html">[ikm-003V]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In order to define rational equivalence for arbitrary Chow cycles, we need to define the <em>order of vanishing</em> of a rational function along an arbitrary codimension 1 subvariety. This will be a homomorphism \(\operatorname {ord} _V:K(X)^* \to   \mathbb  Z\) so that
+    \[\operatorname {ord} _V(rs) =  \operatorname {ord} _V(r) +  \operatorname {ord} _V(s)\]
+    for all \(r,s \in  K(X)^*\). The correct definition is the following:
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1496" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Order of vanishing along a variety <a class="slug" href="ikm-003W.html">[ikm-003W]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a variety and \(V\) a codimension 1 subvarity of \(X\) in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">intersection thoery</a></span>. Set \(A =  \mathcal  O_{V,X}\) and let \(r  \in  A\) be a rational function which is regular on \(V\). We define the <em>order of \(r\) along \(V\)</em> to be the length of the \(A\)-module \(A/(r)\):
+    \[\operatorname {ord} _V(r) = l_A(A/(r)).\]
+    For an arbitrary rational function \(f =  \frac {r}{s}  \in  ( \operatorname {Frac}  A)^* = K(X^*)\) we then have
+    \[\operatorname {ord} _V(f) =  \operatorname {ord} _V(r) -  \operatorname {ord} _V(s).\]</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We note that when \(X\) is a curve over an algebraically closed field \(k\), this definition coindices with \(\operatorname {dim} _k A/(r)\), and when the curve is non-singular, then \(A\) is a discrete valuation ring and \(\operatorname {ord} _V(r)\) is simply the valuation of \(r\) at the variety (point) \(V\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1500" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Chow cycles, chow groups and rational equivalence <a class="slug" href="ikm-003X.html">[ikm-003X]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be an algebraic scheme in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">intersection theory</a></span>. A <em>\(k\)-cycle</em> on \(X\) is a finite formal sum
+    \[\sum _{n_i}[V_i]\]
+    where \(V_i\) are \(k\)-dimensional subvarieties of \(X\) and the \(n_i\) are integers. The group of \(k\)-cycles on \(X\) is denoted \(Z_kX\) and is a free-abelian group on the \(k\)-dimensional subvarieties of \(X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    For any \((k+1)\)-dimensional subvariety \(W\) of \(X\) and any rational function \(r \in  K(W)^*\) on \(W\), we define \([ \operatorname {div} (r)]\) on \(X\) by
+    \[[ \operatorname {div} (r)] =  \sum   \operatorname {ord} _V(r)[V],\]
+    where the sum is taken over all dimension \(k\) subvarities of \(W\). <span class="link local"><a href="ikm-003Z.html" title=" [ikm-003Z]">Since </a>\(\operatorname {ord} _V(r) = 0\)<a href="ikm-003Z.html" title=" [ikm-003Z]"> except at finitely many </a>\(V\)</span>, this is a well-defined \(k\)-cycle. We call such a \(k\)-cycle a <em>rational \(k\)-cycle</em>, and we say that some other \(k\)-cycle \(\alpha \in  Z_kX\) is <em>rationally equivalent to \(0\)</em> if there exist finitely many dimension \((k+1)\)-subvarieties \(W_i\) and rational functions \(r_i  \in  K(W_i)^*\) such that
+    \[\alpha  =  \sum  [ \operatorname {div}  (r_i)].\]
+    Since \([ \operatorname {div} (r^-1)] = -[ \operatorname {div} (r)]\), the set \(\operatorname {Rat} _k X\)of \(k\)-cycles rationally equivalent to \(0\) form a subgroup of \(Z_k X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Note that there is <span class="link local"><a href="ikm-003Y.html" title=" [ikm-003Y]">another definition of rational equivalence</a></span> which makes use of proper pushforwards.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <em>\(k\)-th Chow group</em>, or alternatively, the <em>group of \(k\)-cycles modulo rational equivalence on \(X\)</em> is defined to be
+    \(A_k X = Z_k X /  \operatorname {Rat} _k X.\)
+    We also define
+    \[Z_*X =  \bigoplus _{k=1}^{ \operatorname {dim}  X}Z_k X , \hspace {1cm} A_*X =  \bigoplus _{k=1}^{ \operatorname {dim}  X}A_k X,\]and we call an element \(\alpha   \in  A_* X\) a <em>Chow cycle</em> or simply a <em>cycle</em> on \(X\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1520" open="open"><summary><header><h1>
+<span class="taxon"></span>Proper pushforward <a class="slug" href="unstable-293.html">[#293]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1502" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Proper pushforward <a class="slug" href="ikm-0046.html">[ikm-0046]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a proper morphism of schemes in the <span class="link local"><a href="ikm-003S.html" title=" [ikm-003S]">sense of Fulton's intersection theory</a></span>. Then the image of a subvariety \(V\) under \(f\) is a closed subvariety \(W = f(V)\) in \(Y\). The restriction \(f:V \to  W\) is clearly dominant and thus induces a field extension 
+    \[K(W) \subseteq  K(V)\].
+    This extension is finite if and only if the transcendence degree of \(K(V)\) over \(K(W)\) is 0 if and only if \(\operatorname {dim} (V) =  \operatorname {dim} (W)\). Set
+    \[      \operatorname {deg} (V/W) =  \begin {cases}         [K(V):K(W)] &amp;  \text {if }  \operatorname {dim} (W) =  \operatorname {dim} (V)  \\          0 &amp; \text {if }  \operatorname {dim} (W) &lt;  \operatorname {dim} (V)      \end {cases}     \]
+    and define
+    \[f_*[V] =  \operatorname {deg} (V/W) [W].\]
+    This extends linearly to a homormorphism \(f_*:Z_kX  \to  Z_kY\), and by <a class="link local" href="ikm-0047.html">Theorem [ikm-0047]</a>, passes to a homormorphism \(f_*:A_kX \to  A_kY\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    This map is functorial: if \(g:Y \to  Z\) is also proper, then \((g \circ  f)_* = g_* \circ  f_*\) by the multiplicativity of degrees of field extensions.
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1506" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Proper pushforward respects rational equivalence <a class="slug" href="ikm-0047.html">[ikm-0047]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    If \(f:X \to  Y\) is a proper morphism and \(\alpha\) is a \(k\)-cycle on \(X\) which is rationally equivalent to zero, then \(f_* \alpha\) is rationally equivalent to zero on \(Y\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1504" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-287.html">[#287]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 1, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        As defined in <a class="link local" href="ikm-0046.html">Definition [ikm-0046]</a> the map \(f_*\) is a homomorphism, so we may assume \(\alpha  = [ \operatorname {div} (r)]\) for some \(r \in  K(V)\) with \(V\) some \((k+1)\)-dimensional subvariety of \(X\). We can then replace \(X\) with this subvariety and \(Y\) with \(f(V)\), since any subvariety \(W \subseteq  Y\) of dimension equal to \(\operatorname {dim}  f(V) - 1\) not contained in \(f(V)\) won't have preimage lying in \(V\).
+    </p>
+
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We can therefore assume \(Y\) and \(X\) are varieties and \(f:X \to  Y\) is surjective. The result then follows from <a class="link local" href="ikm-004D.html">Proposition [ikm-004D]</a>.
+    </p>
+</div></details></section>
+ 
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1518" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Key fact for well-definedness of proper pushforward <a class="slug" href="ikm-004D.html">[ikm-004D]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose \(f:X \to  Y\) is a proper, surjective morphism of varieties in the sense of <span class="link local"><a href="ikm-003U.html" title=" [ikm-003U]">Fulton's intersection theory</a></span>, and let \(r \in  R(X)^*\). Then
+    <ol>
+<li>\(f_*[ \operatorname {div}  (r)] = 0\) if \(\operatorname {dim}  Y &lt;  \operatorname {dim}  X\)</li>
+        <li>\(f_*[ \operatorname {div}  (r)] = [ \operatorname {div} (N(r))]\) if \(\operatorname {dim}  Y =  \operatorname {dim}  X\).</li>
+</ol>
+    In (2), \(K(X)\) is a finite extension of \(K(Y)\) and \(N(r)\) is the <em>norm</em> of \(r\), i.e. the determinant of the \(K(Y)\)-linear endomorphism of \(K(X)\) given by multiplication by \(r\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1516" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-283.html">[#283]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    
+    <section lang="en" class="block hide-metadata"><details id="tree-1508"><summary><header><h1>
+<span class="taxon"></span>Case 1 <a class="slug" href="unstable-279.html">[#279]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>(Case 1).</strong> Take \(Y =  \operatorname {Spec}  (K)\), \(K\) a field, and \(X =  \mathbb  P^1\). Then \(K(X) = K(t)\) where we choose \(t =  \frac {x_1}{x_0}\). Since the order functions \(\operatorname {ord} _V:K(X)^* \to   \mathbb  Z\) are homomorphisms and \(K(X)^*\) is generated by irreducible polynomials and their inverses, we can assume \(r\) is a irreducible polynomial of degree \(d\). The ideal it generates in \(\Gamma (U,  \mathcal  O_X) = K[t]\) is thus maximal and corresponds to a closed point \(P \in  X\). Then \(r\) generates the maximal ideal of \(\mathcal  O_{X,P}\) and is invertible in \(\mathcal  O_{X,Q}\) for every \(P  \neq  Q  \in  U\), so \(v_P(r) = 1\) and \(v_Q(r) = 0\). The only point not in \(U\) is \(P_ \infty  = (0:1)\), which has coordinate \(1/t\). The valuation is \(v_{P_ \infty }(r) = -d\) since \((1/t)^d r  \in   \mathcal  O_{X,P_ \infty }\) is invertible. Thus
+            \[[ \operatorname {div} _X(r)] = [P] - d[P_ \infty ].\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            The residue field \(K(P) =  \mathcal  O_{X,P}/(r)\) is a degree \(d\) extension of \(K\). The point at infinity is simply the vanishing of \(x_0\), so \(K(P_ \infty ) =  \mathcal  O_{X,P_ \infty }/(x_0) = K\). Thus
+            \[f_*[ \operatorname {div} _X(r)] = d \cdot  [f(P)] - d \cdot  [f(P_ \infty )] = 0.\]</p>
+</div></details></section>
+
+    <section lang="en" class="block hide-metadata"><details id="tree-1510"><summary><header><h1>
+<span class="taxon"></span>Case 2 <a class="slug" href="unstable-280.html">[#280]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            We now prove part (2) in the special case that \(f:X \to  Y\) is a finite map, so let \(\operatorname {dim}  X =  \operatorname {dim}  Y\), fix a codimension \(1\) subvariety \(W \subseteq  Y\) and let \(V_1,...,V_n\) be the subvarieties of \(X\) mapped by \(f\) onto \(f^{-1}(W)\). Set \(F F = K(Y)\), \(L = K(X)\) and \(A =  \mathcal  O_{Y,W} \subset  F\). Then there exists some ring \(B \subset  L\) satisfying
+            <ol>
+<li>\(B\) is a domain, finite over \(A\) thought of as a subring of \(L \supset  F\)</li>
+                <li>\(\operatorname {Frac}  (B) = L\)</li>
+                <li>\( (A \setminus   \{ 0 \} )^{-1}B = B \otimes _A F = L\)</li>
+                <li>The geneneric point \(\eta _i\) of \(V_i\) is a maximal ideal \(\mathfrak  m_i\) of \(B\) such that \(B_{ \mathfrak  m_i}  \cong   \mathcal  O_{V_i, X}\).</li>
+</ol>
+            To see this, take an affine \(U'\) in \(Y\) (noting that this necessarily contains the generic point). Finite maps are affine, so \(U = f^{-1}(U)\) is affine in \(X\). Then choose 
+            \[B = A \otimes _{ \Gamma (U',  \mathcal  O_Y)}  \Gamma (U,  \mathcal  O_X).\]
+            The ring \(B\) is a tensor product of domains over a domain and hence is a domain itself. Given a basis for \(L\) over \(F\), we may clear denominators to assume all the basis elements lie in \(\mathcal  O_X(U)\). Then if \(S = A \setminus   \{ 0 \}\) we obtain
+            \[S^{-1}B = S^{-1}A \otimes _{ \mathcal  O_Y(U')} \mathcal  O_X(U) = F \otimes _{ \mathcal  O_Y(U')} \mathcal  O_X(U)  \cong  L.\]
+            Finally, notice that \(\operatorname {Spec}  B\) is defined via the fiber diagram
+            <center><img src="resources/f06a1d08ca2fdac58af70ab123e2482a.svg"></center>
+            The maximal ideal corresponding to the generic point \(\eta _W\) of \(W\) is the unique maximal ideal of \(A\), so the inclusion of the scheme-theoretic fiber \(f^{-1}( \eta _W)\) into \(U\) factors through the map \(\operatorname {Spec}  (B)  \to  U\):
+            <center><img src="resources/1a78bfa05f38b74548b587280d711924.svg"></center>
+            However, topologically \(f^{-1}( \eta _W)\) consists precisely of the generic points of the \(V_i\). Hence we get a maximal ideal \(\mathfrak  m_i\) in \(B\) for each of the components \(V_i\).
+        </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            To prove part (2) of the theorem in this case, we must show
+            \[f_*([ \operatorname {div} (r)]) =  \sum _i  \operatorname {ord} _{V_i}(r)  \cdot  [K(V_i):K(W)] =  \operatorname {ord} _W(N(r)).\]
+            Since the order functions and \(N\) are homomorphisms, we can assume \(r \in  B\). Here we reference <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Lemmas A.2.2, A.2.3 and A.3 in Fulton's </a><em><a href="fulton-0002.html" title=" [fulton-0002]">Intersection Theory</a></em></span>. From these lemmas, we get that the left-hand side above is \(l_A( \operatorname {coker} ( \varphi ))\) where \(\varphi\) is the endomorphism of \(B\) induced by multiplication by \(r\). The norm \(N(r)\) is \(\det ( \varphi )\) where \(\varphi\) here is the induced endomorphism on \(L\). The equality \(l_A( \operatorname {coker} ( \varphi )) =  \operatorname {ord} _W( \det ( \varphi ))\) then follows from Lemma A.3.
+        </p>
+</div></details></section>
+
+    <section lang="en" class="block hide-metadata"><details id="tree-1512"><summary><header><h1>
+<span class="taxon"></span>Case 3 <a class="slug" href="unstable-281.html">[#281]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            The general case of (2) in the proposition is the same as Case 2, since we can always find the required \(B\). The key fact is that \(X \to  Y\) can be assumed to be normal by functoriality, since normalization induces a map \(\tilde  f: \widetilde  X \to   \widetilde  Y\). Then, as before, we take \(A\) to be the local ring of \(W\) in \(Y\) noting that since \(W\) is assumed codimension \(1\), \(A\) is a discrete valuation ring. Define \(B\) to be the integral closure of \(A\) in \(L = K(X)\). The discrete valuation criterion for properness then implies \(B_{ \mathfrak  p_i}\) dominates a local ring \(\mathcal  O_{V_i,X}\) for each prime ideal \(\mathfrak  p_i \subset  B\). The \(V_i\) thus obtained are distinct since proper maps are separated. Since \(\mathcal  O_{V_i, X}\) is one-dimensional and normal, \(\mathcal  O_{V_i,X} = B_{ \mathfrak  p_i}\) and then we conclude as in case 2.
+        </p></div></details></section>
+    <section lang="en" class="block hide-metadata"><details id="tree-1514"><summary><header><h1>
+<span class="taxon"></span>Case 4 <a class="slug" href="unstable-282.html">[#282]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 2, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Finally, we come to the general case of (1). If \(\operatorname {dim} (Y)  \leq   \operatorname {dim} (X) - 2\), then for any codimension \(1\) variety \(V\) of \(X\) the image \(f(V)\) is of dimension strictly smaller than \(V\), and hence \(f_*\) is identically zero. Assume then that \(\operatorname {dim}  Y =  \operatorname {dim}  X - 1\) and let \(F = K(Y)\) as before. The coefficient of \(Y\) in \(f_*[ \operatorname {div} (r)]\) is
+            \[\sum   \operatorname {ord} _V(r)[K(V):F]\]
+            where the sum is taken over all codimension \(1\) varieties in \(X\) whose image is \(Y\). Let \(\eta\) be the generic point of \(Y\). Then we have a fiber diagram 
+            <center><img src="resources/54803e017ef0b05e4d0bff200722a449.svg"></center>
+            and can thus replace \(Y\) with \(\operatorname {Spec}  F\) and \(X\) with \(X \times _Y  \{ \eta \}\). This makes \(X\) a curve over \(Y =  \operatorname {Spec}  F\)</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+            Let \(h: \widetilde {X} \to  X\) be the normalization of \(X\), which is in particular smooth, and thus we obtain a finite map \(g: \widetilde  X \to   \mathbb  P^1_F\). Let \(p\) be the projection from \(\mathbb  P^1_F\) to \(Y\), thus giving us a commutative diagram:
+            <center><img src="resources/20c270345fbb0bfba1465f24d7ba3f85.svg"></center>
+            Choose \(\tilde {r}  \in  K( \widetilde  X)\) to be the image of \(r\) under the isomorphism \(K(X)  \cong  K( \widetilde  X)\). By functoriality and Case 2 applied to \(h\), a finite map, we obtain
+            \[f_*[ \operatorname {div} (r)] = f_*h_*[ \operatorname {div} ( \tilde  r)] = p_*g_*[ \operatorname {div} ( \tilde  r)].\]
+            The far right-hand side of the above equation is zero since \(g_*[ \operatorname {div} ( \tilde  r)] = [ \operatorname {div} (N( \tilde  r))]\) by Case 2 and \(h_* [ \operatorname {div} (N( \tilde  r))] = 0\) by Case 1.
+        </p>
+</div></details></section>
+</div></details></section>
+ 
+</div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1528" open="open"><summary><header><h1>
+<span class="taxon"></span>Flat pullback <a class="slug" href="unstable-294.html">[#294]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1522" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Flat pullback of Chow cycles <a class="slug" href="ikm-004B.html">[ikm-004B]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a flat morphism of schemes of relative dimension \(n\) in the sense of <a class="link local" href="ikm-003U.html">§ [ikm-003U]</a>. For any closed subvariety \(V\) of dimension \(k\) in \(Y\) set
+    \[f^*[V] = [f^{-1}(V)]  \in  A_{n+k}X.\]
+    Extending by linearity, we obtain a map \(f^*:A_k Y \to  A_{n + k}X\) by <a class="link local" href="ikm-004C.html">Theorem [ikm-004C]</a>.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1526" open="open"><summary><header><h1>
+<span class="taxon">Theorem. </span>Flat pullback is identically zero on rational cycles <a class="slug" href="ikm-004C.html">[ikm-004C]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  Y\) be a flat morphism of schemes of relative dimension \(n\) and \(\alpha\) a \(k\)-cycle on \(Y\) which is rationally equivalent to zero. Then \(f^* \alpha\) is rationally equivalent to zero in \(Z_{n+k}X\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1524" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-284.html">[#284]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Ommitted</a></span>, see <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton, Theorem 1.7</a></span>.
+</div></details></section>
+ 
+</div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1542" open="open"><summary><header><h1>
+<span class="taxon"></span>Intersecting with divisors <a class="slug" href="unstable-295.html">[#295]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1530" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Pseudo-divisors <a class="slug" href="ikm-004I.html">[ikm-004I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    A <em>pseudo-divisor</em> on a scheme \(X\) is a triple \((L, Z, s)\) where \(L\) is a line bundle on \(X\), \(Z\) is a closed subset of \(X\), and \(s\) is a nowhere vanishing section of \(L\) on \(X - Z\) (equivalently, \(s\) is a trivialization of the restiction of \(L\) to \(X - Z\)). We call \(L\) the <em>line bundle</em>, \(Z\) the <em>support</em> and \(s\) the <em>section</em> of the pseudo-divisor.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Data \((L',Z',s')\) define the same pseudo-divisor if \(Z = Z'\) and there is an isomorphism \(\sigma :L \to  L'\) such that the restriction of \(\sigma\) to \(X - Z\) takes \(s\) to \(s'\). Note that a pseudo-divisor with support \(X\) is simply an isomorphism class of line bundles on \(X\).
+</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1540" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with pseudo-divisors <a class="slug" href="ikm-004M.html">[ikm-004M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">This definition requires a series of constructions.</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1532" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with a single subvariety <a class="slug" href="unstable-270.html">[#270]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a <span class="link local"><a href="ikm-004L.html" title=" [ikm-004L]">pseudo-divisor</a></span> on a scheme \(X\), and let \(V\) be a \(k\)-dimensional subvariety of \(X\). Define a class, denoted \(D \cdot  [V]\) or \(D \cdot  V\) in \(A_{k-1}(|D| \cap  V)\) as follows. Let \(j:V \to  X\) be the closed embedding of \(V\) into \(X\). The restriction \(j^*D\) is then a pseudo-divisor on \(V\) whose support is \(|D| \cap  V\). Define \(D \cdot  [V]\) to be the Weil divisor class of \(j^*D\):
+        \[D \cdot  [V] = [j^*D].\]
+        We can regard \(D \cdot  [V]\) as an element of \(A_{k-1}Y\) for any \(|D| \cap  V  \subset  Y \subset  X\).
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1534" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with a cycle <a class="slug" href="unstable-271.html">[#271]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a pseudo-divisor on a scheme \(X\) and \(\alpha  =  \sum  n_V[V]\) a \(k\)-cycle. The <em>support</em> of \(\alpha\) is the union of all \(V\) appearing with nonzero coefficient in the sum defining \(\alpha\):
+        \[| \alpha | =  \bigcup _{n_V  \neq  0} V.\]
+        We define the <em>intersection class</em> \(D \cdot   \alpha\) in \(A_{k-1}(|D| \cap  | \alpha |)\) by setting
+        \[D \cdot   \alpha  =  \sum _{V} n_V D \cdot  [V].\]
+        As before, we can view \(D \cdot   \alpha\) as a class in \(A_{k-1}Y\) for any subvariety \(Y \subset  X\) containing \(|D| \cap  | \alpha |\).
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1536" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection as a map on Chow groups <a class="slug" href="unstable-272.html">[#272]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D\) be a pseudo-divisor on a scheme \(X\) and \(Y\) a closed subscheme of \(X\). Then the mapping \(\alpha   \mapsto  D \cdot   \alpha\) determines a homomorphism
+        \[A_kY  \to  A_{k-1}(|D| \cap  Y)\]
+        by <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.1</a></span>.
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1538" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Intersection with several pseudo-divisors <a class="slug" href="unstable-273.html">[#273]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Let \(D_1,...,D_n\) all be pseudo-divisors on a scheme \(X\) with a closed subvariety of \(Y\). We obtain a map \(A_kY  \to  A_{k-n}(|D_1| \cap  ... \cap  |D_n| \cap  Y)\) by recursively defining
+        \[\alpha   \to  D_1  \cdot  ...  \cdot  D_n  \cdot   \alpha  = D_1  \cdot  (D_2  \cdot  ...  \cdot  D_n  \cdot   \alpha ).\]
+        By <span class="link local"><a href="fulton-0002.html" title=" [fulton-0002]">Fulton Corollary 2.4.2</a></span>, this is independent of the ordering on the \(D_i\). 
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        More generally, if \(P\) is a homogeneous polynomial in \(T_1,...,T_n\) of degree \(d\) with integer coefficients and \(Z\) is any closed subscheme of \(X\) containing the support of each \(D_i\) and \(\alpha\), then we can define
+        \[P(D_1,...,D_n) \cdot   \alpha   \in  A_{k-d}(Z).\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Finally, in the special case that \(k = n\) and \(Y = |D_1| \cap  ...  \cap  |D_n| \cap  | \alpha |\) is complete, we define an <em>intersection number</em> 
+        \[(D_1 \cdot  ...  \cdot  D_n \cdot   \alpha )_X =  \int _Y D_1 \cdot  ...  \cdot  D_n  \cdot   \alpha .\]</p>
+</div></details></section>
+</div></details></section>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1548" open="open"><summary><header><h1>
+<span class="taxon"></span>Chern class of a line bundle <a class="slug" href="unstable-296.html">[#296]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-1544" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Chern class of a line bundle <a class="slug" href="ikm-004N.html">[ikm-004N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(L\) be  aline bundle on a scheme \(X\). For any \(k\)-dimensional subvariety \(V\) of \(X\) the restriction \(L|_V\) is isomorphic to \(\mathcal  O_V(C)\) for some Cartier divisor \(C\) on \(V\) (see <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne Section II.6</a></span>) up to linear equivalence. The Weil divisor \([C]\) then determines an element in \(A_{k-1}(X)\), which we denote \(c_1(L) \cap  [V]\):
+    \[c_1(L) \cap  [V] = [C].\]
+    This extends to a homomorphism \(\alpha \mapsto  c_1(L) \cap   \alpha\) from \(Z_kX\) to \(A_{k-1}X\). If \(L =  \mathcal  O_X(D)\) for a pseudo-divisor on \(X\), then it follows from <a class="link local" href="ikm-004M.html">Definition [ikm-004M]</a> that
+    \[c_1( \mathcal  O_X(D))  \cap   \alpha  = D \cdot   \alpha .\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1546" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Properties of the first chern class of a line bundle <a class="slug" href="ikm-004O.html">[ikm-004O]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol>
+<li>
+            If \(\alpha\) is rationally equivalent to zero on \(X\), then \(c_1(L)  \cap   \alpha  = 0\). Thus \(c_1(L) \cap  (-)\) defines a map \(A_kX \to  A_{k-1}X\).
+        </li>
+        <li>
+<em>(Commutativity).</em> If \(L\), \(L'\) are line bundles on \(X\), \(\alpha\) a \(k\)-cycle on \(X\), then
+            \[c_1(L) \cap  (c_1(L') \cap   \alpha ) = c_1(L')  \cap  (c_1(L)  \cap   \alpha )\]
+            in \(A_{k-2}X\).
+        </li>
+        <li>
+<em>(Projection formula).</em> If \(f:X' \to  X\) is a proper morphism, \(L\) a line bundle on \(X\), \(\alpha\) a \(k\)-cycle on \(X'\), then
+            \[f_*(c_1(f^*L) \cap   \alpha ) = c_1(L) \cap  f_*( \alpha )\]
+            in \(A_{k-1}X\).
+        </li>
+        <li>
+<em>(Flat pull-back).</em> If \(f:X' \to  X\) is flat of relative dimension \(n\), \(L\) a line bundle on \(X\), \(\alpha\) a \(k\)-cycle on \(X\), then
+            \[c_1(f^*L) \cap  f^*( \alpha )= f^*(c_1(L) \cap   \alpha )\]
+            in \(A_{k-1}X\).
+        </li>
+        <li>
+<em>(Additivity).</em> If \(L, L'\) are line bundles on \(X\), \(\alpha\) a \(k\)-cycle on \(X\), then
+            \[c_1(L \otimes  L')  \cap   \alpha  = c_1(L) \cap   \alpha  + c_1(L')  \cap   \alpha\]
+            and
+            \[c_1(L^ \vee ) \cap   \alpha  = -c_1(L) \cap   \alpha\]
+            in \(A_{k-1}X\).
+        </li>
+</ol></p></div></details></section>
+</div></details></section>
+</div></details></section>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Finite locally free morphism of schemes <a class="slug" href="ikm-004F.html">[ikm-004F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(f:X \to  S\) be a morphism of schemes. We say that \(f\) is <em>finite locally free</em> if \(f\) is affine and \(f_* \mathcal  O_X\) is a finite locally free \(\mathcal  O_X\)-module. In this case we say that \(f\) has <em>rank</em> or <em>degree</em> \(d\) if the sheaf \(f_* \mathcal  O_X\) is finite locally free of degree \(d\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Note:</strong> If \(S\) is locally Noetherian, then \(f:X \to  S\) is finite locally free if and only if \(f\) is finite and flat. See <span class="link external"><a href="https://stacks.math.columbia.edu/tag/02K9" title="">Stacks 29.48</a></span>.
+</p>
+</div></details></section><section class="block" data-taxon="Exercise"><details><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 2.2.3 <a class="slug" href="ikm-004G.html">[ikm-004G]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Hartshorne exercise 6.2
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1019" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-277.html">[#277]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">May 5, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <span class="link local"><a href="justification.html" title=" [justification]">Proof needed</a></span>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Corollary"><details><summary><header><h1>
+<span class="taxon">Corollary. </span>Degree/genus formula for a complete intersection in \(\mathbb  P^3\) <a class="slug" href="ikm-0040.html">[ikm-0040]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(C\) be the complete intersection of hypersurfaces \(S_1\) and \(S_2\) of degrees \(d_1\) and \(d_2\) respectively in \(\mathbb  P^3\). Then
+    \[g(C) =  \frac12 (d_1d_2(d_1 + d_2 - 4) + 2).\]</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1444" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-291.html">[#291]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We first show that the normal bundle of \(C\) in \(\mathbb  P^3\) is \(\mathcal  O(d_1)  \oplus   \mathcal  O(d_2)\) restricted to \(C\). 
+
+        Due to <a class="link local" href="#tree-1442">Lemma 2</a>, \(N_{S_i/ \mathbb  P^3} =  \mathcal  O_{ \mathbb  P^3}(d_i)  \otimes   \mathcal  O_Y\). By definition, \(\mathcal  N_{C/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{C}\) and \(\mathcal  N_{S_i/ \mathbb  P^3} =  \mathcal  T_{ \mathbb  P^3}/ \mathcal  T_{S_i}\), so there is a canonical quotient map
+        \[\mathcal  N_{C/ \mathbb  P^3} \to   \mathcal  N_{S_i/ \mathbb  P^3}|_C\]
+        since \(\mathcal  T_C\) is a subsheaf of \(\mathcal  T_{S_i}\). This gives us a morphism
+        \[\varphi : \mathcal  N_{C/ \mathbb  P}  \to   \mathcal  N_{S_1/ \mathbb  P^3}|_C \oplus   \mathcal  N_{S_1/ \mathbb  P^3}|_C =  \mathcal  T_X/( \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}).\]
+        Both of these bundles have the same rank at each point. Furthermore, since \(C\) is smooth, \(S_1\) and \(S_2\) intersect transversally at each point of \(C\) and thus \(\mathcal  T_C =  \mathcal  T_{S_1} \cap   \mathcal  T_{S_2}\). Together, these two observations imply that \(\varphi\) is an isomorphism. Thus,
+        \[\mathcal  N_{C/ \mathbb  P^3}  \cong   \mathcal  O_{ \mathbb  P^3}(d_1)|_C  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1)|_C\]</p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We now wish to apply adjunction (<a class="link local" href="#tree-1438">Theorem 1</a>). Before doing so, we note that
+        \[\bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) =  \mathcal  O_{ \mathbb  P^3}(d_1 + d_2)\]
+        by general properties of exterior powers. <span class="link local"><a href="ikm-0044.html" title=" [ikm-0044]">Remembering that the canonical sheaf of </a>\(\mathbb  P^3\)<a href="ikm-0044.html" title=" [ikm-0044]"> is</a></span> \(\mathcal  O_{ \mathbb  P^3} (-4)\), applying adjunction gives us
+        \[\begin {aligned}K_C              &amp; \cong   \left (K_{ \mathbb  P^3} \otimes   \left ( \bigwedge ^2  \mathcal  O_{ \mathbb  P^3}(d_1)  \oplus   \mathcal  O_{ \mathbb  P^3}(d_1) \right ) \right )|_C  \\              &amp; \cong   \left ( \mathcal  O_{ \mathbb  P^3}(-4) \otimes   \mathcal  O_{ \mathbb  P^3}(d_1 + d_2) \right )|_C  \\              &amp; \cong   \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_2)|_C.          \end {aligned}\]
+        <span class="link local"><a href="ikm-003Q.html" title=" [ikm-003Q]">Using the fact that </a>\(\operatorname {deg} (K_C) = 2g(C) - 2\)</span> and <span class="link local"><a href="hartshorne-0001.html" title=" [hartshorne-0001]">Hartshorne exercise II.6.2</a></span>, we obtain
+        \[2g(C) - 2 =  \operatorname {deg} (C) \cdot   \operatorname {deg} ( \mathcal  O_{ \mathbb  P^3}(-4 + d_1 + d_1)),\]
+        and rearranging gives us the desired genus/degree formula.
+    </p>
+</div></details></section>
+ 
+</div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Normal sheaf of a hypersurface in \(\mathbb  P^n\) <a class="slug" href="ikm-0043.html">[ikm-0043]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a hypersurface in \(\mathbb  P^n\) of degree \(d\) with ideal sheaf \(\mathcal  I\) and let \(\mathcal  L\) be the line bundle associated to \(X\) considered as a divisor. Then \(\mathcal  N_{Y/X}  \cong   \mathcal  L \otimes   \mathcal  O_Y  \cong   \mathcal  O_{ \mathbb  P^n}(d) \otimes   \mathcal  O_X.\)</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1440" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-289.html">[#289]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">April 30, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Recall that the ideal sheaf of a hypersurface is dual to its associated line bundle, so \(\mathcal  I  \cong   \mathcal  L^{-1}\). Thus
+        \[\mathcal  I/ \mathcal  I^2  \cong   \mathcal  L^{-1}  \otimes   \mathcal  (O_{P^n}/ \mathcal  I)  \cong   \mathcal  L^{-1} \otimes   \mathcal  O_X,\]
+        using the global version of the fact that for an ideal \(I\) in a ring \(A\), \(I/I^2  \cong  I \otimes _A A/I\). The <span class="link local"><a href="ikm-0042.html" title=" [ikm-0042]">normal sheaf</a></span> of \(X\) in \(\mathbb  P^n\) is therefore given by
+        \[          \begin {align*}              \mathcal  N_{X/ \mathbb  P^n} =  \mathscr {H \hspace {-2pt}om} _{ \mathcal  O_X}( \mathcal  L^{-1}  \otimes   \mathcal  O_X,  \mathcal  O_X) =  \mathcal  L  \otimes   \mathcal  O_X.          \end {align*}         \]</p>
+</div></details></section>
+ 
+</div></details></section></section></footer></article><nav id="toc"><div class="block">
+<h1>Table of Contents</h1>
+<ul class="block">
+<li>
+<a class="bullet" href="ikm-0041.html" title="Adjunction formula[ikm-0041]">■</a><span class="link local" data-target="#tree-1438"><span class="taxon">Theorem 1. </span>Adjunction formula</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0043.html" title="Normal sheaf of a hypersurface in \mathbb  P^n[ikm-0043]">■</a><span class="link local" data-target="#tree-1442"><span class="taxon">Lemma 2. </span>Normal sheaf of a hypersurface in \(\mathbb  P^n\)</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="ikm-0040.html" title="Degree/genus formula for a complete intersection in \mathbb  P^3[ikm-0040]">■</a><span class="link local" data-target="#tree-1446"><span class="taxon">Corollary 3. </span>Degree/genus formula for a complete intersection in \(\mathbb  P^3\)</span><ul class="block"></ul>
+</li>
+<li>
+<a class="bullet" href="unstable-300.html" title="Degree of a finite locally free morphism[#300]">■</a><span class="link local" data-target="#tree-1450"><span class="taxon">Observation. </span>Degree of a finite locally free morphism</span><ul class="block"><li>
+<a class="bullet" href="ikm-004F.html" title="Finite locally free morphism of schemes[ikm-004F]">■</a><span class="link local" data-target="#tree-1448"><span class="taxon">Definition. </span>Finite locally free morphism of schemes</span><ul class="block"></ul>
+</li></ul>
+</li>
+<li>
+<a class="bullet" href="unstable-301.html" title="Intersection with a divisor[#301]">■</a><span class="link local" data-target="#tree-1456"><span class="taxon">Observation. </span>Intersection with a divisor</span><ul class="block"><li>
+<a class="bullet" href="ikm-004H.html" title="Degree of divisors is well-defined for projective varieties[ikm-004H]">■</a><span class="link local" data-target="#tree-1454"><span class="taxon">Lemma. </span>Degree of divisors is well-defined for projective varieties</span><ul class="block"></ul>
+</li></ul>
+</li>
+<li>
+<a class="bullet" href="unstable-302.html" title="Motivation for intersection theory[#302]">■</a><span class="link local" data-target="#tree-1458"><span class="taxon">4. </span>Motivation for intersection theory</span><ul class="block"></ul>
+</li>
+</ul>
+</div></nav>
+</div>
+</body>
+</html>

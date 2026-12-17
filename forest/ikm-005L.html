@@ -1,0 +1,138 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Cone over a scheme</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1307" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Cone over a scheme <a class="slug" href="ikm-005L.html">[ikm-005L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme. A <em>cone</em> over \(X\) is a scheme \(C =  \mathbf {Spec}  \mathcal  A^ \bullet\) which is the <span class="link local"><a href="ikm-005I.html" title=" [ikm-005I]">relative spec</a></span> of a sheaf \(\mathcal  A^ \bullet\) of graded \(\mathcal  O_X\) algebras over \(X\). The structure map \(\mathcal  O_X  \to   \mathcal  A^ \bullet\) gives us a map \(C \to  X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We often demand that \(\mathcal  O_X\) surjects onto \(\mathcal  A^0\) and that \(\mathcal  A^1\) is a coherent \(\mathcal  O_X\)-module which generates \(\mathcal  A^ \bullet\) as an \(\mathcal  O_X\)-algebra. In this case, we can form the <em>projective cone</em> \(\mathbf {Proj}( \mathcal  A^ \bullet )\) and it comes equipped with a line bundle \(\mathcal  O(1)\). The construction of this line bundle is where we require that \(\mathcal  A^ \bullet\) is generated in degree 1.
+</p>
+</div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Entry"><details><summary><header><h1>
+<span class="taxon">Entry. </span>2024-07-08 <a class="slug" href="entry-0008.html">[entry-0008]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    These are incomplete notes hapazardly thrown together prior to my meeting with Bernd, most of it is on paper.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Main point for this week: q toric resolution of singularities \(p: \tilde {X} \to  X\) should be a degree \(1\) proper surjective morphism, and hence by part (vi) of Proposition 4.4 in Chapter 17 of Fulton and Anderson, we should have
+    \[\varepsilon _p^T(X) =  \sum _{p' \in  f^{-1}(p)}  \varepsilon _{p'}^T( \tilde  X).\]
+    Combining this with parts (v) and (iv) should reduce down to a formula comparing \([ \tilde  X]^T\) and \([X]^T\) I think.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Questions:</strong>
+    <ul>
+<li>
+            Here's an excerpt from Ravi's intersection theory notes:
+            <p>
+"A couple of important points, brought out by Joe and Soren. I’ve been imprecise with terminology. Although one often sees phrases such as “the cone is \(C =  \mathbf {Spec}(S^ \bullet )\)”, we lose a little information this way; the cone should be defined to be the graded sheaf \(\mathcal  S^ \bullet\). The sheaf can be recovered from \(C_XY\) along with the action of the multiplicative group \(\mathcal  O^*_X\); the nth graded piece is the part of the algebra where the multiplicative group acts with weight n."
+            </p>
+            I don't understand the point he's making here, but I'm also embarassingly confused by the phrase "the nth graded piece is the part of the algebra where the multiplicative group acts with weight n". What does "weight n action" mean here precisely?
+        </li>
+        <li>
+            The localization formulas in Proposition 4.4 of Chapter 17 in Fulton and Dave Anderson's notes relies heavily on specialization to the normal cone, which is all about a map \(\sigma :A_*^T(X) \to  A_*^T(C_YX)\) from a scheme \(X\) to the normal cone of a closed subvariety \(Y\). The constructino of \(C_YX\) gives us a map \(C_YX \to  X\) but how do we get one going in the other direction? I'm assuming that \(\sigma\) is the pushforward of some proper map \(X \to  C_YX\), but perhaps it's constructed directly.
+        </li>
+</ul></p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>OTHER NOTES</strong></p>
+<section lang="en" class="block hide-metadata"><details id="tree-1289" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Cone over a scheme <a class="slug" href="ikm-005L.html">[ikm-005L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme. A <em>cone</em> over \(X\) is a scheme \(C =  \mathbf {Spec}  \mathcal  A^ \bullet\) which is the <span class="link local"><a href="ikm-005I.html" title=" [ikm-005I]">relative spec</a></span> of a sheaf \(\mathcal  A^ \bullet\) of graded \(\mathcal  O_X\) algebras over \(X\). The structure map \(\mathcal  O_X  \to   \mathcal  A^ \bullet\) gives us a map \(C \to  X\).
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    We often demand that \(\mathcal  O_X\) surjects onto \(\mathcal  A^0\) and that \(\mathcal  A^1\) is a coherent \(\mathcal  O_X\)-module which generates \(\mathcal  A^ \bullet\) as an \(\mathcal  O_X\)-algebra. In this case, we can form the <em>projective cone</em> \(\mathbf {Proj}( \mathcal  A^ \bullet )\) and it comes equipped with a line bundle \(\mathcal  O(1)\). The construction of this line bundle is where we require that \(\mathcal  A^ \bullet\) is generated in degree 1.
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    As an example of cones, see <span class="link local"><a href="ikm-0051.html" title=" [ikm-0051]">tangent cones at a point</a></span> and <span class="link local"><a href="ikm-005H.html" title=" [ikm-005H]">normal cones of embedded varieties</a></span>.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1291" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Construction of Serge Classes <a class="slug" href="ikm-005M.html">[ikm-005M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Construction of Segre classes:</strong> Let \(f:C \to  X\) be a <span class="link local"><a href="ikm-005L.html" title=" [ikm-005L]">cone</a></span> over a scheme \(X\) and let \(\mathcal  A^ \bullet  = f_* \mathcal  O_C\) be the correponding sheaf of \(\mathcal  O_X\)-algebras. Denote by \(C \oplus  1 =  \mathbf {Spec}( \mathcal  A^ \bullet [z])\), where the sheaf \(\mathcal  A^ \bullet [z]\) is graded so that the degree \(n\) piece is
+    \[\mathcal  A^n  \oplus   \mathcal  A^{n-1} \cdot  z  \oplus  ... \oplus   \mathcal  A \cdot  z^{n-1}  \oplus   \mathcal  A^{0}z^n.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider the projective cone \(p: \mathbf { \text {Proj}}(C \oplus  1)  \to  X.\) We define the <em>Segre class</em> of \(C\) to be the following class in \(A_*(X)\):
+    \[s(C) = q_* \left ( \sum _{i \geq  0}c_1( \mathcal  O(1))^{i} \frown  [ \mathbf {Proj}(C \oplus  1)] \right )\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In the context of a group action \(G\) on \(X\), the <em>equivariant Segre class</em> is defined in the same way but with equivariant Chern and fundamental classes:
+    \[s^G(C) = q_* \left ( \sum _{i \geq  0}c_1( \mathcal  O(1))^{i}_G \frown  [ \mathbf {Proj}(C \oplus  1)]^G \right ).\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Remark:</strong> Why do we consider \(\mathbf {Proj}(C \oplus  1)\) instead of \(\mathbf {Proj}(C)\)? See <span class="link external"><a href="https://math.stanford.edu/~vakil/245/245class13.pdf" title="">Ravi's notes on intersection theory, class 13</a></span>.
+</p>
+</div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>POST MEETING</strong>
+    <ul>
+<li>
+            Looks like the formulas in Proposition 4.4 Chapter 17 do indeed play nicely with fan refinements, however, the goal is to come up with a nice (read: explicit) formula for the fundamental class \([X]^T\) of a toric variety depending solely on the fixed points of the torus, without making reference to a choice of fan refinement. It won't depend on the choice of refinement, but there ought to be a heavy amount of cancelation or something so that \([X]\) can simply be read off from the Segre classes of points in \(X^T\) or something.
+        </li>
+        <li>
+            Will likely need to look at the Segre classes \(s(C_pX)\) for \(p \in  X^T\) the fixed points of a toric variety at some point. The question is: what are these? Will need to understand what the normal cone of a point in a toric variety is first.
+        </li>
+</ul></p>
+</div></details></section></section><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>Construction of Serge Classes <a class="slug" href="ikm-005M.html">[ikm-005M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Construction of Segre classes:</strong> Let \(f:C \to  X\) be a <span class="link local"><a href="ikm-005L.html" title=" [ikm-005L]">cone</a></span> over a scheme \(X\) and let \(\mathcal  A^ \bullet  = f_* \mathcal  O_C\) be the correponding sheaf of \(\mathcal  O_X\)-algebras. Denote by \(C \oplus  1 =  \mathbf {Spec}( \mathcal  A^ \bullet [z])\), where the sheaf \(\mathcal  A^ \bullet [z]\) is graded so that the degree \(n\) piece is
+    \[\mathcal  A^n  \oplus   \mathcal  A^{n-1} \cdot  z  \oplus  ... \oplus   \mathcal  A \cdot  z^{n-1}  \oplus   \mathcal  A^{0}z^n.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Consider the projective cone \(p: \mathbf { \text {Proj}}(C \oplus  1)  \to  X.\) We define the <em>Segre class</em> of \(C\) to be the following class in \(A_*(X)\):
+    \[s(C) = q_* \left ( \sum _{i \geq  0}c_1( \mathcal  O(1))^{i} \frown  [ \mathbf {Proj}(C \oplus  1)] \right )\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In the context of a group action \(G\) on \(X\), the <em>equivariant Segre class</em> is defined in the same way but with equivariant Chern and fundamental classes:
+    \[s^G(C) = q_* \left ( \sum _{i \geq  0}c_1( \mathcal  O(1))^{i}_G \frown  [ \mathbf {Proj}(C \oplus  1)]^G \right ).\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><strong>Remark:</strong> Why do we consider \(\mathbf {Proj}(C \oplus  1)\) instead of \(\mathbf {Proj}(C)\)? See <span class="link external"><a href="https://math.stanford.edu/~vakil/245/245class13.pdf" title="">Ravi's notes on intersection theory, class 13</a></span>.
+</p>
+</div></details></section></section><section class="block link-list"><h2>Related</h2>
+<section class="block" data-taxon="Exercise"><details><summary><header><h1>
+<span class="taxon">Exercise. </span>Hartshorne 2.5.17 <a class="slug" href="ikm-005I.html">[ikm-005I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><em>Affine Morphisms.</em> A morphism \(f:X \to  Y\) of schemes is <em>affine</em> if there is an open affine cover \(\{ V_i \}\) of \(Y\) such that \(f^{-1}(V_i)\) is affine for each \(i\).
+    <ol>
+<li>Show that \(f:X \to  Y\) is an affine moprhism if and only if for <em>every</em> open affine \(V \subseteq  Y\), \(f^{-1}(V)\) is affine. [<em>Hint:</em> Reduce to the case that \(Y\) is affine and use (Ex 2.17).]</li>
+        <li>
+            An affine morphism is quasi-compact and separated. Any finite morphism is affine.
+        </li>
+        <li>
+            Let \(Y\) be a scheme and let \(\mathcal  A\) be a quasi-coherent sheaf of \(\mathcal  O_Y\)-algebras (i.e. a sheaf of rings which is at the same time a quasi-coherent sheaf of \(\mathcal  O_Y\)-modules). Show that there is a unique shceme \(X\) and a morphism \(f:X \to  Y\) such that for ever open affine \(V \subseteq  Y\), \(f^{-1}(V)  \cong   \operatorname {Spec}   \mathcal  A(V)\) and for every inclusion \(U \hookrightarrow  V\) of open affines of \(Y\), the morphism \(f^{-1}(U) \hookrightarrow  f^{-1}(V)\) corresponds to the restriction homomorphism \(\mathcal  A(V) \to   \mathcal  A(U)\). The scheme \(X\) is called \(\mathbf {Spec} \mathcal  A\). [<em>Hint:</em> Construct \(X\) by gluing together the schemes \(\operatorname {Spec}   \mathcal  A(V)\), for \(V\) an open affine in \(Y\).]
+        </li>
+        <li>
+            If \(\mathcal  A\) is a quasi-coherent \(\mathcal  O_Y\)-algebra, then \(f:X= \mathbf {Spec} \mathcal  A  \to  Y\) is an affine morphism and \(\mathcal  A \cong  f_* \mathcal  O_X\). Conversely, if \(f:X \to  Y\) is an affine morphism then \(\mathcal  A = f_* \mathcal  O_X\) is a quasi-coherent sheaf of \(\mathcal  O_Y\)-algebras and \(X \cong   \mathbf {Spec} \mathacl  A\).
+        </li>
+        <li>
+            Let \(f:X \to  Y\) be an affine morphism and let \(\mathcal  A = f_* \mathcal  O_X\). Show that \(f_*\) induces an equivalence of categories from the category of quasi-coherent \(O_X\)-modules to the bategory of quasi-coherent \(\mathcal  A\)-modules (i.e. quasi-coherent \(\mathcal  O_Y\)-modules having a structure of \(\mathcal  A\)-modules). [<em>Hint:</em> for any quasi-coherent \(\mathcal  A\)-module \(\mathcal  M\), construct a quasi-coherent \(\mathcal  O_X\)-module \(\widetilde { \mathcal  M}\) and show that the functors \(f_*\) and \(\widetilde {(-)}\) are inverses to each other.]
+        </li>
+</ol></p></div></details></section></section></footer></article></div>
+</body>
+</html>

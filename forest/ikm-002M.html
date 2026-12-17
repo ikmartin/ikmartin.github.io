@@ -1,0 +1,55 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Algebra morphisms and vanishing of polynomials</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3189" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Algebra morphisms and vanishing of polynomials <a class="slug" href="ikm-002M.html">[ikm-002M]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(R\) be a ring, \(A\) an \(R\)-algebra and \(f_1,...,f_m  \in  R[x_1,...,x_n]\) polynomials. Then
+    \[      \left \{ \substack { \text {algebra morphisms}  \\   \varphi :R[x_1,...,x_n]/(f_1,...,f_m)  \to  A} \right \}   \leftrightarrow   \left \{ \substack { \text {points } a \in  A^n  \text { where} \\  f_1(a) = ... = f_n(a) = 0} \right \}      \]
+    via the map \(\varphi \mapsto  a = ( \varphi (x_1),..., \varphi (x_n))  \in  A^n\).
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-3181" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-337.html">[#337]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    Note first that a polynomial \(f \in  R[x_1,...,x_n]\) determines a map \(A^n \to  A\) which "factors through" a morphism \(\varphi :R[x_1,...,x_n] \to  A\) in the following way:
+    \[\varphi (f(x_1,...,x_n)) = f( \varphi (x_1),..., \varphi (x_n)).\]
+
+    A point \(a = (a_1,...,a_n) \in  A^n\) determines a morphism \(\varphi _a:R[x_1,...,x_n]  \to  A\) by defining \(x_i  \mapsto  a_i\). The identification \(a \mapsto   \varphi _a\) has inverse \(\varphi   \mapsto  ( \varphi (x_1),..., \varphi (x_n)) \in  A^n\). This gives us a one-to-one correspondence
+    \[\operatorname {Hom} _{R}(R[x_1,...,x_n], A)  \leftrightarrow  A^n.\]
+    An algebra homomorphism \(\varphi :R[x_1,...,x_n] \to  A\) induces \(R[x_1,...,x_n]/(f_1,...,f_m)  \to  A\) precisely when \((f_1,...,f_m)\) is in the kernel of \(\varphi\), in which case
+    \[f_j( \varphi (x_1),..., \varphi (x_n)) =  \varphi (f_j) = 0\]
+    for each \(1 \leq  j \leq  m\). Likewise, if \(f_j(a) = 0\) for each \(j\), then \(\varphi _a(f_j) = 0\). This gives the desired correspondence.
+</div></details></section>
+ 
+</div></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Definition"><details><summary><header><h1>
+<span class="taxon">Definition. </span>The functor of points determined by a scheme <a class="slug" href="ikm-002N.html">[ikm-002N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 23, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Let \(X\) be a scheme. If \(R\) is a ring and \(A\) is an \(R\)-algebra, then <span class="link local"><a href="ikm-002M.html" title=" [ikm-002M]">morphisms from </a>\(R[x_1,...,x_n] \to  A\)<a href="ikm-002M.html" title=" [ikm-002M]"> correspond precisely to points of </a>\(A\)</span>. This motivates the definition of the functor of points:
+    \[      \begin {align*}         h_X: \mathsf {Sch} ^{op} &amp; \to   \mathsf {Set}  &amp; \\          T&amp; \mapsto  h_X(T) :=  \operatorname {Hom} _{ \mathsf {Sch} }(T,X) &amp; \text {(objects)} \\          (f:T' \to  T) &amp; \mapsto   \operatorname {Hom} (T,X) \to   \operatorname {Hom} (T', X), ~g \mapsto  g \circ  f &amp; ~ \text {(morphisms)}      \end {align*}     \]
+    We often denote \(h_X(T)\) simply by \(X(T)\).
+</p></div></details></section></section></footer></article></div>
+</body>
+</html>

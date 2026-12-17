@@ -1,0 +1,128 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>The orbit cone correspondence applied to \mathbb  P^2 › The stars of \mathbf { \sigma _2} and \mathbf { \sigma _3}:</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-1165" open="open"><summary><header><h1>
+<span class="taxon"></span><span class="link local"><a href="ikm-005V.html" title=" [ikm-005V]">The orbit cone correspondence applied to </a>\(\mathbb  P^2\)</span> › The stars of \(\mathbf { \sigma _2}\) and \(\mathbf { \sigma _3}\): <a class="slug" href="unstable-256.html">[#256]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        This computation is identical to \(X_{ \operatorname {Star} { \sigma _1}}\). We find that
+        \[X_{ \operatorname {Star} ( \sigma _2)} =  \{ [0:1:0] \}\]
+        and
+        \[X_{ \operatorname {Star} ( \sigma _3)} =  \{ [1:0:0] \} .\]</p></div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block" data-taxon="Example"><details><summary><header><h1>
+<span class="taxon">Example. </span>The orbit cone correspondence applied to \(\mathbb  P^2\) <a class="slug" href="ikm-005V.html">[ikm-005V]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Recall the fan of \(\mathbb  P^2\):
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1139" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>The fan of \(\mathbb  P^2\) <a class="slug" href="ikm-005W.html">[ikm-005W]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"> 
+    Fix \(N  \cong   \mathbb  Z^2\) and \(M =  \operatorname {Hom} (N, \mathbb  Z)\) with generators \(e_1,e_2\) and \(e_1^ \vee , e_2^ \vee\) respectively. Let \(\Sigma\) be the typical fan of \(\mathbb  P^2\), i.e. the fan consisting of the seven cones
+    <ul>
+<li>\(\{ 0 \}\)</li>
+        <li>\(\tau _1 =  \operatorname {span}_{ \mathbb  R \geq  0}(e_1)\)</li>
+        <li>\(\tau _2 =  \operatorname {span}_{ \mathbb  R \geq  0}(e_2)\)</li>
+        <li>\(\tau _3 =  \operatorname {span}_{ \mathbb  R \geq  0}(-e_1 - e_2)\)</li>
+        <li>\(\sigma _1 =  \operatorname {span}_{ \mathbb  R \geq  0}( \tau _1,  \tau _2)\)</li>
+        <li>\(\sigma _2 =  \operatorname {span}_{ \mathbb  R \geq  0}( \tau _1, \tau _3)\)</li>
+        <li>\(\sigma _3 =  \operatorname {span}_{ \mathbb  R \geq  0}( \tau _2, \tau _3)\).</li>
+</ul>
+    We write \(x\) and \(y\) for the elements of \(\mathbb  C[M]\) corresponding to \(e_1\) and \(e_2\) respectively. The third homogeneous coordinate is \(xy^{-1}  \leftrightarrow  e_1 - e_2\) or \(x^{-1}y  \leftrightarrow  e_2 - e_1\) depending on whether you're in \(U_{ \sigma _2}\) or \(U_{ \sigma _1}\).
+</p></div></details></section><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    In coordinates, the torus orbits of \(\mathbb  P^2 = X_{ \Sigma }\) are obtained by choosing a subset of the homogeneous coordinates to be zero and declaring the others to be nonzero. There are 7 orbits corresponding to these choices of coordinates.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    The <span class="link local"><a href="ikm-002A.html" title=" [ikm-002A]">orbit-cone correspondence</a></span> says that the torus orbit closures of a normal toric variety correspond to the <span class="link local"><a href="ikm-005U.html" title=" [ikm-005U]">subvarieties given by the stars</a></span> \(\operatorname {Star} ( \tau )\) of cones \(\tau   \in   \Sigma\). Let's calculate them.
+</p>
+<section lang="en" class="block hide-metadata"><details id="tree-1141" open="open"><summary><header><h1>
+<span class="taxon"></span>The star of \(\mathbf { \sigma _1}\) <a class="slug" href="unstable-255.html">[#255]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        For \(\sigma _1\) we have
+        <ol>
+<li>\(N_{ \sigma _1} =  \sigma _1 + (- \sigma _1)  \cap  N = N\),</li>
+            <li>\(N( \sigma _1) = N/N_{ \sigma _1} =  \{ 0 \}\),</li>
+            <li>\(M( \sigma _1) =  \sigma _1^ \perp   \cap  M =  \{ 0 \} \cap  M =  \{ 0 \}\).</li>
+</ol>
+        Thus \(X_{ \operatorname {Star} ( \sigma _1)}\) is a point: \([0:0:1]  \in  X_{ \Sigma }\). We can see this once we compute \(X_{ \operatorname {Star} ( \tau _1)}\) and \(X_{ \operatorname {Star} ( \tau _2)}\), since \(X_{ \operatorname {Star} ( \sigma _1)}\) is the intersection of these two subvarieties.
+    </p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1143" open="open"><summary><header><h1>
+<span class="taxon"></span>The stars of \(\mathbf { \sigma _2}\) and \(\mathbf { \sigma _3}\): <a class="slug" href="unstable-256.html">[#256]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        This computation is identical to \(X_{ \operatorname {Star} { \sigma _1}}\). We find that
+        \[X_{ \operatorname {Star} ( \sigma _2)} =  \{ [0:1:0] \}\]
+        and
+        \[X_{ \operatorname {Star} ( \sigma _3)} =  \{ [1:0:0] \} .\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1145" open="open"><summary><header><h1>
+<span class="taxon"></span>The star of \(\mathbf { \tau _1}\) <a class="slug" href="unstable-257.html">[#257]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We first write down the relevant lattices,
+        <ul>
+<li>\(N_{ \tau _1} = ( \tau _1 \cap  N) \cdot   \mathbb  Z =  \mathbb  Ze_1\)</li>
+            <li>\(N( \tau _2) = N/N_{ \tau _1}  \cong   \mathbb  Ze_2\)</li>
+            <li>\(M( \tau _2) =  \tau ^ \perp   \cap  M = e_2^ \vee \cdot   \mathbb  Z\)</li>
+</ul>
+        and then find the projections of \(\tau _1\), \(\sigma _1\) and \(\sigma _2\), the cones containing \(\tau _1\) as a face, to \(N( \tau _1)\):
+        <ul>
+<li>\(\overline { \tau _1} =  \{ 0 \}\)</li>
+            <li>\(\overline { \sigma _1} = e_2 \cdot   \mathbb  R_{ \geq  0} =  \{ 0 \}   \cup  (0, \infty )\)</li>
+            <li>\(\overline { \sigma _2} = -e_2 \cdot   \mathbb  R_{ \geq  0} = (- \infty ,0) \cup   \{ 0 \}\).</li>
+</ul>
+        Thus, we see that \(X_{ \operatorname {Star} ( \tau _1)}\) is the \(\mathbb  P^1\). To see its coordinate representation inside of \(X_ \Sigma\), we examine the embedding \(M( \tau _1) \hookrightarrow  M\) and see that \(M( \tau _1)\) is the subset \(e_2^ \vee \cdot   \mathbb  Z  \subset  M\). This means
+        \[\mathbb  C[ \overline { \sigma _1}^ \vee   \cap  M( \tau _1)] =  \mathbb  C[y] \hookrightarrow   \mathbb  C[y^{ \pm }] =  \mathbb  C[M( \tau _1)]  \hookrightarrow   \mathbb  C[M] = T,\]
+        so \(\overline { \sigma _1}\) corresponds to the open affine in \(X_{ \operatorname {Star} ( \tau _1)}\) with coordinate \(y\). Similarly \(\overline { \sigma _2}\) gives the open affine in \(X_{ \operatorname {Star} ( \tau _1)}\) with coordinate \(y^{-1}\).
+    </p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        We therefore get that
+        \[X_{ \operatorname {Star} ( \tau _1)} =  \{ [0:*:*]  \in  X_ \Sigma \} .\]</p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1147" open="open"><summary><header><h1>
+<span class="taxon"></span>The stars of \(\mathbf { \tau _2}\) and \(\mathbf { \tau _3}\) <a class="slug" href="unstable-258.html">[#258]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        These computations are similar to \(X_{ \operatorname {Star} { \tau _1}}\). Of note is that in the case of \(\tau _3\), \(M( \tau _3) = (e_2 - e_1) \mathbb  Z\), and hence the coordinate for the torus \(\mathbb  C[M( \tau _3)]\) can be chosen to be \(x^{-1}y\) or \(xy^{-1}\). This is the third homogeneous coordiate of \(X_ \Sigma\) in the affine patch \(x  \neq  0\) (\(U_{ \sigma _3}\)) and \(y \neq  0\) (\(U_{ \sigma _2}\)) respectively. We have that
+        \[X_{ \operatorname {Star} ( \tau _2)} =  \{ [*:0:*]  \in  X_ \Sigma \} .\]
+        and
+        \[X_{ \operatorname {Star} ( \tau _3)} =  \{ [*:*:0]  \in  X_ \Sigma \} .\]</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-1149" open="open"><summary><header><h1>
+<span class="taxon"></span>The star of \(\{ 0 \}\) <a class="slug" href="unstable-259.html">[#259]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">July 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        In this case, \(M( \{ 0 \} ) = M\) and \(\operatorname {Star} ( \{ 0 \} ) =  \Sigma\) since every cone of \(\Sigma\) contains \(\{ 0 \}\). Thus \(\operatorname {Star} ( \{ 0 \} )\) is the closure of \(T\), i.e. all of \(X_ \Sigma\).
+    </p></div></details></section>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Properties of Gysin homomorphisms</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3862" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Properties of Gysin homomorphisms <a class="slug" href="ikm-001N.html">[ikm-001N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol><li>
+            (Self-intersection) If \(\iota :X \hookrightarrow  Y\) is an equivariant closed embedding with normal bundle \(N\) of rank \(d\), then \(\iota ^* \iota _*(a) = c^G_d(N) \cdot  a\) for any \(a \in  H^*_GX\)</li></ol></p></div></details></section><footer><section class="block link-list"><h2>Context</h2>
+<section class="block"><details><summary><header><h1>
+<span class="taxon"></span>Basic properties of equivariant cohomology <a class="slug" href="ikm-001I.html">[ikm-001I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3740" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Functoriality of equivariant cohomology <a class="slug" href="ikm-001K.html">[ikm-001K]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Given group actions \(G\) on \(X\) and \(G'\) on \(X'\), a map \(\varphi :G \to  G'\) of algebraic groups and a map \(f:X \to  X'\), we say that \(f\) is <em>equivariant with respect to \(\varphi\)</em> if \(f(g \cdot  x) =  \varphi (g) \cdot  f(x).\) In such cases, we obtain a ring morphism
+    \[f^*:H^*_{G'}X'  \to  H^*_GX\]
+    via pullback.
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3742" open="open"><summary><header><h1>
+<span class="taxon">Example. </span>Equivariant cohomology for tori <a class="slug" href="ikm-001J.html">[ikm-001J]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    An algebraic torus \(T\) is a complex algebraic group isomorphic to \(( \mathbb  C^*)^n\). [Under such an isomorphism] we can see that \(\Lambda _T =  \mathbb  Z[ \hbar _1,..., \hbar _n]\). It's possible to see this intrinsically, however.
+</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Define \(M =  \operatorname {Hom} _{ \mathsf {alg-grp} }(T, \mathbb  C^*)\) to be the group of characters of \(T\), noting that the group operation is written additively. Each \(\chi \in  M\) is a one-dimensional representation of \(T\), and hence determines a \(T\)-equivariant line bundle \(\mathbb  C_ \chi\) over a point by \(z \cdot  v =  \chi (z)v\) for \(z \in  T\) and \(v \in   \mathbb  C\). Since \(\mathbb  C_{ \chi _1 +  \chi _2} =  \mathbb  C_{ \chi _1} \otimes   \mathbb  C_{ \chi _2}\) we get a group homomorphism
+    \[M  \to   \Lambda _{T,2} = H^2_T( \mathsf {pt} ),  \hspace {1cm}  \chi \mapsto  c_1^T( \mathbb  C_ \chi ).\]
+    This can be seen to be an isomorphism by choosing a basis \(\{ \chi _1,..., \chi _n \}\)for \(M\) (giving isomorphisms \(T \cong  ( \mathbb  C^*)^n\) and \(M \cong   \mathbb  Z^n\)) and checking that 
+
+    \(\{ c_1^T( \mathbb  C_{ \chi _1}), ... c_1^T( \mathbb  C_{ \chi _n}) \}\) forms a basis for \(\Lambda _T^2\). Taking \(\operatorname {Sym} (-)\) of both sides then gives us a canonical isomorphism
+    \[\operatorname {Sym}  M  \cong   \operatorname {Sym}  ( \mathbb  Zc_1^T( \mathbb  C_{ \chi _1}) \oplus  ...  \oplus   \mathbb  Z c_1^T( \mathbb  C_{ \chi _n}) )  \cong   \Lambda _T.\]</p>
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Furthermore, this isomorphism is <em>natural for maps of tori</em>. Maps \(\varphi :T' \to  T\) of tori induce homomorphisms \(M \to  M'\) of character groups via pullback (and conversely, maps \(M \to  M'\) induce maps \(T' \to  T\) via
+    \[M \to  M'  \rightsquigarrow   \mathbb  C[M]  \to   \mathbb  C[M']  \rightsquigarrow  T' =  \mathbb  C[M']  \to  T =  \operatorname {Spec} \mathbb  C[M]\]
+    since there is a natural isomorphism \(T \cong   \operatorname {Spec} \mathbb  C[M]\)). Thus a map of tori gives a ring homomorphism \(\operatorname {Sym}  M'  \to   \operatorname {Sym}  M\). However, it <span class="link local"><a href="ikm-001K.html" title=" [ikm-001K]">also induces a ring morphism</a></span> \(\Lambda _{T}  \to   \Lambda {T'}\), and these maps together with the isomorphism \(\operatorname {Sym}  M \cong   \Lambda _T\) constructed above fit into the diagram
+    <center><img src="resources/bcdad25e9ac7d3921dc92960de4cc889.svg"></center></p>
+</div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3748" open="open"><summary><header><h1>
+<span class="taxon"></span>Equivariant Gysin homomorphisms <a class="slug" href="unstable-344.html">[#344]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3744" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant Gysin homomorphisms <a class="slug" href="ikm-001L.html">[ikm-001L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose a linear algebraic group \(G\) acts on nonsingular varieties \(X\) and \(Y\). For a \(G\)-equivariant proper morphism \(f:X \to  Y\) there is an <em>equivariant Gysin homomorphism</em>
+    \[f_*:H^i_GX \to  H^{i+2d}_GY\]
+    where \(d =  \operatorname {dim}  Y -  \operatorname {dim}  X\). It is defined to be the ordinary Gysin homomorphism for the induced map \(\mathbb  E \times ^G X \to   \mathbb  E \times  ^G Y\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3746" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Properties of Gysin homomorphisms <a class="slug" href="ikm-001N.html">[ikm-001N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol><li>
+            (Self-intersection) If \(\iota :X \hookrightarrow  Y\) is an equivariant closed embedding with normal bundle \(N\) of rank \(d\), then \(\iota ^* \iota _*(a) = c^G_d(N) \cdot  a\) for any \(a \in  H^*_GX\)</li></ol></p></div></details></section>
+</div></details></section>
+</div></details></section><section class="block"><details><summary><header><h1>
+<span class="taxon"></span><span class="link local"><a href="ikm-001I.html" title=" [ikm-001I]">Basic properties of equivariant cohomology</a></span> › equivariant Gysin homomorphisms <a class="slug" href="unstable-344.html">[#344]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<section lang="en" class="block hide-metadata"><details id="tree-3744" open="open"><summary><header><h1>
+<span class="taxon">Definition. </span>Equivariant Gysin homomorphisms <a class="slug" href="ikm-001L.html">[ikm-001L]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    Suppose a linear algebraic group \(G\) acts on nonsingular varieties \(X\) and \(Y\). For a \(G\)-equivariant proper morphism \(f:X \to  Y\) there is an <em>equivariant Gysin homomorphism</em>
+    \[f_*:H^i_GX \to  H^{i+2d}_GY\]
+    where \(d =  \operatorname {dim}  Y -  \operatorname {dim}  X\). It is defined to be the ordinary Gysin homomorphism for the induced map \(\mathbb  E \times ^G X \to   \mathbb  E \times  ^G Y\).
+</p></div></details></section><section lang="en" class="block hide-metadata"><details id="tree-3746" open="open"><summary><header><h1>
+<span class="taxon">Proposition. </span>Properties of Gysin homomorphisms <a class="slug" href="ikm-001N.html">[ikm-001N]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 13, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><ol><li>
+            (Self-intersection) If \(\iota :X \hookrightarrow  Y\) is an equivariant closed embedding with normal bundle \(N\) of rank \(d\), then \(\iota ^* \iota _*(a) = c^G_d(N) \cdot  a\) for any \(a \in  H^*_GX\)</li></ol></p></div></details></section>
+</div></details></section></section></footer></article></div>
+</body>
+</html>

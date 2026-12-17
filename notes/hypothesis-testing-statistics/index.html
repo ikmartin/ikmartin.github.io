@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hypothesis Testing And Statistics — Isaac Martin</title>
+  <!-- Tab icon. Every href is base_url-relative like the stylesheets below, because
+       pages sit at varying depths and the site has to work at any serving root. The
+       16px render is not a plain downscale of the 32 -- see docs/icons.md. -->
+  <link rel="icon" href="../../assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <!-- Stylesheets, in cascade order. The order is load-bearing, not cosmetic:
+       content.css must precede components.css, since their heading rules tie on
+       specificity. See the note at the top of tokens.css. -->
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/rail.css">
+  <link rel="stylesheet" href="../../assets/css/content.css">
+  <link rel="stylesheet" href="../../assets/css/table.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/environments.css">
+  <script src="../../assets/js/mathjax-config.js"></script>
+  <script id="MathJax-script" async
+          src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body class="is-note"
+      data-base="../../"
+      data-note-url="notes/hypothesis-testing-statistics/"
+      data-note-title="Hypothesis Testing And Statistics">
+  <!-- Left rail: permanent nav, then the two page-scoped blocks. Contents sits above Visited on purpose -- the visited path grows as you read, so putting the growing block last keeps the reading aid at a stable position. Visited stays hidden until there is something in it. -->
+  <aside class="rail">
+    <a class="rail-title" href="../../index.html">Isaac Martin</a>
+    <nav class="rail-nav" aria-label="Main">
+      <a href="../../research/">Research</a>
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/" class="active">Notes</a>
+        <a href="../../forest/">Forest</a>
+    </nav>
+
+    
+
+    <nav class="rail-block rail-visited" id="visited" aria-label="Notes visited this session" hidden>
+      <p class="rail-label">Visited Notes</p>
+      <ul class="visited-list" id="visited-list"></ul>
+    </nav>
+  </aside>
+
+  <div class="column">
+    <main class="content" id="main">
+      <a class="back-link" id="back-link" hidden>← last note</a>
+      <h1 class="page-title">Hypothesis Testing And Statistics</h1>
+      
+      <article class="note">
+<p>
+<b>Hypothesis testing</b> is the method/practice of evaluating competing hypotheses given some data.
+</p>
+
+<p>
+Suppose \(\theta\) is an unknown parameter. <i>Hypotheses</i> are true/false statements involving \(\theta\), for instance \(\theta = 1\), \(\theta > -6\), etc. Let \(S\) be the set of possible values for \(\theta\) and partition it into \(S_0\) and \(S_1\). The null hypothesis is then
+</p>
+\begin{align*}
+H_0: \quad \theta\in S_0
+\end{align*}
+<p>
+and the alternative hypothesis is
+</p>
+\begin{align*}
+  H_1: \theta \not\in S_0 \iff \theta \in S_1.
+\end{align*}
+
+<p>
+Often, to decide between the two hypotheses, we look at a function of the observed data. Such a function is called a <b>statistic</b>.
+</p>
+
+<div class="env env-definition">
+<p class="env-label">Definition</p>
+<p>
+Let \(X_1,...,X_n\) be a random sample of interest. A <b>statistic</b> is a real-valued function of the data. For example, the <a class="idlink" data-note="sample-mean" href="../../notes/sample-mean/">sample mean</a> and <a class="idlink" data-note="sample-variance" href="../../notes/sample-variance/">sample variance</a> are both statistics. A <b>test statistic</b> is a statistic upon which we build out hypothesis test.
+</p>
+</div>
+
+<p>
+To decide between \(H_0\) and \(H_1\), we typically choose a test statistic, \(W = W(X_1,...,X_n)\), and define a region \(A\subset \mathbb R\) called the <b>acceptance region</b>. If \(W \in A\), we accept \(H_0\). If \(W \in\mathbb R\setminus A\), we reject \(H_0\). There are two <a class="idlink" data-note="type-i-and-type-ii-errors" href="../../notes/type-i-and-type-ii-errors/">types of errors</a> we can make, <b>false rejection</b> and <b>false acceptance</b>:
+</p>
+
+<ul class="org-ul">
+<li>\(\alpha\): this is the probability of false rejection of the null hypothesis. It&rsquo;s the probability of making a <i>type I error</i>.</li>
+<li>\(\beta\): this is the probability of false acceptance of the null hypothesis. It&rsquo;s the probability of making a <i>type II error</i>.</li>
+</ul>
+
+<p>
+It is important to separate them because the failure modes are not symmetric, sometimes a type I error is far more catastrophic than a type II error or vice versa. It is often the case that \(\alpha\) grows as \(\beta\) decreases and vice versa.
+</p>
+
+<section class="backlinks">
+  <h2>Backlinks <span class="count">3</span></h2>
+  <ul>
+    <li><a data-note="sample-mean" href="../../notes/sample-mean/">Sample Mean</a></li>
+    <li><a data-note="sample-variance" href="../../notes/sample-variance/">Sample Variance And Standard Deviation</a></li>
+    <li><a data-note="type-i-and-type-ii-errors" href="../../notes/type-i-and-type-ii-errors/">Type I And Type Ii Errors</a></li>
+  </ul>
+</section>
+</article>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© Isaac Martin</span>
+      <span>Built from Org</span>
+    </footer>
+  </div>
+
+  <script src="../../assets/js/trail.js"></script>
+  <script src="../../assets/js/notes-table.js"></script>
+  <script src="../../assets/js/preview.js"></script>
+
+  <!-- ⌘K command palette (ninja-keys): jumps to any PUBLISHED note. No visible
+       nav trigger — ninja-keys binds Cmd/Ctrl+K itself. The item list
+       (notes-index.json) is published-only in every build, so private note
+       titles never ship. -->
+  <ninja-keys placeholder="Search published notes…" hideBreadcrumbs></ninja-keys>
+  <!-- +esm bundle: bare imports (lit, hotkeys-js) resolved so the module loads in
+       the browser and registers <ninja-keys>. The plain dist/ build does NOT. -->
+  <script type="module"
+          src="https://cdn.jsdelivr.net/npm/ninja-keys@1.2.2/+esm"></script>
+  <script>
+    (function () {
+      var BASE = "../../";
+      Promise.all([
+        fetch(BASE + "notes-index.json").then(function (r) { return r.ok ? r.json() : []; }),
+        customElements.whenDefined("ninja-keys")
+      ]).then(function (res) {
+        var ninja = document.querySelector("ninja-keys");
+        ninja.data = res[0].map(function (it, i) {
+          return {
+            id: "n" + i,
+            title: it.title,
+            section: it.taxon || "Notes",
+            keywords: it.taxon || "",
+            handler: function () { window.location.href = BASE + it.url; }
+          };
+        });
+      }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>

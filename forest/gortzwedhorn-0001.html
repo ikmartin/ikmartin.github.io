@@ -1,0 +1,123 @@
+<!DOCTYPE html PUBLIC "" "">
+<html xmlns:f="http://www.jonmsterling.com/jms-005P.xml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex.min.css">
+<script type="text/javascript">window.sourcePath = ''</script><script type="module" src="forester.js"></script><title>Algebraic Geometry I: Schemes</title>
+</head>
+<body>
+<ninja-keys placeholder="Start typing a note title or ID"></ninja-keys><header class="header"><nav class="nav"><div class="logo"><a href="index.html" title="Home">« Home</a></div></nav></header><div id="grid-wrapper"><article><section lang="en" class="block"><details id="tree-3309" open="open"><summary><header><h1>
+<span class="taxon">Reference. </span>Algebraic Geometry I: Schemes <a class="slug" href="gortzwedhorn-0001.html">[gortzwedhorn-0001]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">February 23, 2024</li>
+<li class="meta-item"><address class="author">Ulrich Görtz,  Torsten Wedhorn</address></li>
+</ul></div></header></summary><div class="tree-content"></div>
+<pre>%
+    @article{Ulric-2020,
+        doi	= {10.1007/978-3-658-30733-2},
+        title	= {Algebraic Geometry I: Schemes: With Examples and Exercises},
+        author	= {Ulrich Görtz, Torsten Wedhorn},
+        publisher = {Springer Spektrum},
+        journal	= {Springer Studium Mathematik - Master  },
+
+        isbn	= {9783658307325; 3658307323; 9783658307332; 3658307331},
+        year	= {2020},
+        page	= {--},
+        url =       {libgen.li/file.php?md5=4757ee9839736fa6a55ba414a55f0008},
+    }</pre></details></section><footer><section class="block link-list"><h2>Backlinks</h2>
+<section class="block" data-taxon="Proposition"><details><summary><header><h1>
+<span class="taxon">Proposition. </span>Morphisms into affine schemes <a class="slug" href="ikm-0076.html">[ikm-0076]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">September 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  [<span class="link local"><a href="gortzwedhorn-0001.html" title=" [gortzwedhorn-0001]">Görtz and Wedhorn I</a></span>, pg 69] Let \((X, \mathcal  O_X)\) be a locally ringed space, \(Y =  \operatorname {Spec}  A\) an affine scheme. Then the natural map
+  \[\operatorname {Hom} _{ \mathsf { Sch } }(X,Y) \to   \operatorname {Hom} _{ \mathsf { Ring } }(A, \Gamma (X, \mathcal  O_X)), (f,f^ \sharp )  \mapsto  f^ \sharp _Y\]
+  is a functorial bijection.
+</p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-432" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-246.html">[#246]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">September 11, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+  In the case that \(X\) is a scheme, there exists an affine cover \(U_i\) of \(X\), and by basic properties of \(\operatorname {Spec}\) we know that 
+  \[\operatorname {Hom} _{ \mathsf { Sch } }(U_i, Y) =  \operatorname {Hom} _{ \mathsf { Ring } }(A,  \Gamma (U_i,  \mathcal  O_X)).\]
+  For any open \(V \subset  U_i\) the diagram
+  <center xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><img src="resources/0f116dd0ae3ec03980af52ffa2d55dca.svg"></center>
+  commutes by the functoriality of \(\Gamma (-)\). Hence the local bijections \(\operatorname {Hom} _{ \mathsf { Sch } }(U_i, Y) =  \operatorname {Hom} _{ \mathsf { Ring } }(A,  \Gamma (U_i,  \mathcal  O_X))\) glue <a class="link local" href="ikm-0073.html">Definition [ikm-0073]</a>, giving us the result.
+</div></details></section>
+ 
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+  We refer to Görtz and Wedhorn for the general proof on locally ringed spaces.
+</p>
+</div></details></section><section class="block" data-taxon="Theorem"><details><summary><header><h1>
+<span class="taxon">Theorem. </span>Hilbert's Nullstellensatz <a class="slug" href="ikm-002G.html">[ikm-002G]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    (<span class="link local"><a href="gortzwedhorn-0001.html" title=" [gortzwedhorn-0001]">Gortz and Wedhorn, Theorem 1.7</a></span>.) Let \(K\) be a (not necessarily algebraically closed) field and \(A\) a finitely generated \(K\)-algebra. Then \(A\) is Jacobson, i.e.
+    \[\mathfrak  p =  \bigcap _{ \substack { \mathfrak  m  \supset   \mathfrak  p  \\   \mathfrak  m  \subset  A  \text { maximal}}}  \mathfrak  m.\]
+    If \(\mathfrak  m  \subseteq  A\) is maximal then the field extension \(K \subseteq  A/ \mathfrak  m\) is finite.
+</p></div></details></section><section class="block" data-taxon="Theorem"><details><summary><header><h1>
+<span class="taxon">Theorem. </span>Noether normalization theorem <a class="slug" href="ikm-002H.html">[ikm-002H]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    (<span class="link local"><a href="gortzwedhorn-0001.html" title=" [gortzwedhorn-0001]">Görtz and Wedhorn, Theorem 1.8</a></span>.) Let \(K\) be a field and let \(A \neq  0\) be a finitely generated \(K\)-algebra. Then there exists an integer \(n \geq  0\) and \(t_1,...,t_n  \in  A\) such that the \(K\)-algebra homomorphism \(K[T_1,...,T_n] \to  A\) defined \(T_i  \mapsto  t_i\) is injective and finite (meaning that \(A\) is finitely generated as a \(K[T_1,...,T_n]\) module).
+</p></div></details></section><section class="block" data-taxon="Lemma"><details><summary><header><h1>
+<span class="taxon">Lemma. </span>Injective integral maps between rings <a class="slug" href="ikm-002I.html">[ikm-002I]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 8, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content"><p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+    (<span class="link local"><a href="gortzwedhorn-0001.html" title=" [gortzwedhorn-0001]">Görtz and Wedhorn, Lemma 1.9</a></span>.) Suppose \(A \to  B\) is an injective integral ring homomorphism of domains. Then \(A\) is a field if and only if \(B\) is a field.
+</p></div></details></section><section class="block" data-taxon="Corollary"><details><summary><header><h1>
+<span class="taxon">Corollary. </span>Closed points of schemes locally finite over algebraically closed field <a class="slug" href="ikm-002F.html">[ikm-002F]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+<p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml"><span class="link local"><a href="gortzwedhorn-0001.html" title=" [gortzwedhorn-0001]">Gortz and Wedhorn I, Proposition 3.33</a></span>. Let \(X\) be a scheme locally finite over a field \(k\). Denote by \(\kappa (x)\) the residue field of a point \(x \in  X\). Then the following are equivalent:
+    <ol>
+<li>\(x \in  X\) is a closed point</li>
+        <li>the field extension \(k  \to   \kappa (x)\) is finite</li>
+        <li>the field extension \(k \to   \kappa (x)\) is algebraic.</li>
+</ol></p>
+ 
+   
+   <section lang="en" class="block hide-metadata"><details id="tree-1199" open="open"><summary><header><h1>
+<span class="taxon">Proof. </span> <a class="slug" href="unstable-338.html">[#338]</a>
+</h1>
+<div class="metadata"><ul>
+<li class="meta-item">March 6, 2024</li>
+<li class="meta-item"><address class="author"><span class="link local"><a href="isaackmartin.html" title=" [isaackmartin]">Isaac Martin</a></span></address></li>
+</ul></div></header></summary><div class="tree-content">
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">Let \(x \in  X\) be a closed point and \(U =  \operatorname {Spec}  A\) be some open affine containing \(x\). Then \(x= \mathfrak {p}\) for some prime \(\mathfrak  p  \in   \operatorname {Spec}  A\) and so the closure of \(\{ x \}\) in \(\operatorname {Spec}  A\) is \(V( \mathfrak  p)\). Since \(x\) is a closed point, \(V( \mathfrak  p) =  \{ x \}  =  \{ \mathfrak  p \}\) and hence \(\mathfrak  p\) is maximal. Thus the residue field \(\kappa (x) = A_{ \mathfrak  p}/ \mathfrak  p A_ \mathfrak  p\) is a field, hence a finite extension of \(k\) by <span class="link local"><a href="ikm-002G.html" title=" [ikm-002G]">Hilbert's Nullstellensatz</a></span> since \(X\) is locally finite over \(k\). This proves \((1)  \implies  (2)\).
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">\((2) \implies  (3)\) is immediate; all finite field extensions are algebraic.
+    </p>
+    <p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:html="http://www.w3.org/1999/xhtml">
+        Now assume that \(\kappa (x)\) is an algebraic extension of \(k\) and again let \(U =  \operatorname {Spec}  A\) be an open affine neighborhood of \(x\). Since \(X\) is a scheme over \(k\) we have a map \(k \to  A\) and thus have a composition
+        \[k \to  A \to  A/ \mathfrak  p_x  \to   \operatorname {Frac} (A/ \mathfrak  p_x) =  \kappa (x).\]
+        The map \(A/ \mathfrak  p_x  \to   \kappa (x)\) is injective. As \(\kappa (x)\) is an algebraic extension of \(k\), it is integral over \(k\) and hence so is the subring \(A/ \mathfrak  p_x\). Since \(k \hookrightarrow  A/ \mathfrak  p_x\) is an injective integral map, \(A/ \mathfrak  p_x\) <span class="link local"><a href="ikm-002I.html" title=" [ikm-002I]">is a field</a></span> and thus \(\mathfrak  p_x\) is a maximal ideal. This means the closure of \(\{ x \}\) inside \(U\) is \(V( \mathfrak  p_x) =  \{ \mathfrak  p_x \}  =  \{ x \}\), hence \(x\) is a closed point.
+    </p>
+</div></details></section>
+ 
+</div></details></section></section></footer></article></div>
+</body>
+</html>
